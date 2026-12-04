@@ -203,6 +203,40 @@ section.dark{background:var(--navy);color:#fff}
 .cdl b{font-family:Archivo;font-size:30px;color:var(--orange)}
 @media (max-width:900px){.pq,.errs{grid-template-columns:1fr 1fr}.dl{grid-template-columns:1fr}}
 @media (max-width:560px){.pq,.errs{grid-template-columns:1fr}.gstep{grid-template-columns:70px 1fr}.gstep .num{font-size:36px}}
+/* bajo cauca */
+.bch{position:relative;border-radius:22px;overflow:hidden;min-height:340px;display:flex;align-items:flex-end;color:#fff;background:#0f3b2e center/cover;box-shadow:var(--shadow);margin-bottom:22px}
+.bch:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,46,36,.95) 0%,rgba(10,46,36,.75) 50%,rgba(10,46,36,.15) 100%)}
+.bch .b{position:relative;z-index:2;padding:30px;max-width:680px}
+.bch h3{font-size:clamp(28px,4vw,44px);font-weight:900}
+.bch .oxi{font-family:Archivo;font-weight:900;color:#4ee3a0;font-size:clamp(40px,6vw,70px);line-height:1}
+.gk{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:22px}
+.gk div{background:#fff;border-left:7px solid #12775a;border-radius:12px;padding:16px;box-shadow:var(--shadow)}
+.gk b{font-family:Archivo;font-weight:900;font-size:clamp(26px,3.4vw,38px);color:#12775a;display:block;line-height:1.1}
+.gk strong{display:block;font-size:15px}
+.gk span{font-size:13.5px;color:var(--muted)}
+.ytab{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;box-shadow:var(--shadow);font-size:15px;margin-bottom:22px}
+.ytab th{background:#0f3b2e;color:#fff;text-align:left;padding:11px 12px}
+.ytab td{padding:11px 12px;border-bottom:1px solid var(--line)}
+.ytab tr:nth-child(odd) td{background:#f1f8f4}
+.hbars .r{display:grid;grid-template-columns:200px minmax(0,1fr) 130px;gap:10px;align-items:center;padding:7px 0}
+.hbars .r i{display:block;height:22px;border-radius:5px;background:#12775a;width:0;transition:width 1.2s cubic-bezier(.2,.7,.2,1)}
+.hbars .r em{font-style:normal;font-weight:800;text-align:right;font-size:14px}
+.hbars .r span{font-weight:600;font-size:14.5px}
+.hbars.y .r i{background:linear-gradient(90deg,#f39200,#f7c55c)}
+.yr{display:flex;align-items:flex-end;gap:8px;height:300px;border-bottom:2px solid var(--line);padding-top:30px}
+.yr .c{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;position:relative}
+.yr .c i{display:block;width:100%;border-radius:7px 7px 0 0;background:#9fb3cf;height:0;transition:height 1.2s cubic-bezier(.2,.7,.2,1)}
+.yr .c.g i{background:#12775a}.yr .c.p i{background:repeating-linear-gradient(-45deg,#4ee3a0 0 10px,#9ff0c9 10px 20px)}
+.yr .c em{font-style:normal;font-size:11.5px;font-weight:800;margin-bottom:3px;white-space:nowrap}
+.yr .c small{position:absolute;bottom:-24px;font-size:12px;font-weight:700}
+.yr .c .np{font-size:11px;color:var(--muted)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+.two>div{min-width:0}
+.yr .c{min-width:0}
+.opp{background:linear-gradient(120deg,#0f3b2e,#12775a);color:#fff;border-radius:20px;padding:26px;margin-top:22px;display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center}
+.opp b.big{font-family:Archivo;font-weight:900;font-size:clamp(40px,6vw,64px);color:#4ee3a0;line-height:1}
+@media (max-width:900px){.gk{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr}.opp{grid-template-columns:1fr}}
+@media (max-width:560px){.hbars .r{grid-template-columns:105px minmax(0,1fr) 88px;gap:6px}.hbars .r span{font-size:12.5px}.hbars .r em{font-size:12px}.yr{gap:3px}.yr .c em{font-size:8.5px;writing-mode:vertical-rl;transform:rotate(180deg);margin-bottom:4px}.yr .c .np{display:none}.yr .c small{font-size:10px}}
 /* antioquia */
 .subs{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .sub{position:relative;border-radius:var(--r);overflow:hidden;min-height:300px;color:#fff;display:flex;align-items:flex-end;background:#345 center/cover;box-shadow:var(--shadow)}
@@ -478,6 +512,41 @@ footer a{color:#fff}
   </div>
 </section>
 
+<!-- BAJO CAUCA -->
+<section id="bajocauca">
+  <div class="wrap">
+    <div class="bch reveal" data-photo="El Bagre Antioquia">
+      <div class="b">
+        <div class="eyebrow" style="color:#4ee3a0" data-t="bcEy"></div>
+        <div class="oxi">OXI</div>
+        <h3 data-t="bcH"></h3>
+        <p data-t="bcP"></p>
+      </div>
+    </div>
+    <div class="gk" id="bcK"></div>
+    <div class="two">
+      <div>
+        <h3 data-t="bcYH"></h3>
+        <table class="ytab" id="bcY"></table>
+        <h3 data-t="bcSH"></h3>
+        <div class="hbars" id="bcS"></div>
+        <p class="note" data-t="bcSN"></p>
+      </div>
+      <div>
+        <h3 data-t="anTH"></h3>
+        <div class="yr" id="anY"></div>
+        <p class="note" style="margin-top:34px" data-t="anTN"></p>
+        <h3 style="margin-top:22px" data-t="anSH"></h3>
+        <div class="hbars y" id="anS"></div>
+        <p class="note" data-t="anSN"></p>
+      </div>
+    </div>
+    <div class="gk" id="bc26" style="margin-top:22px"></div>
+    <div class="opp reveal"><b class="big">$500.000 M</b><div><strong style="font-family:Archivo;font-size:22px" data-t="opH"></strong><p style="margin:.4em 0 .8em" data-t="opP"></p><a class="btn o" href="#presentar" data-t="opB"></a></div></div>
+    <p class="src" data-t="bcSrc"></p>
+  </div>
+</section>
+
 <!-- OBRAS -->
 <section id="obras">
   <div class="wrap">
@@ -595,7 +664,7 @@ const tx=o=>typeof o==='string'?o:(o[L]||o.es);
 /* ======================= TEXTOS ======================= */
 const T={
 es:{
- nav:[['hoy','Hoy'],['quees','Qué es'],['como','Cómo funciona'],['presentar','Presentar proyecto'],['antioquia','Antioquia'],['obras','Obras'],['cifras','Cifras'],['oxir','Reconstrucción'],['novedades','Novedades'],['preguntas','Preguntas'],['peticion','Petición']],
+ nav:[['hoy','Hoy'],['quees','Qué es'],['como','Cómo funciona'],['presentar','Presentar proyecto'],['antioquia','Antioquia'],['bajocauca','Bajo Cauca'],['obras','Obras'],['cifras','Cifras'],['oxir','Reconstrucción'],['novedades','Novedades'],['preguntas','Preguntas'],['peticion','Petición']],
  kicker:'Guía ciudadana · actualizada a diciembre de 2026',
  h1:'Obras por Impuestos <span>Antioquia</span>',
  lead:'Cómo una empresa paga parte de su impuesto de renta haciendo una vía, un acueducto o un colegio. Qué obras van en Caucasia, Nechí, Urabá y el Oriente. Qué se dijo hoy en la Mesa del Bajo Cauca y Nordeste y qué viene para 2027.',
@@ -627,6 +696,12 @@ es:{
  anEy:'Antioquia',anH:'El departamento que más usa el mecanismo',anP:'Antioquia tiene 24 municipios PDET en cuatro subregiones, además de municipios ZOMAC en el Oriente, Norte, Nordeste, Occidente y Suroeste.',
  munPh:'Escribe tu municipio (ej. Caucasia)',munB:'¿Entra mi municipio?',
  munNote:'En negrita: municipios PDET. Los demás tienen obras de Obras por Impuestos reportadas (ZOMAC). La lista oficial completa de ZOMAC está en el Decreto 1650 de 2017; confírmala en la ART.',
+ bcEy:'Mesa OXI · Bajo Cauca · Gobernación de Antioquia',bcH:'Resultados 2024–2026 y oportunidades de inversión 2027',bcP:'Lo que presentó la Gobernación en la Mesa del 4 de diciembre de 2026: cuánto ha llegado a Antioquia y cuánto al Bajo Cauca, en qué sectores y qué se proyecta para 2027.',
+ bcYH:'Evolución anual: Antioquia y Bajo Cauca',bcSH:'Sectores de inversión en el Bajo Cauca (2024–2026)',bcSN:'20 proyectos con cobertura en la subregión · inversión estimada en millones de pesos.',
+ anTH:'Antioquia año por año (millones de pesos)',anTN:'2027 es una proyección a viabilizar: la aprobación depende del cupo CONFIS disponible.',
+ anSH:'Antioquia 2018–2026 por sector',anSN:'111 proyectos aprobados por $1.377.894 millones entre 2018 y 2026.',
+ opH:'Meta 2027 para Antioquia',opP:'La Gobernación proyecta viabilizar cerca de $500.000 millones en 2027, sujeto al cupo CONFIS. El banco de proyectos abre en febrero: los proyectos del Bajo Cauca tienen que estar formulados en enero.',opB:'Cómo presentar un proyecto',
+ bcSrc:'Fuente: Gobernación de Antioquia, presentación en la Mesa OXI Bajo Cauca, 4 de diciembre de 2026.',
  obEy:'Obras',obH:'Lo que se está construyendo en Antioquia',obP:'Vías, agua, colegios, primera infancia y bomberos. Fotos reales de cada municipio.',
  oAll:'Todas',
  ciEy:'Cifras',ciH:'Los números del mecanismo',ciP:'Datos de la ART (corte preliminar 2026) y de la Gobernación de Antioquia.',
@@ -647,7 +722,7 @@ es:{
  yes:'Sí entra',noM:'No aparece en la lista',
 },
 en:{
- nav:[['hoy','Today'],['quees','What it is'],['como','How it works'],['presentar','Submit a project'],['antioquia','Antioquia'],['obras','Projects'],['cifras','Numbers'],['oxir','Rebuilding'],['novedades','Updates'],['preguntas','FAQ'],['peticion','Petition']],
+ nav:[['hoy','Today'],['quees','What it is'],['como','How it works'],['presentar','Submit a project'],['antioquia','Antioquia'],['bajocauca','Bajo Cauca'],['obras','Projects'],['cifras','Numbers'],['oxir','Rebuilding'],['novedades','Updates'],['preguntas','FAQ'],['peticion','Petition']],
  kicker:'Citizen guide · updated December 2026',
  h1:'Works for Taxes <span>Antioquia</span>',
  lead:'How a company pays part of its income tax by building a road, a water system or a school. Which projects are under way in Caucasia, Nechí, Urabá and the East. What was said today at the Bajo Cauca and Nordeste roundtable, and what is coming in 2027.',
@@ -679,6 +754,12 @@ en:{
  anEy:'Antioquia',anH:'The department that uses the scheme the most',anP:'Antioquia has 24 PDET towns in four subregions, plus ZOMAC towns in the East, North, Northeast, West and Southwest.',
  munPh:'Type your town (e.g. Caucasia)',munB:'Is my town eligible?',
  munNote:'Bold: PDET towns. The rest have reported Works for Taxes projects (ZOMAC). The full official ZOMAC list is in Decree 1650 of 2017; confirm with ART.',
+ bcEy:'OXI roundtable · Bajo Cauca · Antioquia Governor’s Office',bcH:'2024–2026 results and 2027 investment opportunities',bcP:'What the Governor’s Office presented on December 4, 2026: how much reached Antioquia and Bajo Cauca, in which sectors, and the 2027 outlook.',
+ bcYH:'Yearly evolution: Antioquia and Bajo Cauca',bcSH:'Investment sectors in Bajo Cauca (2024–2026)',bcSN:'20 projects covering the subregion · estimated investment in COP millions.',
+ anTH:'Antioquia year by year (COP millions)',anTN:'2027 is a projection: approval depends on the available CONFIS cap.',
+ anSH:'Antioquia 2018–2026 by sector',anSN:'111 approved projects worth COP 1.38 trillion between 2018 and 2026.',
+ opH:'2027 target for Antioquia',opP:'The Governor’s Office aims for about COP 500 billion in 2027, subject to the CONFIS cap. The bank opens in February: Bajo Cauca projects must be ready in January.',opB:'How to submit a project',
+ bcSrc:'Source: Antioquia Governor’s Office, OXI Bajo Cauca roundtable presentation, December 4, 2026.',
  obEy:'Projects',obH:'What is being built in Antioquia',obP:'Roads, water, schools, early childhood and fire trucks. Real photos of each town.',
  oAll:'All',
  ciEy:'Numbers',ciH:'The scheme in figures',ciP:'ART data (preliminary 2026 cut) and Antioquia Governor’s Office.',
@@ -705,6 +786,7 @@ const MESA=[
  {es:'Resultados 2018–2026: $4,80 billones, 604 proyectos, 322 empresas y 298 municipios beneficiados (preliminar).',en:'2018–2026 results: COP 4.80 trillion, 604 projects, 322 companies, 298 towns (preliminary).'},
  {es:'Cierre del banco de proyectos: fiducia el 15 de febrero; convenio el 1 de marzo y el 1 de agosto.',en:'Project bank deadlines: trust on February 15; agreement on March 1 and August 1.'},
  {es:'Un proyecto devuelto para ajustes tiene hasta 6 meses para seguir en el banco.',en:'A project returned for changes can stay in the bank for up to 6 months.'},
+ {es:'La Gobernación mostró que el Bajo Cauca tuvo 20 de los 68 proyectos de Antioquia en 2024–2026 (29,4 %), por $180.539 millones, y proyecta $500.000 millones para 2027.',en:'The Governor’s Office showed Bajo Cauca had 20 of Antioquia’s 68 projects in 2024–2026 (29.4%), COP 180.5 billion, and targets COP 500 billion for 2027.'},
  {es:'Nueva modalidad OXI-R para reconstruir tras el sismo del 10 de agosto: brecha de más de $43 billones.',en:'New OXI-R option to rebuild after the August 10 quake: a gap of over COP 43 trillion.'}
 ];
 const MYTH=[
@@ -774,6 +856,22 @@ const ERRS=[
 ];
 const CIU={es:['Lleve la necesidad a la alcaldía por escrito con un derecho de petición, pidiendo que la formulen por Obras por Impuestos.','Pregunte en la Secretaría de Planeación si ya está en la MGA o en el banco de proyectos.','Organice a la Junta de Acción Comunal para que firme y aporte fotos y datos.','Haga veeduría cuando la obra arranque.'],
 en:['Send the need to the town hall in writing (right of petition), asking them to submit it under the scheme.','Ask the Planning Office if it is already in MGA or in the project bank.','Get your community board to sign and add photos and data.','Monitor the works once they start.']};
+const BCK=[
+ {b:'68',s:{es:'Antioquia',en:'Antioquia'},p:{es:'proyectos 2024–2026',en:'projects 2024–2026'}},
+ {b:'$961.654 M',s:{es:'Antioquia',en:'Antioquia'},p:{es:'millones de pesos 2024–2026',en:'COP millions 2024–2026'}},
+ {b:'20',s:{es:'Bajo Cauca',en:'Bajo Cauca'},p:{es:'29,4 % de los proyectos',en:'29.4% of projects'}},
+ {b:'$180.539 M',s:{es:'Bajo Cauca',en:'Bajo Cauca'},p:{es:'18,8 % de la inversión departamental',en:'18.8% of departmental investment'}}
+];
+const BC26=[
+ {b:'53 / 15',s:{es:'Fiducia / Convenio',en:'Trust / Agreement'},p:{es:'proyectos de Antioquia 2024–2026',en:'Antioquia projects 2024–2026'}},
+ {b:'85+',s:{es:'Empresas',en:'Companies'},p:{es:'vinculadas como contribuyentes 2024–2026',en:'joined as taxpayers 2024–2026'}},
+ {b:'29',s:{es:'Aprobados 2026',en:'Approved 2026'},p:{es:'$349.987 millones · 20 fiducia y 9 convenio',en:'COP 349,987 M · 20 trust, 9 agreement'}},
+ {b:'28',s:{es:'Empresas 2026',en:'Companies 2026'},p:{es:'vinculadas en el ciclo 2026',en:'joined in the 2026 cycle'}}
+];
+const BCY=[[2024,15,207569,6,31250],[2025,24,404097,6,104363],[2026,29,349987,8,44925]];
+const BCS=[['Infraestructura vial','Roads',77651,3],['Educación pública','Public education',59239,9],['Agua y saneamiento','Water & sanitation',33399,3],['Salud','Health',3497,1],['Cultura','Culture',2831,1],['Gestión del riesgo','Risk management',2008,1],['Educación – ICBF','Education – ICBF',1915,2]];
+const ANY=[[2018,6,87309],[2019,4,5845],[2020,5,29934],[2021,7,56110],[2022,10,101425],[2023,11,135615],[2024,15,207569],[2025,24,404097],[2026,29,349986],[2027,null,500000]];
+const ANS=[['Educación pública','Public education',46,42],['Infraestructura de transporte','Transport',20,18],['Educación – ICBF','Education – ICBF',20,18],['Gestión del riesgo','Risk management',11,10],['Agua y saneamiento','Water & sanitation',9,8],['Energía','Energy',2,2],['Infraestructura cultural','Culture',1,1],['Salud','Health',1,1],['Pago por servicios ambientales','Environmental services',1,1]];
 const SUBS=[
  {n:13,h:{es:'Bajo Cauca y Nordeste',en:'Bajo Cauca & Nordeste'},p:{es:'Amalfi, Anorí, Briceño, Cáceres, Caucasia, El Bagre, Ituango, Nechí, Remedios, Segovia, Tarazá, Valdivia y Zaragoza. La FIP la ubica entre las subregiones más beneficiadas.',en:'Amalfi, Anorí, Briceño, Cáceres, Caucasia, El Bagre, Ituango, Nechí, Remedios, Segovia, Tarazá, Valdivia and Zaragoza. FIP ranks it among the top beneficiaries.'},q:'Caucasia Antioquia'},
  {n:8,h:{es:'Urabá Antioqueño',en:'Urabá'},p:{es:'Apartadó, Carepa, Chigorodó, Dabeiba, Mutatá, Necoclí, San Pedro de Urabá y Turbo. Aquí está el alcantarillado de Nueva Colonia.',en:'Apartadó, Carepa, Chigorodó, Dabeiba, Mutatá, Necoclí, San Pedro de Urabá and Turbo. Home of the Nueva Colonia sewer project.'},q:'Turbo Antioquia'},
@@ -785,6 +883,7 @@ const ZOMACOX=['Abejorral','Alejandría','Angostura','Caicedo','Cocorná','Conce
 const OBRAS=[
  {sr:'Bajo Cauca',st:'x',h:{es:'Vía Colorado – Nechí (etapa 2)',en:'Colorado – Nechí road (phase 2)'},v:'$43.964 M',p:{es:'5,4 km entre Campo Alegre (Ruta 25, Caucasia) y Nechí. 28.000 personas beneficiadas. Siete empresas: Contegral, Alimentos Finca, Mineros Aluvial, EPM, Inversiones Pinamar, Grupo Argos y Logitrans. Primera piedra: 19 de octubre de 2026.',en:'5.4 km between Campo Alegre (Route 25, Caucasia) and Nechí. 28,000 people benefit. Seven companies. Groundbreaking: October 19, 2026.'},q:'Nechí Antioquia',u:'https://www.grupoargos.com/noticias/con-obras-por-impuestos-comienza-el-mejoramiento-de-la-via-colorado-nechi-con-la-que-se-beneficiaran-28-000-personas/'},
  {sr:'Bajo Cauca',st:'e',h:{es:'Dotación de 36 CDI',en:'Equipment for 36 childcare centers'},v:'ICBF',p:{es:'Centros de Desarrollo Infantil de Amalfi, Briceño, Cáceres, Caucasia, El Bagre, Nechí, Remedios, Segovia, Tarazá y Zaragoza. Entrega en el CDI Los Camellitos de Caucasia.',en:'Childcare centers in 10 towns of Bajo Cauca and Nordeste. Handed over at CDI Los Camellitos, Caucasia.'},q:'Caucasia Antioquia',u:'https://www.icbf.gov.co/node/158801'},
+ {sr:'Bajo Cauca',st:'e',h:{es:'Tecnologías digitales para aprender',en:'Digital learning technology'},v:'226 docentes',p:{es:'Proyecto cerrado en Caucasia el 12 de febrero de 2026 con la Fundación Oleoducto de Colombia, MinEducación y la ART: equipos de cómputo, mobiliario y herramientas digitales para colegios del Bajo Cauca y Nordeste.',en:'Closed in Caucasia on Feb 12, 2026: computers, furniture and digital tools for schools; 226 teachers trained.'},q:'Caucasia Antioquia',u:'https://www.renovacionterritorio.gov.co/noticias/gobierno-nacional-impulsa-la-educacion-digital-en-el-bajo-cauca-traves-del-mecanismo-de'},
  {sr:'Bajo Cauca',st:'x',h:{es:'Dos acueductos en Nechí',en:'Two water systems in Nechí'},v:'2026',p:{es:'Parte del paquete de proyectos que lidera Antioquia, junto con material pedagógico para colegios de 21 municipios del Bajo Cauca, Urabá y Suroeste.',en:'Part of Antioquia’s package, with teaching materials for schools in 21 towns.'},q:'Río Nechí',u:'https://www.elespectador.com/colombia/mas-regiones/antioquia-lleva-la-delantera-del-desarrollo-en-colombia-con-el-modelo-de-obras-por-impuestos/'},
  {sr:'Bajo Cauca',st:'x',h:{es:'Colegio en El Bagre',en:'School in El Bagre'},v:'$38.700 M',p:{es:'Construcción de un colegio, entre los proyectos viabilizados en 2025.',en:'New school among the projects approved in 2025.'},q:'El Bagre Antioquia',u:'https://www.elcolombiano.com/antioquia/obras-por-impuestos-antioquia-DE27010416'},
  {sr:'Nordeste',st:'x',h:{es:'Vía Amalfi – Chorritos',en:'Amalfi – Chorritos road'},v:'+$36.000 M',p:{es:'Inicio de obras de mejoramiento en el Nordeste antioqueño.',en:'Upgrade works started in the Nordeste.'},q:'Amalfi Antioquia',u:'https://www.semana.com/economia/capsulas/articulo/obras-por-impuestos-impulsa-mejoramiento-de-corredor-vial-en-el-bajo-cauca/202613/'},
@@ -796,15 +895,16 @@ const OBRAS=[
  {sr:'Oriente',st:'e',h:{es:'919 computadores en San Carlos',en:'919 computers in San Carlos'},v:'2026',p:{es:'Entrega para la transformación digital de las sedes educativas del municipio.',en:'Delivered to boost digital learning in local schools.'},q:'San Carlos Antioquia',u:'https://ifmnoticias.com/antioquia/san-carlos-fortalece-su-transformacion-digital-con-la-entrega-de-919-computadores-mediante-obras-por-impuestos/'},
  {sr:'Urabá',st:'x',h:{es:'Saneamiento en Urabá con Smart Fit',en:'Urabá sanitation with Smart Fit'},v:'$6.000 M',p:{es:'Aporte de Smart Fit a un proyecto de saneamiento básico en Urabá (noviembre de 2026).',en:'Smart Fit contribution to a sanitation project in Urabá (Nov 2026).'},q:'Apartadó Antioquia',u:'https://www.msn.com/es-co/dinero/general/smart-fit-destin%C3%B3-6-000-millones-a-proyecto-de-saneamiento-en-urab%C3%A1-mediante-obras-por-impuestos/ar-AA2iu1HY'},
  {sr:'Varias',st:'e',h:{es:'18 carros de bomberos',en:'18 fire trucks'},v:'$16.962 M',p:{es:'Financiados por Incolmotos Yamaha para Abejorral, Alejandría, Angostura, Anorí, Briceño, Caicedo, Cocorná, Concepción, Dabeiba, Granada, Guadalupe, Mutatá, Nariño, San Andrés de Cuerquia, San Luis, San Rafael, Toledo y Yalí.',en:'Funded by Incolmotos Yamaha for 18 PDET and ZOMAC towns.'},q:'Cuerpo de bomberos Colombia camión',u:'https://www.semana.com/mejor-colombia/articulo/antioquia-toma-la-delantera-y-lidera-las-obras-por-impuestos-en-el-pais/202600/'},
- {sr:'Norte',st:'e',h:{es:'Vía Santo Domingo – La Quiebra',en:'Santo Domingo – La Quiebra road'},v:'OxI',p:{es:'Vía terminada con Obras por Impuestos, mostrada por la Gobernación como ejemplo del mecanismo.',en:'Road completed under the scheme, showcased by the Governor’s Office.'},q:'Santo Domingo Antioquia',u:'https://www.elcolombiano.com/antioquia/proyectos-obras-por-impuestos-antioquia-2026-GA33665773'}
+ {sr:'Varias',st:'x',h:{es:'Equipos biomédicos para 21 hospitales',en:'Medical equipment for 21 hospitals'},v:'Hidroituango',p:{es:'Dotación biomédica para hospitales de 21 municipios PDET, más CDI en Caicedo, San Luis y Alejandría, dentro del paquete 2026 de Hidroituango.',en:'Medical equipment for hospitals in 21 PDET towns, plus childcare centers, in Hidroituango’s 2026 package.'},q:'Hospital Antioquia',u:'https://actualidad.com.co/blog/obras-por-impuestos-llevaran-inversion-a-55-municipios/'},
+ {sr:'Norte',st:'e',h:{es:'Vía Santo Domingo – La Quiebra',en:'Santo Domingo – La Quiebra road'},v:'$46.550 M',p:{es:'Corredor entregado en 2025 por la Gobernación; en su momento fue la obra más grande del país financiada con Obras por Impuestos.',en:'Delivered in 2025; at the time the largest project in the country funded through the scheme.'},q:'Santo Domingo Antioquia',u:'https://www.elcolombiano.com/antioquia/proyectos-obras-por-impuestos-antioquia-2026-GA33665773'}
 ];
 const CUPO=[[2018,250],[2019,250],[2020,250],[2021,250],[2022,500],[2023,800],[2024,1000],[2025,1100],[2026,1140]];
 const SECTAB=[['Transporte','Transport',151,2022441.60],['Educación','Education',269,1410529.74],['Vivienda, ciudad y territorio','Housing',51,433693.70],['Minas y energía','Mines & energy',54,347090.63],['Educación – ICBF','Education – ICBF',39,244959.85],['Gestión del riesgo','Risk management',15,145416.69],['Pago por servicios ambientales','Environmental services',9,80979.89],['Educación – Trabajo','Education – Labor',4,47356.23],['TIC','ICT',3,43167.97],['Salud','Health',8,20634.49],['Deporte','Sport',1,3556.80]];
 const KPIS=[
- {b:'29',p:{es:'proyectos ejecutará Antioquia tras el aval definitivo del Gobierno Nacional (Gobernación, 13 de noviembre de 2026)',en:'projects Antioquia will carry out after final national approval (Nov 13, 2026)'}},
+ {b:'29',p:{es:'proyectos aprobados en Antioquia en 2026 por $349.987 millones (20 fiducia, 9 convenio)',en:'projects approved in Antioquia in 2026, COP 349,987 M (20 trust, 9 agreement)'}},
  {b:'44,6 %',p:{es:'del cupo nacional se lo llevó Antioquia en el primer corte de 2026 (23 proyectos, $267.831 M)',en:'of the national cap went to Antioquia in the first 2026 round'}},
- {b:'+$1,4 bill.',p:{es:'recibidos por Antioquia desde 2018, cerca del 20 % del total del país',en:'received by Antioquia since 2018, about 20% of the national total'}},
- {b:'87',p:{es:'empresas han participado en Antioquia desde 2024 (66 proyectos, cerca de $1 billón)',en:'companies involved in Antioquia since 2024 (66 projects, ~COP 1 trillion)'}}
+ {b:'111',p:{es:'proyectos aprobados en Antioquia 2018–2026 por $1,38 billones (Gobernación, dic. 2026)',en:'approved projects in Antioquia 2018–2026, COP 1.38 trillion'}},
+ {b:'85+',p:{es:'empresas vinculadas en Antioquia 2024–2026: 68 proyectos por $961.654 millones',en:'companies in Antioquia 2024–2026: 68 projects, COP 961,654 M'}}
 ];
 const EMP=[
  {b:'Sociedad Hidroituango',v:'$96.220 M',p:{es:'13 proyectos en 2026. Mayor aportante del país bajo el mecanismo.',en:'13 projects in 2026. Largest contributor in the country.'}},
@@ -834,6 +934,7 @@ const TL=[
  {d:'4 dic 2026',h:{es:'Mesa OxI Bajo Cauca y Nordeste',en:'Bajo Cauca & Nordeste roundtable'},p:{es:'La ART presenta resultados 2018–2026 ($4,80 billones, 604 proyectos) y la nueva modalidad OXI-R.',en:'ART presents 2018–2026 results and the OXI-R option.'}},
  {d:'3 dic 2026',h:{es:'Primer proyecto de vivienda rural OXI-R',en:'First OXI-R rural housing project'},p:{es:'Davivienda y la Federación de Cafeteros: $25.000 millones para reconstruir 120 casas.',en:'Davivienda and the Coffee Federation: COP 25 billion for 120 homes.'}},
  {d:'1 dic 2026',h:{es:'La FIP lanza El Pulso de Obras por Impuestos',en:'FIP launches the Works for Taxes Pulse'},p:{es:'Encuesta a empresas: beneficios y alertas de sostenibilidad y seguridad.',en:'Company survey: benefits and sustainability and security warnings.'}},
+ {d:'4 dic 2026',h:{es:'Gobernación: balance del Bajo Cauca',en:'Governor’s Office: Bajo Cauca results'},p:{es:'En la Mesa OXI, la Gobernación presentó 68 proyectos en Antioquia entre 2024 y 2026 ($961.654 millones), 20 con cobertura en el Bajo Cauca, y una meta de $500.000 millones para 2027.',en:'68 projects in Antioquia 2024–2026, 20 covering Bajo Cauca, and a COP 500 billion target for 2027.'}},
  {d:'25 nov 2026',h:{es:'Antioquia pide un cupo del 10 % para reconstruir',en:'Antioquia asks for a 10% cap to rebuild'},p:{es:'En el Congreso de la Infraestructura, el gobernador Rendón pidió llevar el cupo CONFIS para la reconstrucción al 10 % del recaudo de renta (hoy, a lo sumo 1 %), permitir cofinanciación y ampliar el mecanismo más allá de PDET y ZOMAC. El Gobierno no ha respondido.',en:'Governor Rendón asked to raise the rebuilding cap to 10% of income tax revenue (now about 1% at most). No government decision yet.'}},
  {d:'25 nov 2026',h:{es:'Hidroituango: $20.000 millones para viviendas',en:'Hidroituango: COP 20 billion for homes'},p:{es:'La sociedad destinará recursos de Obras por Impuestos a reconstruir viviendas afectadas por el sismo.',en:'It will fund rebuilding of quake-damaged homes.'}},
  {d:'24 nov 2026',h:{es:'Grupo Argos y 60 empresas: $787.766 millones',en:'Grupo Argos and 60 firms: COP 787.8 billion'},p:{es:'Balance desde 2017: 50 proyectos en 39 municipios; Antioquia se llevó el 67,2 %.',en:'Since 2017: 50 projects in 39 towns; 67.2% in Antioquia.'}},
@@ -1002,6 +1103,15 @@ function render(){
   $('#errs').innerHTML=ERRS.map(e=>`<div class="card reveal"><div class="b"><b>${tx(e.h)}</b>${tx(e.p)}</div></div>`).join('');
   $('#ciuL').innerHTML=CIU[L].map(x=>`<li style="margin:6px 0">${x}</li>`).join('');
   drawChk();
+  const ck=a=>a.map(k=>`<div class="reveal"><b>${k.b}</b><strong>${tx(k.s)}</strong><span>${tx(k.p)}</span></div>`).join('');
+  $('#bcK').innerHTML=ck(BCK); $('#bc26').innerHTML=ck(BC26);
+  const f=n=>'$'+n.toLocaleString('es-CO');
+  $('#bcY').innerHTML=`<tr><th>${L==='es'?'Año':'Year'}</th><th>Antioquia</th><th>Bajo Cauca</th></tr>`+BCY.map(r=>`<tr><td>${r[0]}</td><td><b>${r[1]} ${L==='es'?'proyectos':'projects'}</b> · ${f(r[2])} M</td><td>${r[3]} ${L==='es'?'proyectos':'projects'} · ${f(r[4])} M</td></tr>`).join('')+`<tr><td><b>Total</b></td><td><b>68 · $961.654 M</b></td><td><b>20 · $180.539 M</b></td></tr>`;
+  const bmx=Math.max(...BCS.map(x=>x[2]));
+  $('#bcS').innerHTML=BCS.map(x=>`<div class="r"><span>${L==='es'?x[0]:x[1]}</span><div><i data-w="${x[2]/bmx*100}"></i></div><em>${f(x[2])} · ${x[3]}</em></div>`).join('');
+  const amx=Math.max(...ANY.map(x=>x[2]));
+  $('#anY').innerHTML=ANY.map(x=>`<div class="c ${x[0]>=2024&&x[0]<=2026?'g':''} ${x[1]===null?'p':''}"><em>${f(x[2])}</em><span class="np">${x[1]===null?(L==='es'?'meta':'target'):x[1]+' p.'}</span><i data-h="${x[2]/amx*100}"></i><small>${x[0]}</small></div>`).join('');
+  $('#anS').innerHTML=ANS.map(x=>`<div class="r"><span>${L==='es'?x[0]:x[1]}</span><div><i data-w="${x[3]/42*100}"></i></div><em>${x[2]} · ${x[3]} %</em></div>`).join('');
   $('#srcs').innerHTML=(L==='es'?'Fuentes: ':'Sources: ')+SRCS.map(s=>`<a href="${s[1]}" target="_blank" rel="noopener">${s[0]}</a>`).join(' · ');
   $$('[data-photo]').forEach((el,i)=>paint(el,el.dataset.photo,0));
   counters(); clock(); calc(); petText(); renderNews(); ticker(); observe();
@@ -1066,7 +1176,7 @@ function observe(){
     e.target.querySelectorAll&&e.target.querySelectorAll('[data-h]').forEach(b=>b.style.height=b.dataset.h+'%');
     e.target.querySelectorAll&&e.target.querySelectorAll('[data-w]').forEach(b=>b.style.width=b.dataset.w+'%');
     io.unobserve(e.target)}}),{threshold:.12});
-  $$('.reveal:not(.in), #bars, #secT').forEach(e=>io.observe(e));
+  $$('.reveal:not(.in), #bars, #secT, #bcS, #anY, #anS').forEach(e=>io.observe(e));
 }
 function counters(){
   $$('[data-count]').forEach(el=>{const to=+el.dataset.count,dec=+(el.dataset.dec||0),pre=el.dataset.pre||'',suf=L==='en'&&el.dataset.suf===' bill.'?' tn':(el.dataset.suf||'');let t0=null;

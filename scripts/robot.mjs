@@ -33,7 +33,7 @@ const PHOTO_Q = [
   'Antioquia montañas carretera', 'Caucasia Antioquia río Cauca', 'Antioquia carretera rural montaña',
   'Medellín Antioquia panorama', 'Río Atrato', 'Río Magdalena Barrancabermeja', 'Río Nechí', 'El Bagre Antioquia',
   'Amalfi Antioquia', 'Anorí Antioquia', 'Chigorodó', 'Dabeiba Antioquia', 'San Rafael Antioquia',
-  'Cuerpo de bomberos Colombia camión', 'Santo Domingo Antioquia', 'Medellín Antioquia', 'Carretera Colombia', 'San Carlos Antioquia', 'Apartadó Antioquia'
+  'Cuerpo de bomberos Colombia camión', 'Santo Domingo Antioquia', 'Medellín Antioquia', 'Carretera Colombia', 'San Carlos Antioquia', 'Apartadó Antioquia', 'Hospital Antioquia'
 ];
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
