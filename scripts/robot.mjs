@@ -30,10 +30,10 @@ const ANT = /antioquia|caucasia|nech[ií]|bajo cauca|urab[aá]|turbo|apartad[oó
 // Fotos de Commons que usa la app (mismas búsquedas que index.html)
 const PHOTO_Q = [
   'Caucasia Antioquia', 'Río Cauca Antioquia', 'Nechí Antioquia', 'Turbo Antioquia', 'Embalse de Guatapé',
-  'Antioquia montañas carretera', 'Caucasia Antioquia río Cauca', 'Antioquia carretera rural montaña',
+  'Antioquia montañas carretera', 'Caucasia Antioquia río Cauca',
   'Medellín Antioquia panorama', 'Río Atrato', 'Río Magdalena Barrancabermeja', 'Río Nechí', 'El Bagre Antioquia',
   'Amalfi Antioquia', 'Anorí Antioquia', 'Chigorodó', 'Dabeiba Antioquia', 'San Rafael Antioquia',
-  'Cuerpo de bomberos Colombia camión', 'Santo Domingo Antioquia', 'Medellín Antioquia', 'Carretera Colombia', 'San Carlos Antioquia', 'Apartadó Antioquia', 'Hospital Antioquia'
+  'Bomberos Medellín', 'Santo Domingo Antioquia', 'Medellín Antioquia', 'Carretera Colombia', 'San Carlos Antioquia', 'Apartadó Antioquia', 'Hospital Antioquia'
 ];
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
