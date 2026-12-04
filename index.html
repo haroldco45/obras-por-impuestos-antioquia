@@ -1,0 +1,1013 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Obras por Impuestos Antioquia · Vibras Positivas HM</title>
+<meta name="description" content="Cómo funciona Obras por Impuestos, las obras en Antioquia y el Bajo Cauca, cifras de la ART, reconstrucción OXI-R, novedades al día y derecho de petición.">
+<meta name="theme-color" content="#0b2545">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vibras Positivas HM">
+<meta property="og:title" content="Obras por Impuestos Antioquia: cómo funciona, obras y novedades">
+<meta property="og:description" content="Fiducia y Convenio paso a paso, las obras en Caucasia, Nechí, Urabá y el Oriente, cifras ART 2018-2026, reconstrucción OXI-R y noticias que se actualizan solas.">
+<meta property="og:url" content="https://obras-por-impuestos-antioquia.netlify.app/">
+<meta property="og:image" content="https://raw.githubusercontent.com/haroldco45/obras-por-impuestos-antioquia/main/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/haroldco45/obras-por-impuestos-antioquia/main/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0b2545; --navy2:#13315c; --teal:#14a098; --orange:#f39200; --red:#d7263d;
+  --ink:#10182b; --muted:#5b6475; --paper:#f6f3ee; --card:#ffffff; --line:#e4dfd6;
+  --r:18px; --shadow:0 10px 30px rgba(11,37,69,.12);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:Archivo,Inter,sans-serif;line-height:1.1;margin:0 0 .5em}
+a{color:var(--navy2)}
+img{max-width:100%;display:block}
+button,input,select,textarea{font:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 18px}
+
+/* top bar */
+.top{position:sticky;top:0;z-index:50;background:rgba(11,37,69,.94);backdrop-filter:blur(8px);color:#fff}
+.top .row{display:flex;align-items:center;gap:10px;height:56px}
+.brand{font-family:Archivo;font-weight:900;font-size:15px;letter-spacing:.2px;white-space:nowrap}
+.brand b{color:var(--orange)}
+.brand .bs{display:none}
+@media (max-width:460px){.brand .bl{display:none}.brand .bs{display:inline}.brand{font-size:16px}}
+.top .sp{flex:1}
+.pill{border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;border-radius:999px;padding:6px 12px;font-weight:600;font-size:13px;cursor:pointer}
+.pill.on,.pill:hover{background:#fff;color:var(--navy)}
+.nav{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:8px 18px;max-width:1140px;margin:0 auto}
+.nav::-webkit-scrollbar{display:none}
+.nav a{flex:0 0 auto;text-decoration:none;color:#dfe8f5;font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.08)}
+.nav a.act{background:var(--orange);color:#fff}
+
+/* hero */
+.hero{position:relative;min-height:88vh;color:#fff;overflow:hidden;display:flex;align-items:flex-end;background:#0b2545}
+.slides{position:absolute;inset:0}
+.slides .s{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.6s ease;transform:scale(1.08)}
+.slides .s.on{opacity:1;animation:kb 12s ease-out forwards}
+@keyframes kb{from{transform:scale(1.12) translate(1%,1%)}to{transform:scale(1) translate(0,0)}}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,37,69,.25) 0%,rgba(11,37,69,.55) 45%,rgba(11,37,69,.96) 100%)}
+.hero .in{position:relative;z-index:2;padding:110px 0 46px;width:100%}
+.kicker{display:inline-block;background:var(--orange);color:#fff;font-weight:800;font-size:12px;letter-spacing:1.2px;text-transform:uppercase;padding:6px 12px;border-radius:6px}
+.hero h1{font-size:clamp(38px,7.2vw,84px);font-weight:900;margin:.35em 0 .25em;letter-spacing:-1px}
+.hero h1 span{color:var(--orange)}
+.hero p.lead{font-size:clamp(17px,2.2vw,22px);max-width:760px;opacity:.95}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn{border:0;border-radius:12px;padding:13px 18px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.o{background:var(--orange);color:#fff}
+.btn.w{background:#fff;color:var(--navy)}
+.btn.g{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn.n{background:var(--navy);color:#fff}
+.credit{position:absolute;right:12px;bottom:8px;z-index:3;font-size:10.5px;color:rgba(255,255,255,.7);max-width:60%;text-align:right}
+.credit a{color:inherit}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:30px}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:14px}
+.stat b{display:block;font-family:Archivo;font-size:clamp(24px,3.6vw,38px);font-weight:900;color:#fff}
+.stat small{opacity:.85;font-size:12.5px}
+
+/* ticker */
+.ticker{background:var(--orange);color:#fff;overflow:hidden;white-space:nowrap;font-weight:600;font-size:14px}
+.ticker .tk{display:inline-block;padding:10px 0;animation:tick 70s linear infinite}
+.ticker .tk a{color:#fff;text-decoration:none;margin-right:42px}
+.ticker .tk a b{background:rgba(0,0,0,.18);padding:2px 7px;border-radius:5px;margin-right:6px;font-size:12px}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+section{padding:70px 0;scroll-margin-top:100px}
+section.alt{background:#fff}
+section.dark{background:var(--navy);color:#fff}
+.sh{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:26px}
+.sh h2{font-size:clamp(28px,4.2vw,46px);font-weight:900;letter-spacing:-.5px}
+.sh p{color:var(--muted);max-width:640px;margin:0}
+.dark .sh p{color:#c8d4e6}
+.eyebrow{font-weight:800;color:var(--orange);font-size:12.5px;letter-spacing:1.3px;text-transform:uppercase;margin-bottom:6px}
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden;border:1px solid var(--line)}
+.card .b{padding:18px}
+.card h3{font-size:20px}
+.reveal{opacity:0;transform:translateY(26px);transition:all .7s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.src{font-size:12px;color:var(--muted)}
+.src a{color:var(--muted)}
+
+/* Hoy */
+.hoybar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:18px}
+.hoybar .when{font-weight:700}
+.live{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:700;color:var(--red)}
+.live:before{content:"";width:9px;height:9px;border-radius:50%;background:var(--red);animation:pulse 1.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(215,38,61,.6)}100%{box-shadow:0 0 0 12px rgba(215,38,61,0)}}
+.news{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.nw{display:flex;flex-direction:column;text-decoration:none;color:inherit;transition:transform .25s}
+.nw:hover{transform:translateY(-4px)}
+.nw .ph{aspect-ratio:16/9;background:#d9d3c8 center/cover no-repeat;position:relative}
+.nw .ph .tag{position:absolute;left:10px;top:10px;background:var(--navy);color:#fff;font-size:11px;font-weight:800;padding:4px 8px;border-radius:6px;text-transform:uppercase}
+.nw .ph .tag.ant{background:var(--orange)}
+.nw .b h4{font-size:17px;margin:0 0 8px}
+.nw .meta{font-size:12.5px;color:var(--muted)}
+.news .nw:first-child{grid-column:span 2;grid-row:span 2}
+.news .nw:first-child .ph{aspect-ratio:16/10}
+.news .nw:first-child h4{font-size:24px}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 13px;font-weight:600;font-size:13px;cursor:pointer}
+.chip.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.search{flex:1;min-width:220px;border:1px solid var(--line);border-radius:12px;padding:10px 14px;background:#fff}
+.mesa{display:grid;grid-template-columns:1.1fr 1fr;gap:0;border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);margin-top:26px;background:var(--navy);color:#fff}
+.mesa .ph{background:#334 center/cover;min-height:260px}
+.mesa .b{padding:26px}
+.mesa ul{padding-left:18px;margin:10px 0 0}
+.mesa li{margin:6px 0}
+
+/* que es */
+.big{font-family:Archivo;font-weight:900;font-size:clamp(22px,3vw,32px);line-height:1.25}
+.big em{font-style:normal;color:var(--orange)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.photo{border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/3;background:#cfc8bb center/cover}
+.photo.tall{aspect-ratio:3/4}
+.myth{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+.myth .card{border-top:5px solid var(--orange)}
+.myth .card:nth-child(2){border-top-color:var(--teal)}
+.myth .card:nth-child(3){border-top-color:var(--navy)}
+.myth b{font-family:Archivo;font-size:18px;display:block;margin-bottom:6px}
+
+/* como funciona */
+.tabs{display:flex;gap:8px;margin-bottom:18px;flex-wrap:wrap}
+.tab{border:0;border-radius:12px;padding:12px 18px;font-weight:800;cursor:pointer;background:#e9e3d8;color:var(--ink);font-family:Archivo;font-size:16px}
+.tab.on.f{background:var(--teal);color:#fff}
+.tab.on.c{background:var(--navy);color:#fff}
+.tab.on.p{background:var(--orange);color:#fff}
+.mode{display:none}
+.mode.on{display:block;animation:fade .45s}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.step{position:relative;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 18px 16px 18px;box-shadow:var(--shadow)}
+.step:before{counter-increment:s;content:counter(s);position:absolute;top:-14px;left:16px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-family:Archivo;font-weight:900;color:#fff;background:var(--navy)}
+.mode.fid .step:before{background:var(--teal)}
+.mode.pre .step:before{background:var(--orange)}
+.step h4{margin:10px 0 6px;font-size:17px}
+.step .when{display:inline-block;margin-top:8px;font-size:12px;font-weight:700;background:#f1ece3;border-radius:6px;padding:3px 8px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
+.fact{background:#fff;border-radius:14px;padding:16px;border-left:5px solid var(--teal);box-shadow:var(--shadow)}
+.mode.con .fact{border-left-color:var(--navy)}
+.mode.pre .fact{border-left-color:var(--orange)}
+.fact b{font-family:Archivo;font-size:24px;display:block}
+.sectors{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.sectors span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start;margin-top:30px}
+.calc label{font-weight:700;font-size:14px;display:block;margin:10px 0 5px}
+.calc input,.calc select{width:100%;border:1px solid var(--line);border-radius:12px;padding:12px;background:#fff}
+.calc .out{background:var(--navy);color:#fff;border-radius:var(--r);padding:22px}
+.calc .out b{font-family:Archivo;font-size:34px;color:var(--orange);display:block}
+.ok{color:#7be0a5;font-weight:700}.no{color:#ffb3b3;font-weight:700}
+
+/* antioquia */
+.subs{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.sub{position:relative;border-radius:var(--r);overflow:hidden;min-height:300px;color:#fff;display:flex;align-items:flex-end;background:#345 center/cover;box-shadow:var(--shadow)}
+.sub:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(11,37,69,.92))}
+.sub .b{position:relative;z-index:2;padding:16px}
+.sub h3{font-size:19px;margin-bottom:6px}
+.sub p{font-size:13px;margin:0;opacity:.92}
+.sub .n{font-family:Archivo;font-weight:900;font-size:32px;color:var(--orange)}
+.lookup{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.lookup input{flex:1;min-width:220px;border:1px solid var(--line);border-radius:12px;padding:13px;background:#fff}
+.res{margin-top:12px;padding:16px;border-radius:14px;background:#fff;border:1px solid var(--line);display:none}
+.res.on{display:block;animation:fade .3s}
+.mlist{columns:4;column-gap:16px;font-size:14px;margin-top:14px}
+.mlist div{break-inside:avoid;padding:3px 0}
+.mlist .pd{font-weight:700}
+
+/* obras */
+.obras{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.obra .ph{aspect-ratio:16/10;background:#cfc8bb center/cover;position:relative}
+.obra .ph .st{position:absolute;left:10px;top:10px;font-size:11px;font-weight:800;text-transform:uppercase;padding:4px 8px;border-radius:6px;background:#fff;color:var(--navy)}
+.obra .ph .st.e{background:var(--teal);color:#fff}.obra .ph .st.x{background:var(--orange);color:#fff}
+.obra .ph .ct{position:absolute;right:8px;bottom:6px;font-size:10px;color:#fff;text-shadow:0 1px 3px #000;max-width:80%;text-align:right}
+.obra .val{font-family:Archivo;font-weight:900;font-size:22px;color:var(--navy2)}
+.obra .sr{font-size:12px;color:var(--orange);font-weight:800;text-transform:uppercase;letter-spacing:.6px}
+.obra p{font-size:14.5px;margin:.4em 0}
+.ofil{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+
+/* cifras */
+.bars{display:flex;align-items:flex-end;gap:10px;height:280px;padding:10px 0;border-bottom:2px solid rgba(255,255,255,.3)}
+.bar{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+.bar i{display:block;width:100%;background:linear-gradient(180deg,var(--orange),#f7b955);border-radius:8px 8px 0 0;height:0;transition:height 1.2s cubic-bezier(.2,.7,.2,1)}
+.bar small{margin-top:6px;font-size:12px;opacity:.85}
+.bar em{font-style:normal;font-weight:800;font-size:12.5px;margin-bottom:4px}
+.tbl{width:100%;border-collapse:collapse;font-size:14px}
+.tbl th,.tbl td{padding:9px 10px;border-bottom:1px solid rgba(255,255,255,.14);text-align:left}
+.tbl td.r,.tbl th.r{text-align:right}
+.hb{height:8px;background:rgba(255,255,255,.12);border-radius:5px;overflow:hidden;margin-top:4px}
+.hb i{display:block;height:100%;background:var(--teal);width:0;transition:width 1.2s}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:10px 0 30px}
+.kpi{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:16px}
+.kpi b{font-family:Archivo;font-weight:900;font-size:clamp(24px,3.4vw,36px);display:block;color:var(--orange)}
+.emp{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.emp .card .b{padding:16px}
+.emp b{font-family:Archivo;font-size:17px;display:block}
+.emp .v{color:var(--teal);font-weight:800}
+
+/* reconstruccion */
+.rgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.rbox{background:#fff;border-radius:16px;padding:18px;border:1px solid var(--line);box-shadow:var(--shadow)}
+.rbox b{font-family:Archivo;font-weight:900;font-size:clamp(24px,3.2vw,34px);color:var(--red);display:block}
+.gap{background:linear-gradient(120deg,var(--navy),#1d4e89);color:#fff;border-radius:var(--r);padding:24px;margin-top:16px;display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center}
+.gap b{font-family:Archivo;font-size:clamp(34px,5vw,56px);color:var(--orange);font-weight:900;line-height:1}
+
+/* timeline */
+.tl{position:relative;padding-left:26px}
+.tl:before{content:"";position:absolute;left:8px;top:4px;bottom:4px;width:3px;background:linear-gradient(var(--orange),var(--teal))}
+.ti{position:relative;margin-bottom:16px;background:#fff;border-radius:14px;padding:14px 16px;border:1px solid var(--line)}
+.ti:before{content:"";position:absolute;left:-24px;top:18px;width:13px;height:13px;border-radius:50%;background:var(--orange);border:3px solid var(--paper)}
+.ti .d{font-size:12px;font-weight:800;color:var(--orange);text-transform:uppercase;letter-spacing:.6px}
+.ti h4{margin:4px 0;font-size:17px}
+.ti p{margin:0;font-size:14.5px}
+
+/* faq */
+details{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:10px;padding:0 16px}
+summary{cursor:pointer;font-weight:700;padding:15px 0;font-family:Archivo;font-size:17px;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";float:right;font-size:22px;color:var(--orange);line-height:1}
+details[open] summary:after{content:"–"}
+details p{margin:0 0 14px}
+
+/* peticion */
+.pet{display:grid;grid-template-columns:1fr 1.2fr;gap:20px}
+.pet label{font-weight:700;font-size:14px;display:block;margin:10px 0 5px}
+.pet input,.pet select,.pet textarea{width:100%;border:1px solid var(--line);border-radius:12px;padding:11px;background:#fff}
+.pet textarea{min-height:420px;font-size:13.5px;line-height:1.5}
+.to{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+.to label{font-weight:500;display:flex;gap:8px;align-items:flex-start;margin:0}
+.to input{width:auto;margin-top:4px}
+.note{font-size:12.5px;color:var(--muted)}
+
+footer{background:#081a33;color:#b9c6da;padding:40px 0 90px;font-size:14px}
+footer a{color:#fff}
+.fab{position:fixed;right:16px;bottom:16px;z-index:60;display:flex;gap:8px}
+.fab button{border:0;border-radius:999px;padding:12px 16px;font-weight:800;box-shadow:0 8px 24px rgba(0,0,0,.25);cursor:pointer}
+.fab .u{background:var(--orange);color:#fff}
+.fab .s{background:#fff;color:var(--navy)}
+.toast{position:fixed;left:50%;bottom:80px;transform:translateX(-50%) translateY(20px);background:var(--navy);color:#fff;padding:12px 18px;border-radius:12px;opacity:0;transition:.3s;z-index:70;font-weight:600}
+.toast.on{opacity:1;transform:translateX(-50%)}
+.spin{display:inline-block;width:14px;height:14px;border:2px solid #fff;border-right-color:transparent;border-radius:50%;animation:sp .8s linear infinite;vertical-align:-2px}
+@keyframes sp{to{transform:rotate(360deg)}}
+
+@media (max-width:900px){
+  .g3,.g4,.obras,.news,.subs,.emp,.rgrid,.kpis,.stats{grid-template-columns:repeat(2,1fr)}
+  .steps,.facts,.myth{grid-template-columns:1fr 1fr}
+  .split,.calc,.pet,.mesa,.g2{grid-template-columns:1fr}
+  .mlist{columns:2}
+}
+@media (max-width:560px){
+  .g3,.g4,.obras,.news,.subs,.emp,.steps,.facts,.myth{grid-template-columns:1fr}
+  .news .nw:first-child{grid-column:auto;grid-row:auto}
+  .news .nw:first-child h4{font-size:19px}
+  .rgrid,.kpis,.stats{grid-template-columns:1fr 1fr}
+  .gap{grid-template-columns:1fr}
+  .hero{min-height:92vh}
+  .bars{height:210px;gap:5px}.bar em{font-size:10px}.bar small{font-size:10px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap row">
+    <div class="brand"><span class="bl">OBRAS POR IMPUESTOS</span><span class="bs">OxI</span> <b>ANTIOQUIA</b></div>
+    <div class="sp"></div>
+    <button class="pill on" data-lang="es">ES</button>
+    <button class="pill" data-lang="en">EN</button>
+  </div>
+  <nav class="nav" id="nav"></nav>
+</header>
+
+<div class="hero" id="inicio">
+  <div class="slides" id="slides"></div>
+  <div class="wrap in">
+    <span class="kicker" data-t="kicker"></span>
+    <h1 data-th="h1"></h1>
+    <p class="lead" data-t="lead"></p>
+    <div class="cta">
+      <a class="btn o" href="#como" data-t="cta1"></a>
+      <a class="btn w" href="#antioquia" data-t="cta2"></a>
+      <a class="btn g" href="#peticion" data-t="cta3"></a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b data-count="4.8" data-dec="1" data-pre="$" data-suf=" bill."></b><small data-t="st1"></small></div>
+      <div class="stat"><b data-count="604"></b><small data-t="st2"></small></div>
+      <div class="stat"><b data-count="322"></b><small data-t="st3"></small></div>
+      <div class="stat"><b data-count="40" data-suf=" %"></b><small data-t="st4"></small></div>
+    </div>
+  </div>
+  <div class="credit" id="credit"></div>
+</div>
+
+<div class="ticker"><div class="tk" id="ticker"></div></div>
+
+<!-- HOY -->
+<section id="hoy">
+  <div class="wrap">
+    <div class="sh">
+      <div><div class="eyebrow" data-t="hoyEy"></div><h2 data-t="hoyH"></h2><p data-t="hoyP"></p></div>
+    </div>
+    <div class="hoybar">
+      <span class="live" data-t="live"></span>
+      <span class="when" id="nowBog"></span>
+      <span class="note" id="upd"></span>
+    </div>
+    <div class="hoybar">
+      <input class="search" id="q" type="search" data-tp="buscar">
+      <div class="filters" id="nfil"></div>
+    </div>
+    <div class="news" id="news"></div>
+    <div class="mesa reveal" id="mesa">
+      <div class="ph" data-photo="Caucasia Antioquia río Cauca"></div>
+      <div class="b">
+        <div class="eyebrow" data-t="mesaEy"></div>
+        <h3 style="font-size:26px" data-t="mesaH"></h3>
+        <p data-t="mesaP"></p>
+        <ul id="mesaL"></ul>
+        <p class="src" data-t="mesaSrc"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUE ES -->
+<section id="quees" class="alt">
+  <div class="wrap">
+    <div class="split">
+      <div class="reveal">
+        <div class="eyebrow" data-t="qeEy"></div>
+        <h2 style="font-size:clamp(28px,4.2vw,46px)" data-t="qeH"></h2>
+        <p class="big" data-th="qeBig"></p>
+        <p data-t="qeP"></p>
+        <p class="src" data-t="qeSrc"></p>
+      </div>
+      <div class="photo tall reveal" data-photo="Antioquia carretera rural montaña"></div>
+    </div>
+    <div class="myth" id="myth"></div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section id="como">
+  <div class="wrap">
+    <div class="sh"><div><div class="eyebrow" data-t="cfEy"></div><h2 data-t="cfH"></h2><p data-t="cfP"></p></div></div>
+    <div class="tabs">
+      <button class="tab f on" data-mode="fid" data-t="tabF"></button>
+      <button class="tab c" data-mode="con" data-t="tabC"></button>
+      <button class="tab p" data-mode="pre" data-t="tabP"></button>
+    </div>
+    <div class="mode fid on" id="m-fid"></div>
+    <div class="mode con" id="m-con"></div>
+    <div class="mode pre" id="m-pre"></div>
+
+    <div class="calc reveal">
+      <div>
+        <div class="eyebrow" data-t="calcEy"></div>
+        <h3 style="font-size:26px" data-t="calcH"></h3>
+        <label data-t="calcI"></label>
+        <input id="cIng" inputmode="numeric" placeholder="2.500.000.000">
+        <label data-t="calcR"></label>
+        <input id="cRen" inputmode="numeric" placeholder="400.000.000">
+        <label data-t="calcPat"></label>
+        <input id="cPat" inputmode="numeric" placeholder="5.000.000.000">
+        <p class="note" data-t="calcNote"></p>
+      </div>
+      <div class="out" id="cOut"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ANTIOQUIA -->
+<section id="antioquia" class="alt">
+  <div class="wrap">
+    <div class="sh"><div><div class="eyebrow" data-t="anEy"></div><h2 data-t="anH"></h2><p data-t="anP"></p></div></div>
+    <div class="subs" id="subs"></div>
+    <div class="lookup">
+      <input id="mun" type="search" list="munl" data-tp="munPh">
+      <datalist id="munl"></datalist>
+      <button class="btn n" id="munB" data-t="munB"></button>
+    </div>
+    <div class="res" id="munR"></div>
+    <div class="mlist" id="mlist"></div>
+    <p class="note" data-t="munNote"></p>
+  </div>
+</section>
+
+<!-- OBRAS -->
+<section id="obras">
+  <div class="wrap">
+    <div class="sh"><div><div class="eyebrow" data-t="obEy"></div><h2 data-t="obH"></h2><p data-t="obP"></p></div></div>
+    <div class="ofil" id="ofil"></div>
+    <div class="obras" id="obrasG"></div>
+  </div>
+</section>
+
+<!-- CIFRAS -->
+<section id="cifras" class="dark">
+  <div class="wrap">
+    <div class="sh"><div><div class="eyebrow" data-t="ciEy"></div><h2 data-t="ciH"></h2><p data-t="ciP"></p></div></div>
+    <div class="kpis" id="kpis"></div>
+    <div class="grid g2">
+      <div>
+        <h3 data-t="cupoH"></h3>
+        <div class="bars" id="bars"></div>
+        <p class="src" style="color:#9fb0c9" data-t="cupoSrc"></p>
+      </div>
+      <div>
+        <h3 data-t="secH"></h3>
+        <table class="tbl" id="secT"></table>
+        <p class="src" style="color:#9fb0c9" data-t="secSrc"></p>
+      </div>
+    </div>
+    <h3 style="margin-top:40px" data-t="empH"></h3>
+    <div class="emp" id="emp"></div>
+  </div>
+</section>
+
+<!-- RECONSTRUCCION -->
+<section id="oxir" class="alt">
+  <div class="wrap">
+    <div class="sh"><div><div class="eyebrow" data-t="rcEy"></div><h2 data-t="rcH"></h2><p data-t="rcP"></p></div></div>
+    <div class="rgrid" id="rgrid"></div>
+    <div class="gap reveal"><b>$43 bill.</b><div><strong data-t="gapH"></strong><p style="margin:.4em 0 0" data-t="gapP"></p></div></div>
+    <div class="grid g2" style="margin-top:24px" id="rinfo"></div>
+  </div>
+</section>
+
+<!-- NOVEDADES -->
+<section id="novedades">
+  <div class="wrap">
+    <div class="sh"><div><div class="eyebrow" data-t="nvEy"></div><h2 data-t="nvH"></h2><p data-t="nvP"></p></div></div>
+    <div class="split" style="align-items:start">
+      <div class="tl" id="tl"></div>
+      <div>
+        <div class="photo reveal" data-photo="Medellín Antioquia panorama"></div>
+        <div class="card reveal" style="margin-top:16px"><div class="b" id="fip"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="preguntas" class="alt">
+  <div class="wrap">
+    <div class="sh"><div><div class="eyebrow" data-t="fqEy"></div><h2 data-t="fqH"></h2><p data-t="fqP"></p></div></div>
+    <div id="faq"></div>
+  </div>
+</section>
+
+<!-- PETICION -->
+<section id="peticion">
+  <div class="wrap">
+    <div class="sh"><div><div class="eyebrow" data-t="ptEy"></div><h2 data-t="ptH"></h2><p data-t="ptP"></p></div></div>
+    <div class="pet">
+      <div>
+        <label data-t="pNom"></label><input id="pNom" autocomplete="name">
+        <label data-t="pCed"></label><input id="pCed" inputmode="numeric">
+        <label data-t="pMail"></label><input id="pMail" type="email" autocomplete="email">
+        <label data-t="pTel"></label><input id="pTel" inputmode="tel">
+        <label data-t="pMun"></label><input id="pMun" list="munl">
+        <label data-t="pObra"></label><input id="pObra">
+        <label data-t="pAlc"></label><input id="pAlc" type="email" placeholder="contactenos@municipio-antioquia.gov.co">
+        <label data-t="pTo"></label>
+        <div class="to" id="pTo"></div>
+        <div class="cta">
+          <button class="btn o" id="pSend" data-t="pSend"></button>
+          <button class="btn n" id="pCopy" data-t="pCopy"></button>
+          <button class="btn w" id="pWa" style="border:1px solid var(--line)" data-t="pWa"></button>
+        </div>
+        <p class="note" data-t="pNote"></p>
+      </div>
+      <div><label data-t="pTxt"></label><textarea id="pTxt"></textarea></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><strong style="color:#fff;font-family:Archivo;font-size:18px">Vibras Positivas HM</strong><br><span data-t="ft1"></span></p>
+    <p data-t="ft2"></p>
+    <p id="srcs"></p>
+    <p>Harold Augusto Marín Machado · Caucasia, Antioquia · <a href="https://wa.me/573117700431">WhatsApp 311 770 0431</a> · <a href="https://vibraspositivashm.netlify.app/">vibraspositivashm.netlify.app</a></p>
+  </div>
+</footer>
+
+<div class="fab">
+  <button class="s" id="share" data-t="share"></button>
+  <button class="u" id="refresh" data-t="refresh"></button>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+/* ======================= CONFIG ======================= */
+const REPO='haroldco45/obras-por-impuestos-antioquia';
+const RAW=`https://raw.githubusercontent.com/${REPO}/main/`;
+const SITE='https://obras-por-impuestos-antioquia.netlify.app/';
+let L=(()=>{try{return localStorage.getItem('oxi-lang')||'es'}catch(e){return 'es'}})();
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const tx=o=>typeof o==='string'?o:(o[L]||o.es);
+
+/* ======================= TEXTOS ======================= */
+const T={
+es:{
+ nav:[['hoy','Hoy'],['quees','Qué es'],['como','Cómo funciona'],['antioquia','Antioquia'],['obras','Obras'],['cifras','Cifras'],['oxir','Reconstrucción'],['novedades','Novedades'],['preguntas','Preguntas'],['peticion','Petición']],
+ kicker:'Guía ciudadana · actualizada a diciembre de 2026',
+ h1:'Obras por Impuestos <span>Antioquia</span>',
+ lead:'Cómo una empresa paga parte de su impuesto de renta haciendo una vía, un acueducto o un colegio. Qué obras van en Caucasia, Nechí, Urabá y el Oriente. Qué se dijo hoy en la Mesa del Bajo Cauca y Nordeste y qué viene para 2027.',
+ cta1:'Cómo funciona',cta2:'Mi municipio',cta3:'Pedir cuentas',
+ st1:'invertidos en el país 2018–2026',st2:'proyectos en el mecanismo ordinario',st3:'empresas vinculadas',st4:'de los proyectos del país están en Antioquia',
+ hoyEy:'Hoy',hoyH:'Lo último de Obras por Impuestos',hoyP:'Las noticias se buscan solas cada 30 minutos y otra vez cada vez que abres la app.',
+ live:'EN VIVO',buscar:'Buscar en las noticias (ej. Nechí, Hidroituango, convenio)',
+ fAll:'Todo',fAnt:'Antioquia',fNac:'Nacional',
+ upd:'Actualizado',noNews:'No hay noticias con ese filtro.',
+ mesaEy:'4 de diciembre de 2026 · Virtual',mesaH:'Mesa de Obras por Impuestos Bajo Cauca y Nordeste',
+ mesaP:'La Agencia de Renovación del Territorio (ART) presentó a alcaldías, empresas y comunidad las reglas vigentes. Lo más importante:',
+ mesaSrc:'Fuente: presentación de la ART en la Mesa OxI Bajo Cauca y Nordeste, 4 de diciembre de 2026.',
+ qeEy:'Qué es',qeH:'Pagar impuestos con obras',
+ qeBig:'La empresa no paga menos: <em>cambia a dónde va</em> hasta la mitad de su impuesto de renta.',
+ qeP:'En vez de girar todo a la DIAN, el contribuyente financia y ejecuta un proyecto aprobado por el Estado en los municipios más golpeados por el conflicto y la pobreza. Cuando la obra se entrega, la obligación queda pagada. Si incumple, paga el impuesto con intereses y sanciones.',
+ qeSrc:'Base legal: art. 238 de la Ley 1819 de 2016 (fiducia) y art. 800-1 del Estatuto Tributario (convenio), con sus reformas.',
+ cfEy:'Cómo funciona',cfH:'Dos caminos y un banco de proyectos',cfP:'Toca cada opción para ver el paso a paso con las fechas que dio la ART.',
+ tabF:'Opción Fiducia',tabC:'Opción Convenio',tabP:'Cómo se presenta un proyecto',
+ calcEy:'Calculadora',calcH:'¿Tu empresa puede entrar? ¿Con cuánto?',
+ calcI:'Ingresos brutos del año (pesos)',calcR:'Impuesto de renta a cargo (pesos)',calcPat:'Patrimonio contable (pesos, solo para convenio)',
+ calcNote:'Umbral 2026: 33.610 UVT = $1.760.290.140 (UVT 2026: $52.374). Es una guía; la decisión final la toma la ART con tu contador.',
+ anEy:'Antioquia',anH:'El departamento que más usa el mecanismo',anP:'Antioquia tiene 24 municipios PDET en cuatro subregiones, además de municipios ZOMAC en el Oriente, Norte, Nordeste, Occidente y Suroeste.',
+ munPh:'Escribe tu municipio (ej. Caucasia)',munB:'¿Entra mi municipio?',
+ munNote:'En negrita: municipios PDET. Los demás tienen obras de Obras por Impuestos reportadas (ZOMAC). La lista oficial completa de ZOMAC está en el Decreto 1650 de 2017; confírmala en la ART.',
+ obEy:'Obras',obH:'Lo que se está construyendo en Antioquia',obP:'Vías, agua, colegios, primera infancia y bomberos. Fotos reales de cada municipio.',
+ oAll:'Todas',
+ ciEy:'Cifras',ciH:'Los números del mecanismo',ciP:'Datos de la ART (corte preliminar 2026) y de la Gobernación de Antioquia.',
+ cupoH:'Cupo CONFIS por año (miles de millones)',cupoSrc:'Fuentes: MinHacienda, Fundación Ideas para la Paz, Portafolio.',
+ secH:'Proyectos 2018–2026 por sector',secSrc:'Fuente: ART, Resultados mecanismo ordinario 2018–2026 (preliminar, pendiente segundo corte 2026). Valores en millones de pesos.',
+ empH:'Empresas que más aportan en Antioquia',
+ rcEy:'OXI-R · Reconstrucción',rcH:'Obras por Impuestos para reconstruir tras el sismo',rcP:'El terremoto del 10 de agosto de 2026 afectó a más de 490 municipios en 16 departamentos, entre ellos Antioquia. El Decreto Legislativo 1389 de 2026 creó una modalidad temporal que no exige ser ZOMAC ni PDET.',
+ gapH:'brecha de financiación de la reconstrucción',gapP:'El Plan de Acción Específico (PAE) de la UNGRD estima que la recuperación cuesta $50,8 billones. La ART lo resume así: la reconstrucción no la puede hacer el Estado solo.',
+ nvEy:'Novedades',nvH:'Lo que cambió en 2026 y lo que viene',nvP:'Proyectos de ley, cupos, reconstrucción y la discusión sobre ampliar el mecanismo.',
+ fqEy:'Inquietudes',fqH:'Preguntas que la gente hace',fqP:'Las dudas que salen en las mesas y en la calle, respondidas en palabras sencillas.',
+ ptEy:'Derecho de petición',ptH:'Pide cuentas de las obras de tu municipio',ptP:'Arma la petición y envíala de una sola vez a la ART, la Gobernación y tu alcaldía. Tienen 15 días hábiles para responder (10 si pides documentos).',
+ pNom:'Nombre completo',pCed:'Cédula',pMail:'Correo para la respuesta',pTel:'Teléfono',pMun:'Municipio',pObra:'Obra o tema (opcional)',pAlc:'Correo de tu alcaldía (opcional)',pTo:'Se envía a',pTxt:'Texto de la petición (puedes editarlo)',
+ pSend:'Enviar a todos',pCopy:'Copiar texto',pWa:'Compartir por WhatsApp',
+ pNote:'La app no guarda tus datos: todo se queda en tu celular. Si tu correo no abre, copia el texto y pégalo en un correo nuevo.',
+ ft1:'Apps para que la gente entienda y vigile lo público.',ft2:'Información de fuentes públicas: ART, DNP, Gobernación de Antioquia, Cámara de Representantes, FIP y medios. Las fotos son de Wikimedia Commons y de los medios enlazados, con su crédito.',
+ share:'Compartir',refresh:'Actualizar',updating:'Buscando noticias…',updated:'Al día',copied:'Texto copiado',
+ photoBy:'Foto',see:'Ver nota',value:'Valor',status:'Estado',
+ yes:'Sí entra',noM:'No aparece en la lista',
+},
+en:{
+ nav:[['hoy','Today'],['quees','What it is'],['como','How it works'],['antioquia','Antioquia'],['obras','Projects'],['cifras','Numbers'],['oxir','Rebuilding'],['novedades','Updates'],['preguntas','FAQ'],['peticion','Petition']],
+ kicker:'Citizen guide · updated December 2026',
+ h1:'Works for Taxes <span>Antioquia</span>',
+ lead:'How a company pays part of its income tax by building a road, a water system or a school. Which projects are under way in Caucasia, Nechí, Urabá and the East. What was said today at the Bajo Cauca and Nordeste roundtable, and what is coming in 2027.',
+ cta1:'How it works',cta2:'My town',cta3:'Demand answers',
+ st1:'invested nationwide 2018–2026',st2:'projects in the ordinary scheme',st3:'companies involved',st4:'of all projects are in Antioquia',
+ hoyEy:'Today',hoyH:'Latest on Obras por Impuestos',hoyP:'News is fetched automatically every 30 minutes and again every time you open the app.',
+ live:'LIVE',buscar:'Search the news (e.g. Nechí, Hidroituango, convenio)',
+ fAll:'All',fAnt:'Antioquia',fNac:'National',
+ upd:'Updated',noNews:'No news for this filter.',
+ mesaEy:'December 4, 2026 · Online',mesaH:'Works for Taxes Roundtable, Bajo Cauca and Nordeste',
+ mesaP:'The Territorial Renewal Agency (ART) walked mayors, companies and residents through the current rules. Key points:',
+ mesaSrc:'Source: ART presentation at the OxI Bajo Cauca and Nordeste roundtable, December 4, 2026.',
+ qeEy:'What it is',qeH:'Paying taxes with public works',
+ qeBig:'Companies do not pay less: <em>they redirect</em> up to half of their income tax.',
+ qeP:'Instead of paying everything to the tax office (DIAN), the taxpayer funds and builds a state-approved project in the towns hit hardest by conflict and poverty. Once the work is delivered, the tax is considered paid. If it fails, it pays the tax plus interest and penalties.',
+ qeSrc:'Legal basis: art. 238 of Law 1819 of 2016 (trust option) and art. 800-1 of the Tax Code (agreement option), as amended.',
+ cfEy:'How it works',cfH:'Two routes and one project bank',cfP:'Tap each option to see the step-by-step process with the dates given by ART.',
+ tabF:'Trust option',tabC:'Agreement option',tabP:'How a project is submitted',
+ calcEy:'Calculator',calcH:'Can your company take part? With how much?',
+ calcI:'Gross income for the year (COP)',calcR:'Income tax due (COP)',calcPat:'Book equity (COP, agreement option only)',
+ calcNote:'2026 threshold: 33,610 UVT = COP 1,760,290,140 (UVT 2026: COP 52,374). This is a guide; ART and your accountant have the final word.',
+ anEy:'Antioquia',anH:'The department that uses the scheme the most',anP:'Antioquia has 24 PDET towns in four subregions, plus ZOMAC towns in the East, North, Northeast, West and Southwest.',
+ munPh:'Type your town (e.g. Caucasia)',munB:'Is my town eligible?',
+ munNote:'Bold: PDET towns. The rest have reported Works for Taxes projects (ZOMAC). The full official ZOMAC list is in Decree 1650 of 2017; confirm with ART.',
+ obEy:'Projects',obH:'What is being built in Antioquia',obP:'Roads, water, schools, early childhood and fire trucks. Real photos of each town.',
+ oAll:'All',
+ ciEy:'Numbers',ciH:'The scheme in figures',ciP:'ART data (preliminary 2026 cut) and Antioquia Governor’s Office.',
+ cupoH:'Annual CONFIS cap (COP billions)',cupoSrc:'Sources: Ministry of Finance, Ideas for Peace Foundation, Portafolio.',
+ secH:'2018–2026 projects by sector',secSrc:'Source: ART, ordinary scheme results 2018–2026 (preliminary). Values in COP millions.',
+ empH:'Top contributing companies in Antioquia',
+ rcEy:'OXI-R · Rebuilding',rcH:'Works for Taxes to rebuild after the earthquake',rcP:'The August 10, 2026 earthquake hit more than 490 towns in 16 departments, including Antioquia. Legislative Decree 1389 of 2026 created a temporary option that does not require ZOMAC or PDET status.',
+ gapH:'rebuilding funding gap',gapP:'The UNGRD Specific Action Plan (PAE) puts recovery at COP 50.8 trillion. ART sums it up: the State cannot rebuild alone.',
+ nvEy:'Updates',nvH:'What changed in 2026 and what is next',nvP:'Bills, caps, rebuilding and the debate on widening the scheme.',
+ fqEy:'Questions',fqH:'What people ask',fqP:'Doubts raised at roundtables and on the street, answered plainly.',
+ ptEy:'Right of petition',ptH:'Ask about the projects in your town',ptP:'Build the petition and send it at once to ART, the Governor’s Office and your town hall. They have 15 working days to answer (10 for documents).',
+ pNom:'Full name',pCed:'ID number',pMail:'Email for the reply',pTel:'Phone',pMun:'Town',pObra:'Project or topic (optional)',pAlc:'Your town hall email (optional)',pTo:'Sent to',pTxt:'Petition text (editable, in Spanish as required)',
+ pSend:'Send to all',pCopy:'Copy text',pWa:'Share on WhatsApp',
+ pNote:'The app stores nothing: your data stays on your phone. If your mail app does not open, copy the text into a new email.',
+ ft1:'Apps that help people understand and watch over public affairs.',ft2:'Information from public sources: ART, DNP, Antioquia Governor’s Office, House of Representatives, FIP and the press. Photos from Wikimedia Commons and linked outlets, credited.',
+ share:'Share',refresh:'Refresh',updating:'Fetching news…',updated:'Up to date',copied:'Text copied',
+ photoBy:'Photo',see:'Read',value:'Value',status:'Status',
+ yes:'Eligible',noM:'Not on the list',
+}};
+
+/* ======================= DATOS ======================= */
+const MESA=[
+ {es:'Hay 170 municipios PDET y 344 ZOMAC en el país, más los departamentos amazónicos de menos de 85.000 habitantes.',en:'There are 170 PDET and 344 ZOMAC towns nationwide, plus Amazon departments under 85,000 people.'},
+ {es:'Resultados 2018–2026: $4,80 billones, 604 proyectos, 322 empresas y 298 municipios beneficiados (preliminar).',en:'2018–2026 results: COP 4.80 trillion, 604 projects, 322 companies, 298 towns (preliminary).'},
+ {es:'Cierre del banco de proyectos: fiducia el 15 de febrero; convenio el 1 de marzo y el 1 de agosto.',en:'Project bank deadlines: trust on February 15; agreement on March 1 and August 1.'},
+ {es:'Un proyecto devuelto para ajustes tiene hasta 6 meses para seguir en el banco.',en:'A project returned for changes can stay in the bank for up to 6 months.'},
+ {es:'Nueva modalidad OXI-R para reconstruir tras el sismo del 10 de agosto: brecha de más de $43 billones.',en:'New OXI-R option to rebuild after the August 10 quake: a gap of over COP 43 trillion.'}
+];
+const MYTH=[
+ {h:{es:'No es un descuento',en:'Not a tax cut'},p:{es:'La empresa paga lo mismo. Solo que hasta el 50 % se convierte en una obra que la gente ve.',en:'The company pays the same. Up to 50% simply becomes a visible public work.'}},
+ {h:{es:'No es una donación',en:'Not a donation'},p:{es:'Es una forma de pago del impuesto de renta, con reglas, plazos, gerente e interventor.',en:'It is a way to pay income tax, with rules, deadlines, a manager and an auditor.'}},
+ {h:{es:'No es en cualquier parte',en:'Not just anywhere'},p:{es:'Solo en municipios PDET, ZOMAC o amazónicos pequeños; y desde 2026, en zonas del sismo (OXI-R).',en:'Only in PDET, ZOMAC or small Amazon towns; and since 2026, in quake-hit areas (OXI-R).'}}
+];
+const SECT={es:['Energía','Infraestructura de transporte','Educación pública','Salud pública','Agua potable, saneamiento y alcantarillado','Infraestructura cultural','Infraestructura deportiva','Bienes públicos rurales e infraestructura productiva','Adaptación al cambio climático, gestión del riesgo y pago por servicios ambientales','Tecnologías de la información','Seguridad alimentaria y nutrición','Negocios verdes','Infraestructura para el acceso a la justicia','Infraestructura turística sostenible'],
+en:['Energy','Transport infrastructure','Public education','Public health','Drinking water, sanitation and sewerage','Cultural infrastructure','Sports infrastructure','Rural public goods and productive infrastructure','Climate adaptation, risk management and payment for environmental services','Information technology','Food security and nutrition','Green businesses','Access-to-justice infrastructure','Sustainable tourism infrastructure']};
+const MODES={
+ fid:{
+  facts:[{b:'50 %',p:{es:'del impuesto de renta se puede depositar en un patrimonio autónomo (fiducia)',en:'of income tax can be deposited in a trust'}},{b:'15 feb',p:{es:'cierre del banco de proyectos para fiducia (Decreto 2621 de 2022)',en:'trust project bank deadline (Decree 2621 of 2022)'}},{b:'33.610 UVT',p:{es:'ingresos brutos mínimos ($1.760 millones en 2026)',en:'minimum gross income (COP 1.76 billion in 2026)'}}],
+  intro:{es:'La empresa deposita en una fiducia el dinero que le iba a pagar a la DIAN. Con ese dinero se contrata y construye la obra. Para 2025 el CONFIS dejó $900.000 millones del cupo para fiducia y $200.000 millones para convenio: es la opción más usada.',en:'The company deposits in a trust the money it would have paid to DIAN. That money funds and builds the project. In 2025 CONFIS assigned COP 900 billion of the cap to trusts and 200 billion to agreements: it is the most used option.'},
+  steps:[
+   {h:{es:'Banco de proyectos',en:'Project bank'},p:{es:'La ART publica los proyectos ya viables en municipios PDET y ZOMAC.',en:'ART publishes viable projects in PDET and ZOMAC towns.'},w:{es:'Cierra el 15 de febrero',en:'Closes Feb 15'}},
+   {h:{es:'La empresa escoge',en:'Company picks'},p:{es:'Elige uno o varios proyectos (sola o con otras empresas) y pide la vinculación.',en:'Chooses one or more projects (alone or with others) and applies.'},w:{es:'Primer trimestre',en:'First quarter'}},
+   {h:{es:'Aprobación',en:'Approval'},p:{es:'La ART, con el DNP y el cupo CONFIS, aprueba la vinculación.',en:'ART, with DNP and the CONFIS cap, approves it.'},w:{es:'Según cupo',en:'Subject to cap'}},
+   {h:{es:'Depósito = pago',en:'Deposit = payment'},p:{es:'El dinero va a la fiducia en las fechas de pago de renta. Ese depósito extingue la obligación.',en:'Money goes into the trust on income tax due dates. The deposit settles the tax.'},w:{es:'Fechas de renta',en:'Tax due dates'}},
+   {h:{es:'Gerente e interventor',en:'Manager and auditor'},p:{es:'Se contratan el gerente del proyecto y la interventoría que vigila la obra.',en:'A project manager and an independent auditor are hired.'},w:{es:'Antes de obra',en:'Before works'}},
+   {h:{es:'Obra y entrega',en:'Build and hand over'},p:{es:'Se construye y se entrega a la entidad que la va a operar y mantener.',en:'It is built and handed to the entity that runs and maintains it.'},w:{es:'Según cronograma',en:'Per schedule'}}
+  ]},
+ con:{
+  facts:[{b:'50 %',p:{es:'del impuesto de renta se paga con Títulos para la Renovación del Territorio (TRT); también el 100 % de deudas, o se venden en el mercado',en:'of income tax payable with Territorial Renewal Bonds (TRT); also 100% of debts, or sold on the market'}},{b:'30 %',p:{es:'el proyecto no puede valer más del 30 % del patrimonio contable de la empresa',en:'project cannot exceed 30% of the company’s book equity'}},{b:'1 mar · 1 ago',p:{es:'cierres del banco para convenio (Decreto 1208 de 2022)',en:'agreement bank deadlines (Decree 1208 of 2022)'}}],
+  intro:{es:'Personas naturales o jurídicas con ingresos brutos superiores a 33.610 UVT hacen la obra con recursos propios, mediante un convenio con la Entidad Nacional Competente (ENC). Al entregarla, la DIAN les expide TRT. Normas: art. 800-1 ET (Ley 2010 de 2019, Decreto 1147 de 2020), art. 34 Ley 2155 de 2021 (Decreto 1208 de 2022) y art. 26 Ley 2277 de 2022 (Decreto 1458 de 2023).',en:'Individuals or companies with gross income above 33,610 UVT build the project with their own funds under an agreement with the competent national entity (ENC). On delivery, DIAN issues TRT bonds. Rules: art. 800-1 Tax Code (Law 2010/2019, Decree 1147/2020), art. 34 Law 2155/2021 (Decree 1208/2022) and art. 26 Law 2277/2022 (Decree 1458/2023).'},
+  steps:[
+   {h:{es:'Publicación del banco',en:'Bank published'},p:{es:'La ART publica el banco de proyectos.',en:'ART publishes the project bank.'},w:{es:'Marzo y agosto',en:'March and August'}},
+   {h:{es:'Manifestación de interés',en:'Expression of interest'},p:{es:'Las empresas dicen en qué proyecto quieren entrar.',en:'Companies state which project they want.'},w:{es:'Marzo y agosto',en:'March and August'}},
+   {h:{es:'Aprobación por la ART',en:'ART approval'},p:{es:'Acto administrativo que aprueba la suscripción de los convenios.',en:'Administrative act approving the agreements.'},w:{es:'Mayo y octubre',en:'May and October'}},
+   {h:{es:'Firma del convenio',en:'Agreement signed'},p:{es:'Contribuyente y ENC firman el convenio.',en:'Taxpayer and ENC sign the agreement.'},w:{es:'30 días, prórroga de 15',en:'30 days, +15 extension'}},
+   {h:{es:'Contratación y obra',en:'Contracting and works'},p:{es:'La empresa contrata, ejecuta y entrega el proyecto.',en:'The company contracts, builds and delivers.'},w:{es:'Según cronograma',en:'Per schedule'}},
+   {h:{es:'Certificado y TRT',en:'Certificate and TRT'},p:{es:'La ENC certifica el recibo a satisfacción y la DIAN expide los TRT.',en:'ENC certifies delivery and DIAN issues TRT bonds.'},w:{es:'Al entregar',en:'On delivery'}}
+  ]},
+ pre:{
+  facts:[{b:'MGA Web',p:{es:'plataforma del DNP donde se formula el proyecto; se puede presentar todo el año',en:'DNP platform for project design; open all year'}},{b:'28 días',p:{es:'suma de plazos de revisión: ART 3, ENC 15 y DNP 10 días',en:'total review time: ART 3, ENC 15 and DNP 10 days'}},{b:'6 meses',p:{es:'máximo de permanencia en el banco si el proyecto es devuelto para ajustes',en:'maximum stay in the bank if returned for changes'}}],
+  intro:{es:'Cualquier alcaldía, la Gobernación o una empresa puede formular un proyecto. Así lo explicó la ART en la Mesa del 4 de diciembre. ProAntioquia anunció que el banco para 2027 se abre en febrero de 2027.',en:'Any town hall, the Governor’s Office or a company can design a project. This is how ART explained it on December 4. ProAntioquia said the 2027 bank opens in February 2027.'},
+  steps:[
+   {h:{es:'Presentación en MGA Web',en:'Submit in MGA Web'},p:{es:'El formulador (entidad pública o contribuyente) sube el proyecto.',en:'The proponent (public entity or taxpayer) uploads the project.'},w:{es:'Permanente',en:'Year-round'}},
+   {h:{es:'Verificar requisitos',en:'Check requirements'},p:{es:'La ART revisa y lo transfiere al PIIP.',en:'ART checks it and moves it to PIIP.'},w:{es:'ART · 3 días',en:'ART · 3 days'}},
+   {h:{es:'Viabilidad',en:'Feasibility'},p:{es:'La Entidad Nacional Competente (el ministerio del sector) da la viabilidad.',en:'The sector ministry (ENC) approves feasibility.'},w:{es:'ENC · 15 días',en:'ENC · 15 days'}},
+   {h:{es:'Viabilidad definitiva',en:'Final feasibility'},p:{es:'El DNP emite el concepto definitivo.',en:'DNP issues the final opinion.'},w:{es:'DNP · 10 días',en:'DNP · 10 days'}},
+   {h:{es:'Registro y publicación',en:'Registration'},p:{es:'DNP y ART lo registran en el banco y lo publican para las empresas.',en:'DNP and ART register and publish it for companies.'},w:{es:'Máx. 15 de febrero',en:'By Feb 15'}},
+   {h:{es:'Buscar empresas',en:'Find companies'},p:{es:'Con el proyecto en el banco, alcaldías y gremios buscan contribuyentes que lo financien.',en:'Once in the bank, towns and business groups look for funders.'},w:{es:'Feb – ago',en:'Feb – Aug'}}
+  ]}
+};
+const SUBS=[
+ {n:13,h:{es:'Bajo Cauca y Nordeste',en:'Bajo Cauca & Nordeste'},p:{es:'Amalfi, Anorí, Briceño, Cáceres, Caucasia, El Bagre, Ituango, Nechí, Remedios, Segovia, Tarazá, Valdivia y Zaragoza. La FIP la ubica entre las subregiones más beneficiadas.',en:'Amalfi, Anorí, Briceño, Cáceres, Caucasia, El Bagre, Ituango, Nechí, Remedios, Segovia, Tarazá, Valdivia and Zaragoza. FIP ranks it among the top beneficiaries.'},q:'Caucasia Antioquia'},
+ {n:8,h:{es:'Urabá Antioqueño',en:'Urabá'},p:{es:'Apartadó, Carepa, Chigorodó, Dabeiba, Mutatá, Necoclí, San Pedro de Urabá y Turbo. Aquí está el alcantarillado de Nueva Colonia.',en:'Apartadó, Carepa, Chigorodó, Dabeiba, Mutatá, Necoclí, San Pedro de Urabá and Turbo. Home of the Nueva Colonia sewer project.'},q:'Turbo Antioquia'},
+ {n:2,h:{es:'Chocó (Atrato antioqueño)',en:'Chocó (Antioquia’s Atrato)'},p:{es:'Murindó y Vigía del Fuerte, en la subregión PDET Chocó.',en:'Murindó and Vigía del Fuerte, in the Chocó PDET subregion.'},q:'Río Atrato'},
+ {n:1,h:{es:'Sur de Bolívar',en:'South Bolívar'},p:{es:'Yondó, en el Magdalena Medio antioqueño.',en:'Yondó, in Antioquia’s Middle Magdalena.'},q:'Río Magdalena Barrancabermeja'}
+];
+const PDET=['Amalfi','Anorí','Briceño','Cáceres','Caucasia','El Bagre','Ituango','Nechí','Remedios','Segovia','Tarazá','Valdivia','Zaragoza','Apartadó','Carepa','Chigorodó','Dabeiba','Mutatá','Necoclí','San Pedro de Urabá','Turbo','Murindó','Vigía del Fuerte','Yondó'];
+const ZOMACOX=['Abejorral','Alejandría','Angostura','Caicedo','Cocorná','Concepción','Granada','Guadalupe','Nariño','San Andrés de Cuerquia','San Carlos','San Luis','San Rafael','San Roque','Santo Domingo','Sonsón','Toledo','Yalí'];
+const OBRAS=[
+ {sr:'Bajo Cauca',st:'x',h:{es:'Vía Colorado – Nechí (etapa 2)',en:'Colorado – Nechí road (phase 2)'},v:'$43.964 M',p:{es:'5,4 km entre Campo Alegre (Ruta 25, Caucasia) y Nechí. 28.000 personas beneficiadas. Siete empresas: Contegral, Alimentos Finca, Mineros Aluvial, EPM, Inversiones Pinamar, Grupo Argos y Logitrans. Primera piedra: 19 de octubre de 2026.',en:'5.4 km between Campo Alegre (Route 25, Caucasia) and Nechí. 28,000 people benefit. Seven companies. Groundbreaking: October 19, 2026.'},q:'Nechí Antioquia',u:'https://www.grupoargos.com/noticias/con-obras-por-impuestos-comienza-el-mejoramiento-de-la-via-colorado-nechi-con-la-que-se-beneficiaran-28-000-personas/'},
+ {sr:'Bajo Cauca',st:'e',h:{es:'Dotación de 36 CDI',en:'Equipment for 36 childcare centers'},v:'ICBF',p:{es:'Centros de Desarrollo Infantil de Amalfi, Briceño, Cáceres, Caucasia, El Bagre, Nechí, Remedios, Segovia, Tarazá y Zaragoza. Entrega en el CDI Los Camellitos de Caucasia.',en:'Childcare centers in 10 towns of Bajo Cauca and Nordeste. Handed over at CDI Los Camellitos, Caucasia.'},q:'Caucasia Antioquia',u:'https://www.icbf.gov.co/node/158801'},
+ {sr:'Bajo Cauca',st:'x',h:{es:'Dos acueductos en Nechí',en:'Two water systems in Nechí'},v:'2026',p:{es:'Parte del paquete de proyectos que lidera Antioquia, junto con material pedagógico para colegios de 21 municipios del Bajo Cauca, Urabá y Suroeste.',en:'Part of Antioquia’s package, with teaching materials for schools in 21 towns.'},q:'Río Nechí',u:'https://www.elespectador.com/colombia/mas-regiones/antioquia-lleva-la-delantera-del-desarrollo-en-colombia-con-el-modelo-de-obras-por-impuestos/'},
+ {sr:'Bajo Cauca',st:'x',h:{es:'Colegio en El Bagre',en:'School in El Bagre'},v:'$38.700 M',p:{es:'Construcción de un colegio, entre los proyectos viabilizados en 2025.',en:'New school among the projects approved in 2025.'},q:'El Bagre Antioquia',u:'https://www.elcolombiano.com/antioquia/obras-por-impuestos-antioquia-DE27010416'},
+ {sr:'Nordeste',st:'x',h:{es:'Vía Amalfi – Chorritos',en:'Amalfi – Chorritos road'},v:'+$36.000 M',p:{es:'Inicio de obras de mejoramiento en el Nordeste antioqueño.',en:'Upgrade works started in the Nordeste.'},q:'Amalfi Antioquia',u:'https://www.semana.com/economia/capsulas/articulo/obras-por-impuestos-impulsa-mejoramiento-de-corredor-vial-en-el-bajo-cauca/202613/'},
+ {sr:'Nordeste',st:'x',h:{es:'Placa huella en Anorí',en:'Rural concrete track in Anorí'},v:'2,4 km',p:{es:'Vereda La Casita. Aprobado en el primer corte de 2026.',en:'La Casita village. Approved in the first 2026 round.'},q:'Anorí Antioquia',u:'https://www.elcolombiano.com/antioquia/proyectos-obras-por-impuestos-antioquia-2026-GA33665773'},
+ {sr:'Urabá',st:'x',h:{es:'Alcantarillado de Nueva Colonia, Turbo',en:'Nueva Colonia sewer, Turbo'},v:'+$112.000 M',p:{es:'El proyecto de Obras por Impuestos más grande del país. Lidera Grupo Argos con aliados.',en:'The largest Works for Taxes project in the country. Led by Grupo Argos and partners.'},q:'Turbo Antioquia',u:'https://www.valoraanalitik.com/?p=598525'},
+ {sr:'Urabá',st:'e',h:{es:'1.284 computadores para colegios',en:'1,284 computers for schools'},v:'Celsia',p:{es:'49 sedes educativas de Carepa, Chigorodó y San Pedro de Urabá; 10.522 estudiantes.',en:'49 schools in Carepa, Chigorodó and San Pedro de Urabá; 10,522 students.'},q:'Chigorodó',u:'https://antioquia.gov.co/oculto-secretaria-educacion/instituciones-educativas-de-uraba-recibieron-dotacion-de-equipos-de-computo-gracias-al-mecanismo-de-obras-por-impuestos'},
+ {sr:'Occidente',st:'e',h:{es:'Vía Dabeiba – Camparrusia',en:'Dabeiba – Camparrusia road'},v:'Tramo 2',p:{es:'Segundo tramo entregado; conecta con las vías 4G entre Occidente y Urabá.',en:'Second section delivered; links to 4G highways between the West and Urabá.'},q:'Dabeiba Antioquia',u:'https://www.elcolombiano.com/negocios/empresas/pavimentan-via-dabeiba-caparrusia-en-antioquia-PC27438034'},
+ {sr:'Oriente',st:'x',h:{es:'Vías de San Carlos y San Rafael',en:'San Carlos and San Rafael roads'},v:'$34.150 M',p:{es:'Aporte de Hidroituango para rehabilitar vías: Narices – Juanes – El Jordán – La Holanda; El Peñol – Guatapé – El Bizcocho – San Rafael; San Roque – San Lorenzo – La Palma.',en:'Hidroituango funding to rehabilitate rural roads in the East.'},q:'San Rafael Antioquia',u:'https://www.larepublica.co/empresas/hidroituango-bajo-la-modalidad-de-fiducia-ha-asumido-el-compromiso-de-llegar-a-55-municipios-de-antioquia-a-traves-de-10-proyectos-4369290'},
+ {sr:'Varias',st:'e',h:{es:'18 carros de bomberos',en:'18 fire trucks'},v:'$16.962 M',p:{es:'Financiados por Incolmotos Yamaha para Abejorral, Alejandría, Angostura, Anorí, Briceño, Caicedo, Cocorná, Concepción, Dabeiba, Granada, Guadalupe, Mutatá, Nariño, San Andrés de Cuerquia, San Luis, San Rafael, Toledo y Yalí.',en:'Funded by Incolmotos Yamaha for 18 PDET and ZOMAC towns.'},q:'Cuerpo de bomberos Colombia camión',u:'https://www.semana.com/mejor-colombia/articulo/antioquia-toma-la-delantera-y-lidera-las-obras-por-impuestos-en-el-pais/202600/'},
+ {sr:'Norte',st:'e',h:{es:'Vía Santo Domingo – La Quiebra',en:'Santo Domingo – La Quiebra road'},v:'OxI',p:{es:'Vía terminada con Obras por Impuestos, mostrada por la Gobernación como ejemplo del mecanismo.',en:'Road completed under the scheme, showcased by the Governor’s Office.'},q:'Santo Domingo Antioquia',u:'https://www.elcolombiano.com/antioquia/proyectos-obras-por-impuestos-antioquia-2026-GA33665773'}
+];
+const CUPO=[[2018,250],[2019,250],[2020,250],[2021,250],[2022,500],[2023,800],[2024,1000],[2025,1100],[2026,1140]];
+const SECTAB=[['Transporte','Transport',151,2022441.60],['Educación','Education',269,1410529.74],['Vivienda, ciudad y territorio','Housing',51,433693.70],['Minas y energía','Mines & energy',54,347090.63],['Educación – ICBF','Education – ICBF',39,244959.85],['Gestión del riesgo','Risk management',15,145416.69],['Pago por servicios ambientales','Environmental services',9,80979.89],['Educación – Trabajo','Education – Labor',4,47356.23],['TIC','ICT',3,43167.97],['Salud','Health',8,20634.49],['Deporte','Sport',1,3556.80]];
+const KPIS=[
+ {b:'27',p:{es:'proyectos aprobados en Antioquia en 2026 por $337.000 millones',en:'projects approved in Antioquia in 2026, COP 337 billion'}},
+ {b:'44,6 %',p:{es:'del cupo nacional se lo llevó Antioquia en el primer corte de 2026 (23 proyectos, $267.831 M)',en:'of the national cap went to Antioquia in the first 2026 round'}},
+ {b:'+$1,4 bill.',p:{es:'recibidos por Antioquia desde 2018, cerca del 20 % del total del país',en:'received by Antioquia since 2018, about 20% of the national total'}},
+ {b:'87',p:{es:'empresas han participado en Antioquia desde 2024 (66 proyectos, cerca de $1 billón)',en:'companies involved in Antioquia since 2024 (66 projects, ~COP 1 trillion)'}}
+];
+const EMP=[
+ {b:'Sociedad Hidroituango',v:'$96.220 M',p:{es:'13 proyectos en 2026. Mayor aportante del país bajo el mecanismo.',en:'13 projects in 2026. Largest contributor in the country.'}},
+ {b:'Grupo EPM',v:'$52.880 M',p:{es:'14 de sus 19 proyectos de 2026 están en Antioquia, por $186.944 millones en total.',en:'14 of its 19 projects in 2026 are in Antioquia (COP 186.9 billion total).'}},
+ {b:'Grupo Argos y aliados',v:'10 proyectos',p:{es:'Nueva Colonia en Turbo y la vía Colorado – Nechí, entre otros.',en:'Nueva Colonia in Turbo and the Colorado – Nechí road, among others.'}},
+ {b:'Mineros',v:'Bajo Cauca',p:{es:'Entre los que más aportan en Antioquia; socio de la vía a Nechí.',en:'Among the top contributors; partner in the Nechí road.'}},
+ {b:'Incolmotos Yamaha',v:'$16.962 M',p:{es:'18 vehículos para bomberos voluntarios.',en:'18 fire trucks for volunteer firefighters.'}},
+ {b:'Celsia',v:'Urabá',p:{es:'Computadores para colegios de Urabá.',en:'Computers for Urabá schools.'}},
+ {b:'Hocol',v:'~$17.000 M',p:{es:'2023–2024 en Nordeste, Occidente y Urabá.',en:'2023–2024 in the Nordeste, West and Urabá.'}},
+ {b:'Seguros Sura',v:'8 proyectos',p:{es:'Más de $30.000 millones en varias regiones del país.',en:'Over COP 30 billion across several regions.'}}
+];
+const RC=[
+ {b:'+700 mil',p:{es:'personas afectadas',en:'people affected'}},
+ {b:'255.079',p:{es:'viviendas afectadas: 203.301 averiadas y 51.778 destruidas',en:'homes hit: 203,301 damaged, 51,778 destroyed'}},
+ {b:'9,6 M',p:{es:'personas con servicios de agua y saneamiento afectados',en:'people with water and sanitation disrupted'}},
+ {b:'5.309',p:{es:'sedes educativas dañadas; 547 deben reconstruirse completas',en:'school sites damaged; 547 need full rebuild'}},
+ {b:'482',p:{es:'establecimientos de salud afectados',en:'health facilities affected'}},
+ {b:'182',p:{es:'escenarios deportivos afectados',en:'sports venues affected'}},
+ {b:'641',p:{es:'infraestructuras viales: 521 vías, 102 puentes vehiculares, 13 peatonales y 5 aeropuertos',en:'road assets: 521 roads, 102 bridges, 13 footbridges, 5 airports'}},
+ {b:'$50,8 bill.',p:{es:'costo estimado de la recuperación (PAE)',en:'estimated recovery cost (PAE)'}}
+];
+const RINFO=[
+ {h:{es:'Cómo funciona OXI-R',en:'How OXI-R works'},p:{es:'Mantiene las opciones fiducia y convenio. Los proyectos deben estar en municipios de la declaratoria de emergencia, atender daños del sismo, ser inversión pública, estar en el banco de proyectos con viabilidad del ministerio y concepto del DNP, y no tener ya financiación pública. La empresa no tiene que haber sido afectada.',en:'Keeps both trust and agreement options. Projects must be in towns under the emergency, address quake damage, be public investment, be in the bank with ministry and DNP approval, and lack other public funding.'}},
+ {h:{es:'Plata disponible',en:'Funding'},p:{es:'Para 2026 hay hasta $200.000 millones del CONFIS; para 2027 el Gobierno proyecta hasta $10 billones para las zonas de la emergencia. Al menos 35 % del cupo especial se reserva para municipios de quinta y sexta categoría. Primer caso: Davivienda y la Federación de Cafeteros, $25.000 millones para 120 casas cafeteras.',en:'Up to COP 200 billion in 2026; up to COP 10 trillion projected for 2027. At least 35% reserved for 5th and 6th category towns. First case: Davivienda and the Coffee Federation, COP 25 billion for 120 homes.'}}
+];
+const TL=[
+ {d:'4 dic 2026',h:{es:'Mesa OxI Bajo Cauca y Nordeste',en:'Bajo Cauca & Nordeste roundtable'},p:{es:'La ART presenta resultados 2018–2026 ($4,80 billones, 604 proyectos) y la nueva modalidad OXI-R.',en:'ART presents 2018–2026 results and the OXI-R option.'}},
+ {d:'3 dic 2026',h:{es:'Primer proyecto de vivienda rural OXI-R',en:'First OXI-R rural housing project'},p:{es:'Davivienda y la Federación de Cafeteros: $25.000 millones para reconstruir 120 casas.',en:'Davivienda and the Coffee Federation: COP 25 billion for 120 homes.'}},
+ {d:'1 dic 2026',h:{es:'La FIP lanza El Pulso de Obras por Impuestos',en:'FIP launches the Works for Taxes Pulse'},p:{es:'Encuesta a empresas: beneficios y alertas de sostenibilidad y seguridad.',en:'Company survey: benefits and sustainability and security warnings.'}},
+ {d:'27 oct 2026',h:{es:'Primer debate a proyecto para ampliar el mecanismo',en:'Bill to widen the scheme passes first debate'},p:{es:'Comisión Tercera de la Cámara aprueba por unanimidad el proyecto de Diego Fran Ariza: obras donde operan las empresas, sin limitarse a PDET y ZOMAC, e incluye distritos. Hubo advertencias por el impacto fiscal; falta aval fiscal.',en:'House Third Committee unanimously backs Diego Fran Ariza’s bill: works wherever companies operate, plus districts. Fiscal concerns were raised.'}},
+ {d:'Oct 2026',h:{es:'ProAntioquia prepara proyectos 2027',en:'ProAntioquia prepares 2027 projects'},p:{es:'Estructura proyectos para el banco que abre en febrero de 2027 y lleva su modelo a Caldas, Tolima, Valle y Bolívar.',en:'Preparing projects for the February 2027 bank and exporting its model.'}},
+ {d:'1 oct 2026',h:{es:'PL 211 de 2025 Cámara, listo para segundo debate',en:'Bill 211/2025 ready for second debate'},p:{es:'Enmienda a la ponencia del proyecto que crea una ley integral de Obras por Impuestos; revisa la asignación del cupo CONFIS y la reconstrucción.',en:'Amended report on the bill for a comprehensive Works for Taxes law.'}},
+ {d:'9 sep 2026',h:{es:'Decreto Legislativo 1389: OXI-R',en:'Legislative Decree 1389: OXI-R'},p:{es:'Obras por Impuestos para la Reconstrucción tras el sismo del 10 de agosto; manual operativo en octubre.',en:'Works for Taxes for post-quake rebuilding; operating manual in October.'}},
+ {d:'31 jul 2026',h:{es:'Antioquia pide ampliar el cupo',en:'Antioquia asks for a bigger cap'},p:{es:'El gobernador Andrés Julián Rendón propuso al presidente electo Abelardo De La Espriella ampliar el cupo y extender el mecanismo a municipios de cuarta, quinta y sexta categoría.',en:'Governor Andrés Julián Rendón proposed to President-elect Abelardo De La Espriella a larger cap and coverage for 4th–6th category towns.'}},
+ {d:'18 feb 2026',h:{es:'Antioquia, campeona del primer corte',en:'Antioquia tops the first round'},p:{es:'23 proyectos por $267.831 millones: 16 de la Gobernación, 3 de municipios y 4 de empresas.',en:'23 projects worth COP 267.8 billion.'}},
+ {d:'2026',h:{es:'Cupo CONFIS: $1,14 billones',en:'CONFIS cap: COP 1.14 trillion'},p:{es:'El mayor cupo desde 2018 (era de $250.000 millones al inicio).',en:'The largest cap since 2018 (it started at COP 250 billion).'}}
+];
+const FIP={es:'<div class="eyebrow">El Pulso · FIP · 1 dic 2026</div><h3>Lo que dicen las empresas</h3><p><b>96 %</b> participa para aportar directo al territorio y <b>64 %</b> quiere saber a dónde van sus impuestos. <b>70 %</b> dice que logra proyectos mucho más grandes que con su inversión social propia.</p><p><b>Las alertas:</b> <b>54 %</b> cree que los municipios tienen poca o ninguna capacidad para mantener las obras y <b>72 %</b> señala la falta de plata pública para operarlas. <b>46 %</b> sufrió inseguridad durante la obra: bloqueos de grupos ilegales, amenazas o extorsión.</p><p class="src">Fuente: Fundación Ideas para la Paz, vía Semana y La República.</p>',
+en:'<div class="eyebrow">The Pulse · FIP · Dec 1, 2026</div><h3>What companies say</h3><p><b>96%</b> join to contribute directly to regions; <b>64%</b> want to see where their taxes go; <b>70%</b> achieve much bigger projects than with their own social investment.</p><p><b>Warnings:</b> <b>54%</b> think towns lack capacity to maintain the works; <b>72%</b> cite missing public funds to run them; <b>46%</b> faced insecurity during works.</p><p class="src">Source: Ideas for Peace Foundation, via Semana and La República.</p>'};
+const FAQ=[
+ {q:{es:'¿Las empresas pagan menos impuestos?',en:'Do companies pay less tax?'},a:{es:'No. Pagan lo mismo; hasta el 50 % de la renta se paga con una obra en vez de en efectivo. Si no cumplen, pagan el impuesto con intereses y sanciones.',en:'No. Up to 50% of income tax is paid through a project instead of cash. If they fail, they pay with interest and penalties.'}},
+ {q:{es:'¿Quién puede participar?',en:'Who can take part?'},a:{es:'Contribuyentes de renta con ingresos brutos de al menos 33.610 UVT ($1.760.290.140 en 2026). En convenio pueden ser personas naturales o jurídicas, y el proyecto no puede pasar del 30 % de su patrimonio contable.',en:'Income taxpayers with gross income of at least 33,610 UVT (COP 1.76 billion in 2026). Under agreements, individuals or companies; the project cannot exceed 30% of book equity.'}},
+ {q:{es:'¿Mi municipio puede tener una obra?',en:'Can my town get a project?'},a:{es:'Si es PDET, ZOMAC o amazónico de menos de 85.000 habitantes, sí. Caucasia y todo el Bajo Cauca son PDET. Con OXI-R también entran los municipios de la emergencia por el sismo.',en:'Yes, if it is PDET, ZOMAC or a small Amazon town. Caucasia and all of Bajo Cauca are PDET. Under OXI-R, quake-hit towns also qualify.'}},
+ {q:{es:'¿Cómo propone un proyecto la alcaldía o la comunidad?',en:'How does a town or community propose a project?'},a:{es:'La alcaldía (o la Gobernación, o una empresa) lo formula en MGA Web; la ART revisa en 3 días, el ministerio da viabilidad en 15 y el DNP la definitiva en 10. Debe quedar registrado a más tardar el 15 de febrero para fiducia. La comunidad puede pedirle a su alcaldía que lo formule y hacerle seguimiento con un derecho de petición.',en:'The town hall (or the Governor’s Office, or a company) submits it in MGA Web; ART reviews in 3 days, the ministry in 15 and DNP in 10. Residents can ask their mayor to submit one.'}},
+ {q:{es:'¿Qué diferencia hay entre fiducia y convenio?',en:'Trust vs agreement?'},a:{es:'En fiducia la empresa deposita el dinero del impuesto y con eso se hace la obra. En convenio la empresa pone su propia plata, hace la obra y al final recibe títulos (TRT) para pagar la renta o venderlos.',en:'With a trust, the company deposits the tax money that funds the work. With an agreement, it uses its own money and later receives TRT bonds.'}},
+ {q:{es:'¿Quién vigila que la obra quede bien?',en:'Who oversees the work?'},a:{es:'Cada proyecto tiene gerente e interventoría, y la entidad del sector debe recibirlo a satisfacción. Los ciudadanos pueden hacer veeduría y pedir información con derecho de petición (sección Petición).',en:'Each project has a manager and an auditor, and the sector entity must accept it. Citizens can monitor and file petitions.'}},
+ {q:{es:'¿Y quién mantiene la obra después?',en:'Who maintains it afterwards?'},a:{es:'El municipio o la entidad que la recibe. Es la mayor preocupación: según la FIP, más de la mitad de las empresas duda de que los municipios puedan sostenerlas.',en:'The receiving town or entity. It is the main concern: over half of companies doubt towns can sustain them.'}},
+ {q:{es:'¿Qué pasa con los proyectos de ley?',en:'What about the bills?'},a:{es:'Hay dos en la Cámara: el PL 211 de 2025 (ley integral, pendiente de segundo debate) y uno aprobado en primer debate el 27 de octubre de 2026 que lo extendería a donde operan las empresas. Ninguno es ley todavía.',en:'Two bills in the House: 211/2025 (comprehensive law, awaiting second debate) and one passed in first debate on Oct 27, 2026 to extend coverage. Neither is law yet.'}},
+ {q:{es:'¿Cuándo se abre la próxima ronda?',en:'When is the next round?'},a:{es:'El banco de proyectos para 2027 se abre en febrero de 2027. Fiducia cierra el 15 de febrero; convenio el 1 de marzo y el 1 de agosto.',en:'The 2027 bank opens in February 2027. Trust closes Feb 15; agreements Mar 1 and Aug 1.'}}
+];
+const PET_TO=[
+ {k:'art',n:'Agencia de Renovación del Territorio (ART)',e:'atencionalciudadano@renovacionterritorio.gov.co',on:true},
+ {k:'gob',n:'Gobernación de Antioquia – Secretaría de Planeación',e:'gestiondocumental@antioquia.gov.co',on:true}
+];
+const SRCS=[['ART','https://www.renovacionterritorio.gov.co/'],['El Colombiano','https://www.elcolombiano.com/antioquia/proyectos-obras-por-impuestos-antioquia-2026-GA33665773'],['Semana','https://www.semana.com/mejor-colombia/articulo/antioquia-toma-la-delantera-y-lidera-las-obras-por-impuestos-en-el-pais/202600/'],['FIP','https://multimedia.ideaspaz.org/media/website/pildoras-oxi.pdf'],['Cámara','https://www.camara.gov.co/comision-tercera-debatio-sobre-inversion-en-regiones-transparencia-financiera-y-zonas-francas/'],['Portafolio','https://www.portafolio.co/economia/infraestructura/reconstruccion-por-impuestos-gobierno-proyecta-10-billones-para-2027-frente-a-200-000-millones-este-ano-505698'],['Crowe','https://www.crowe.com/co/news/obras-por-impuestos-para-la-reconstruccion']];
+
+/* ======================= FOTOS (Wikimedia Commons) ======================= */
+let FOTOS={};
+const fotoCache=(()=>{try{return JSON.parse(localStorage.getItem('oxi-fotos')||'{}')}catch(e){return{}}})();
+async function commons(q){
+  if(FOTOS[q]&&FOTOS[q].length) return FOTOS[q];
+  if(fotoCache[q]&&fotoCache[q].length) return fotoCache[q];
+  const url='https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrnamespace=6&gsrlimit=10&gsrsearch='+encodeURIComponent(q+' filetype:bitmap')+'&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=1280';
+  try{
+    const r=await fetch(url); const j=await r.json();
+    const ps=Object.values((j.query||{}).pages||{}).sort((a,b)=>a.index-b.index);
+    const out=ps.map(p=>{const ii=(p.imageinfo||[])[0]||{};const m=ii.extmetadata||{};
+      return {src:ii.thumburl||ii.url,page:ii.descriptionurl,a:((m.Artist||{}).value||'').replace(/<[^>]+>/g,'').trim().slice(0,60),lic:(m.LicenseShortName||{}).value||''}})
+      .filter(x=>x.src&&/\.jpe?g/i.test(x.src));
+    fotoCache[q]=out.slice(0,6); try{localStorage.setItem('oxi-fotos',JSON.stringify(fotoCache))}catch(e){}
+    return fotoCache[q];
+  }catch(e){return []}
+}
+function abs(u){return !u?'':/^https?:/.test(u)?u:RAW+u.replace(/^\.?\//,'')}
+async function paint(el,q,i=0){
+  const f=await commons(q); const p=f[i%Math.max(f.length,1)]; if(!p) return;
+  el.style.backgroundImage=`url("${abs(p.src)}")`;
+  el.title=`${T[L].photoBy}: ${p.a||'Wikimedia Commons'} · ${p.lic||''}`;
+  const ct=el.querySelector('.ct'); if(ct) ct.textContent=`${T[L].photoBy}: ${p.a||'Wikimedia Commons'}`;
+}
+const HERO_Q=['Caucasia Antioquia','Río Cauca Antioquia','Nechí Antioquia','Turbo Antioquia','Embalse de Guatapé','Antioquia montañas carretera'];
+let heroPh=[];
+async function hero(){
+  const lists=await Promise.all(HERO_Q.map(q=>commons(q)));
+  lists.forEach(l=>{if(l[0])heroPh.push(l[0]); if(l[1])heroPh.push(l[1])});
+  heroPh=heroPh.slice(0,10);
+  const box=$('#slides'); box.innerHTML=heroPh.map(p=>`<div class="s" style="background-image:url('${abs(p.src)}')"></div>`).join('');
+  let k=0; const sl=$$('#slides .s'); if(!sl.length) return;
+  const show=()=>{sl.forEach((s,i)=>s.classList.toggle('on',i===k));const p=heroPh[k];$('#credit').innerHTML=`${T[L].photoBy}: <a href="${p.page}" target="_blank" rel="noopener">${p.a||'Wikimedia Commons'}</a> · ${p.lic}`;k=(k+1)%sl.length};
+  show(); setInterval(show,6500);
+}
+
+/* ======================= NOTICIAS ======================= */
+let NEWS=[], NF='all';
+const ANT=/antioquia|caucasia|nech[ií]|bajo cauca|urab[aá]|turbo|apartad[oó]|el bagre|zaragoza|segovia|remedios|anor[ií]|amalfi|ituango|hidroituango|tarazá|cáceres|medell[ií]n|epm|argos|mineros|san rafael|san carlos|proantioquia|oriente antioque/i;
+async function loadNews(){
+  let data=null;
+  for(const u of [RAW+'data/noticias.json?ts='+Date.now(),'data/noticias.json?ts='+Date.now()]){
+    try{const r=await fetch(u,{cache:'no-store'}); if(r.ok){data=await r.json();break}}catch(e){}
+  }
+  if(data){NEWS=data.items||[]; $('#upd').textContent=`${T[L].upd}: ${fmtDate(data.updated,true)}`}
+  renderNews(); ticker();
+  liveSearch();
+}
+async function liveSearch(){
+  /* búsqueda en vivo al abrir: GDELT (sin llave, con imagen) */
+  const q=encodeURIComponent('"obras por impuestos" sourcecountry:CO');
+  const u=`https://api.gdeltproject.org/api/v2/doc/doc?query=${q}&mode=artlist&format=json&maxrecords=25&sort=datedesc`;
+  try{
+    const ctl=new AbortController(); setTimeout(()=>ctl.abort(),9000);
+    const r=await fetch(u,{signal:ctl.signal}); const j=await r.json();
+    const seen=new Set(NEWS.map(n=>norm(n.t)));
+    (j.articles||[]).forEach(a=>{
+      const t=(a.title||'').trim(); if(!t||seen.has(norm(t))) return; seen.add(norm(t));
+      const d=a.seendate?a.seendate.replace(/(\d{4})(\d{2})(\d{2})T(\d{2})(\d{2})(\d{2})Z/,'$1-$2-$3T$4:$5:$6Z'):null;
+      NEWS.push({t,u:a.url,s:a.domain,d,img:a.socialimage||'',r:ANT.test(t)?'antioquia':'nacional',live:1});
+    });
+    NEWS.sort((a,b)=>new Date(b.d||0)-new Date(a.d||0));
+    renderNews(); ticker();
+  }catch(e){}
+}
+const norm=s=>(s||'').toLowerCase().normalize('NFD').replace(/[^\w ]/g,'').replace(/\s+/g,' ').trim().slice(0,70);
+function fmtDate(d,time){
+  if(!d) return ''; const o={timeZone:'America/Bogota',day:'numeric',month:'short',year:'numeric'};
+  if(time){o.hour='numeric';o.minute='2-digit'}
+  return new Date(d).toLocaleString(L==='es'?'es-CO':'en-US',o);
+}
+function renderNews(){
+  const q=norm($('#q').value);
+  let list=NEWS.filter(n=>NF==='all'||n.r===NF||(NF==='antioquia'&&ANT.test(n.t)));
+  if(q) list=list.filter(n=>norm(n.t+' '+n.s).includes(q));
+  list=list.slice(0,13);
+  $('#news').innerHTML=list.length?list.map((n,i)=>{
+    const ant=n.r==='antioquia'||ANT.test(n.t);
+    return `<a class="nw card reveal in" href="${n.u}" target="_blank" rel="noopener">
+      <div class="ph" data-nq="${ant?'Antioquia '+(i%5):'Colombia obra '+(i%5)}" style="${n.img?`background-image:url('${abs(n.img)}')`:''}"><span class="tag ${ant?'ant':''}">${ant?'Antioquia':(L==='es'?'Nacional':'National')}</span></div>
+      <div class="b"><h4>${esc(n.t)}</h4><div class="meta">${esc(n.s||'')} · ${fmtDate(n.d)}</div></div></a>`}).join(''):`<p>${T[L].noNews}</p>`;
+  // noticias sin foto: foto real del municipio o de Antioquia
+  const fallbackQ=['Caucasia Antioquia','Nechí Antioquia','Turbo Antioquia','Medellín Antioquia','San Rafael Antioquia','Carretera Colombia'];
+  $$('#news .ph').forEach((el,i)=>{ if(!el.style.backgroundImage){ const t=el.parentElement.querySelector('h4').textContent; const m=[...PDET,...ZOMACOX].find(x=>t.includes(x)); paint(el,m?m+' Antioquia':fallbackQ[i%fallbackQ.length],i) } });
+}
+function ticker(){
+  const items=NEWS.slice(0,10).map(n=>`<a href="${n.u}" target="_blank" rel="noopener"><b>${fmtDate(n.d)}</b>${esc(n.t)}</a>`).join('');
+  $('#ticker').innerHTML=items+items;
+}
+const esc=s=>(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+/* ======================= RENDER ======================= */
+function render(){
+  document.documentElement.lang=L;
+  $$('[data-lang]').forEach(b=>b.classList.toggle('on',b.dataset.lang===L));
+  $$('[data-t]').forEach(e=>e.textContent=T[L][e.dataset.t]||'');
+  $$('[data-th]').forEach(e=>e.innerHTML=T[L][e.dataset.th]||'');
+  $$('[data-tp]').forEach(e=>e.placeholder=T[L][e.dataset.tp]||'');
+  $('#nav').innerHTML=T[L].nav.map(([id,n])=>`<a href="#${id}" data-sec="${id}">${n}</a>`).join('');
+  $('#nfil').innerHTML=[['all','fAll'],['antioquia','fAnt'],['nacional','fNac']].map(([k,t])=>`<button class="chip ${NF===k?'on':''}" data-nf="${k}">${T[L][t]}</button>`).join('');
+  $('#mesaL').innerHTML=MESA.map(m=>`<li>${tx(m)}</li>`).join('');
+  $('#myth').innerHTML=MYTH.map(m=>`<div class="card reveal"><div class="b"><b>${tx(m.h)}</b>${tx(m.p)}</div></div>`).join('');
+  for(const k of ['fid','con','pre']){
+    const M=MODES[k];
+    $('#m-'+k).innerHTML=`<p style="max-width:860px">${tx(M.intro)}</p>
+      <div class="facts">${M.facts.map(f=>`<div class="fact"><b>${f.b}</b>${tx(f.p)}</div>`).join('')}</div>
+      <div class="steps" style="margin-top:26px">${M.steps.map(s=>`<div class="step reveal"><h4>${tx(s.h)}</h4><div>${tx(s.p)}</div><span class="when">${tx(s.w)}</span></div>`).join('')}</div>
+      ${k!=='pre'?`<h4 style="margin-top:24px">${L==='es'?'¿En qué se puede invertir?':'What can be funded?'}</h4><div class="sectors">${SECT[L].map(s=>`<span>${s}</span>`).join('')}</div>`:''}`;
+  }
+  $('#subs').innerHTML=SUBS.map(s=>`<div class="sub reveal" data-photo="${s.q}"><div class="b"><div class="n">${s.n}</div><h3>${tx(s.h)}</h3><p>${tx(s.p)}</p></div></div>`).join('');
+  const all=[...PDET,...ZOMACOX].sort((a,b)=>a.localeCompare(b,'es'));
+  $('#munl').innerHTML=all.map(m=>`<option value="${m}">`).join('');
+  $('#mlist').innerHTML=all.map(m=>`<div class="${PDET.includes(m)?'pd':''}">${m}</div>`).join('');
+  const srs=['all',...new Set(OBRAS.map(o=>o.sr))];
+  $('#ofil').innerHTML=srs.map(s=>`<button class="chip ${s==='all'?'on':''}" data-of="${s}">${s==='all'?T[L].oAll:s}</button>`).join('');
+  drawObras('all');
+  $('#kpis').innerHTML=KPIS.map(k=>`<div class="kpi reveal"><b>${k.b}</b>${tx(k.p)}</div>`).join('');
+  const mx=Math.max(...CUPO.map(c=>c[1]));
+  $('#bars').innerHTML=CUPO.map(c=>`<div class="bar"><em>${c[1].toLocaleString('es-CO')}</em><i data-h="${c[1]/mx*100}"></i><small>${String(c[0]).slice(2)==='26'?'2026':"'"+String(c[0]).slice(2)}</small></div>`).join('');
+  const smx=Math.max(...SECTAB.map(s=>s[3]));
+  $('#secT').innerHTML=`<tr><th>${L==='es'?'Sector':'Sector'}</th><th class="r">${L==='es'?'Proy.':'Proj.'}</th><th class="r">${L==='es'?'Valor':'Value'}</th></tr>`+
+    SECTAB.map(s=>`<tr><td>${L==='es'?s[0]:s[1]}<div class="hb"><i data-w="${s[3]/smx*100}"></i></div></td><td class="r">${s[2]}</td><td class="r">$${Math.round(s[3]).toLocaleString('es-CO')}</td></tr>`).join('')+
+    `<tr><th>Total</th><th class="r">604</th><th class="r">$4.799.828</th></tr>`;
+  $('#emp').innerHTML=EMP.map(e=>`<div class="card reveal"><div class="b"><b>${e.b}</b><div class="v">${e.v}</div><div style="font-size:14px">${tx(e.p)}</div></div></div>`).join('');
+  $('#rgrid').innerHTML=RC.map(r=>`<div class="rbox reveal"><b>${r.b}</b>${tx(r.p)}</div>`).join('');
+  $('#rinfo').innerHTML=RINFO.map(r=>`<div class="card reveal"><div class="b"><h3>${tx(r.h)}</h3><p>${tx(r.p)}</p></div></div>`).join('');
+  $('#tl').innerHTML=TL.map(t=>`<div class="ti reveal"><div class="d">${t.d}</div><h4>${tx(t.h)}</h4><p>${tx(t.p)}</p></div>`).join('');
+  $('#fip').innerHTML=FIP[L];
+  $('#faq').innerHTML=FAQ.map((f,i)=>`<details ${i===0?'open':''}><summary>${tx(f.q)}</summary><p>${tx(f.a)}</p></details>`).join('');
+  $('#pTo').innerHTML=PET_TO.map(p=>`<label><input type="checkbox" data-to="${p.k}" ${p.on?'checked':''}> <span><b>${p.n}</b><br><span class="note">${p.e}</span></span></label>`).join('')+`<label><input type="checkbox" data-to="alc" checked> <span><b>${L==='es'?'Alcaldía de tu municipio':'Your town hall'}</b><br><span class="note">${L==='es'?'el correo que escribas arriba':'the email you type above'}</span></span></label>`;
+  $('#srcs').innerHTML=(L==='es'?'Fuentes: ':'Sources: ')+SRCS.map(s=>`<a href="${s[1]}" target="_blank" rel="noopener">${s[0]}</a>`).join(' · ');
+  $$('[data-photo]').forEach((el,i)=>paint(el,el.dataset.photo,0));
+  counters(); clock(); calc(); petText(); renderNews(); ticker(); observe();
+}
+function drawObras(f){
+  $$('#ofil .chip').forEach(c=>c.classList.toggle('on',c.dataset.of===f));
+  const list=OBRAS.filter(o=>f==='all'||o.sr===f);
+  $('#obrasG').innerHTML=list.map((o,i)=>`<article class="obra card reveal">
+    <div class="ph" data-q="${o.q}"><span class="st ${o.st}">${o.st==='e'?(L==='es'?'Entregada':'Delivered'):(L==='es'?'En marcha':'Under way')}</span><span class="ct"></span></div>
+    <div class="b"><div class="sr">${o.sr}</div><h3>${tx(o.h)}</h3><div class="val">${o.v}</div><p>${tx(o.p)}</p><a class="src" href="${o.u}" target="_blank" rel="noopener">${T[L].see}</a></div></article>`).join('');
+  $$('#obrasG .ph').forEach((el,i)=>paint(el,el.dataset.q,i%2));
+  observe();
+}
+
+/* ======================= INTERACCIÓN ======================= */
+let io;
+function observe(){
+  io=io||new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');
+    e.target.querySelectorAll&&e.target.querySelectorAll('[data-h]').forEach(b=>b.style.height=b.dataset.h+'%');
+    e.target.querySelectorAll&&e.target.querySelectorAll('[data-w]').forEach(b=>b.style.width=b.dataset.w+'%');
+    io.unobserve(e.target)}}),{threshold:.12});
+  $$('.reveal:not(.in), #bars, #secT').forEach(e=>io.observe(e));
+}
+function counters(){
+  $$('[data-count]').forEach(el=>{const to=+el.dataset.count,dec=+(el.dataset.dec||0),pre=el.dataset.pre||'',suf=L==='en'&&el.dataset.suf===' bill.'?' tn':(el.dataset.suf||'');let t0=null;
+    const step=ts=>{t0=t0||ts;const p=Math.min((ts-t0)/1600,1),v=to*(1-Math.pow(1-p,3));el.textContent=pre+v.toLocaleString(L==='es'?'es-CO':'en-US',{minimumFractionDigits:dec,maximumFractionDigits:dec})+suf;if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)});
+}
+function clock(){
+  const f=()=>{$('#nowBog').textContent=new Date().toLocaleString(L==='es'?'es-CO':'en-US',{timeZone:'America/Bogota',weekday:'long',day:'numeric',month:'long',hour:'numeric',minute:'2-digit'})+' · Colombia'};
+  f(); clearInterval(window._ck); window._ck=setInterval(f,30000);
+}
+const num=v=>+(String(v).replace(/[^\d]/g,''))||0;
+const COP=v=>'$'+Math.round(v).toLocaleString('es-CO');
+function calc(){
+  const ing=num($('#cIng').value),ren=num($('#cRen').value),pat=num($('#cPat').value);
+  const UMB=1760290140, can=ing>=UMB;
+  const es=L==='es';
+  let h=`<div class="eyebrow" style="color:#f7b955">${es?'Resultado':'Result'}</div>`;
+  if(!ing&&!ren){h+=`<p>${es?'Escribe los ingresos y el impuesto de renta de la empresa.':'Enter the company’s income and income tax.'}</p><b>50 %</b><p>${es?'es el máximo del impuesto de renta que se puede pagar con obras.':'is the maximum share of income tax payable through works.'}</p>`}
+  else{
+    h+=`<p>${es?'Umbral de ingresos (33.610 UVT)':'Income threshold (33,610 UVT)'}: <span class="${can?'ok':'no'}">${can?(es?'Cumple':'Meets it'):(es?'No cumple':'Below')}</span></p>`;
+    if(ren){h+=`<b>${COP(ren*.5)}</b><p>${es?'máximo de tu renta que podría ir a una obra (50 %)':'maximum of your income tax that could go to a project (50%)'}</p>`}
+    if(pat){h+=`<p>${es?'Tope del proyecto en convenio (30 % del patrimonio)':'Agreement project cap (30% of equity)'}: <strong>${COP(pat*.3)}</strong></p>`}
+    h+=`<p style="font-size:13px;opacity:.85">${es?'Pueden unirse varias empresas en un mismo proyecto, como en la vía Colorado – Nechí, donde aportaron siete.':'Several companies can join one project, like the seven behind the Colorado – Nechí road.'}</p>`;
+  }
+  $('#cOut').innerHTML=h;
+}
+function lookup(){
+  const v=norm($('#mun').value); if(!v) return;
+  const m=[...PDET,...ZOMACOX].find(x=>norm(x)===v)||[...PDET,...ZOMACOX].find(x=>norm(x).includes(v));
+  const r=$('#munR'); r.classList.add('on');
+  if(!m){r.innerHTML=`<b>${T[L].noM}.</b> ${L==='es'?'Puede ser ZOMAC aunque no salga aquí: revísalo en el Decreto 1650 de 2017 o pregúntale a la ART. Si fue afectado por el sismo del 10 de agosto, puede entrar por OXI-R.':'It may still be ZOMAC: check Decree 1650 of 2017 or ask ART. If hit by the August 10 quake, it may qualify under OXI-R.'}`;return}
+  const pd=PDET.includes(m);
+  const obras=OBRAS.filter(o=>(tx(o.p)+tx(o.h)).includes(m));
+  r.innerHTML=`<b style="font-size:20px">${m}: ${T[L].yes}</b> · ${pd?'PDET':'ZOMAC'}<p>${pd?(L==='es'?'Es municipio PDET: puede recibir proyectos por fiducia y convenio.':'PDET town: eligible for trust and agreement projects.'):(L==='es'?'Tiene obras de Obras por Impuestos reportadas.':'Has reported Works for Taxes projects.')}</p>${obras.length?`<p><b>${L==='es'?'Obras en esta app':'Projects in this app'}:</b> ${obras.map(o=>tx(o.h)).join(' · ')}</p>`:''}<a class="btn o" href="#peticion" onclick="document.getElementById('pMun').value='${m}';petText()">${L==='es'?'Pedir información de mi municipio':'Ask about my town'}</a>`;
+}
+
+/* ======================= PETICIÓN ======================= */
+function petText(){
+  const g=id=>($('#'+id)||{}).value||'';
+  const nom=g('pNom')||'[NOMBRE COMPLETO]', ced=g('pCed')||'[CÉDULA]', mail=g('pMail')||'[CORREO]', tel=g('pTel')||'[TELÉFONO]', mun=g('pMun')||'[MUNICIPIO]', obra=g('pObra');
+  const hoy=new Date().toLocaleDateString('es-CO',{timeZone:'America/Bogota',day:'numeric',month:'long',year:'numeric'});
+  $('#pTxt').value=
+`${mun}, Antioquia, ${hoy}
+
+Señores
+AGENCIA DE RENOVACIÓN DEL TERRITORIO (ART) – Dirección de Estructuración de Proyectos / Obras por Impuestos
+GOBERNACIÓN DE ANTIOQUIA – Secretaría de Planeación
+ALCALDÍA MUNICIPAL DE ${mun.toUpperCase()}
+
+Asunto: Derecho de petición – Información sobre proyectos de Obras por Impuestos en ${mun}${obra?' ('+obra+')':''}
+
+Yo, ${nom}, identificado(a) con cédula de ciudadanía n.º ${ced}, en ejercicio del derecho fundamental de petición consagrado en el artículo 23 de la Constitución Política y regulado por la Ley 1755 de 2015, y del derecho de acceso a la información pública de la Ley 1712 de 2014, respetuosamente solicito:
+
+1. Relación de todos los proyectos del mecanismo de Obras por Impuestos (opciones fiducia y convenio, y modalidad de reconstrucción OXI-R) aprobados, en ejecución o terminados en el municipio de ${mun} entre 2018 y 2026, indicando para cada uno: nombre, sector, valor, contribuyente(s) vinculado(s), modalidad, entidad nacional competente, fecha de inicio, porcentaje de avance y estado actual.
+${obra?`2. Sobre "${obra}": cronograma, gerente del proyecto, firma interventora, informes de interventoría más recientes y fecha prevista de entrega.\n`:'2. Nombre del gerente de proyecto y de la firma interventora de cada proyecto en ejecución, con el cronograma vigente.\n'}3. Entidad que recibirá cada obra y plan de operación y mantenimiento, con la fuente de los recursos para sostenerla.
+4. Proyectos de ${mun} que estén formulados en MGA Web, en trámite de viabilidad o registrados en el banco de proyectos para la vigencia 2027, y el procedimiento para que la comunidad proponga nuevas iniciativas.
+5. Copia de las actas de entrega o certificaciones de recibo a satisfacción de los proyectos terminados.
+
+Solicito que la respuesta se dé dentro de los términos del artículo 14 de la Ley 1437 de 2011, sustituido por la Ley 1755 de 2015 (quince días hábiles, y diez para documentos). Si alguna entidad no es competente para un punto, solicito que traslade la petición a la competente conforme al artículo 21 de la misma ley.
+
+Recibo respuesta en:
+Correo electrónico: ${mail}
+Teléfono: ${tel}
+
+Atentamente,
+
+${nom}
+C.C. ${ced}`;
+}
+function recipients(){
+  const r=[]; $$('[data-to]').forEach(c=>{if(!c.checked)return; if(c.dataset.to==='alc'){const a=$('#pAlc').value.trim(); if(a) r.push(a)} else r.push(PET_TO.find(p=>p.k===c.dataset.to).e)});
+  return r;
+}
+
+/* ======================= EVENTOS ======================= */
+document.addEventListener('click',e=>{
+  const t=e.target.closest('button,a'); if(!t) return;
+  if(t.dataset.lang){L=t.dataset.lang;try{localStorage.setItem('oxi-lang',L)}catch(x){} render();}
+  if(t.dataset.mode){$$('.tab').forEach(b=>b.classList.toggle('on',b===t));$$('.mode').forEach(m=>m.classList.toggle('on',m.id==='m-'+t.dataset.mode));observe()}
+  if(t.dataset.nf){NF=t.dataset.nf;$$('#nfil .chip').forEach(c=>c.classList.toggle('on',c===t));renderNews()}
+  if(t.dataset.of){drawObras(t.dataset.of)}
+  if(t.id==='munB') lookup();
+  if(t.id==='refresh') refresh();
+  if(t.id==='share') share();
+  if(t.id==='pSend'){const to=recipients().join(',');location.href=`mailto:${to}?subject=${encodeURIComponent('Derecho de petición – Obras por Impuestos en '+($('#pMun').value||'Antioquia'))}&body=${encodeURIComponent($('#pTxt').value)}`}
+  if(t.id==='pCopy'){navigator.clipboard.writeText($('#pTxt').value).then(()=>toast(T[L].copied))}
+  if(t.id==='pWa'){window.open('https://wa.me/?text='+encodeURIComponent((L==='es'?'Pide cuentas de las obras de Obras por Impuestos en tu municipio: ':'Ask about Works for Taxes projects in your town: ')+SITE+'#peticion'),'_blank')}
+});
+['cIng','cRen','cPat'].forEach(id=>$('#'+id).addEventListener('input',e=>{const n=num(e.target.value);e.target.value=n?n.toLocaleString('es-CO'):'';calc()}));
+['pNom','pCed','pMail','pTel','pMun','pObra'].forEach(id=>$('#'+id).addEventListener('input',petText));
+$('#q').addEventListener('input',renderNews);
+$('#mun').addEventListener('keydown',e=>{if(e.key==='Enter')lookup()});
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('on'),2200)}
+async function refresh(){const b=$('#refresh');b.innerHTML=`<span class="spin"></span> ${T[L].updating}`;await loadNews();b.textContent=T[L].refresh;toast(T[L].updated)}
+function share(){const d={title:'Obras por Impuestos Antioquia',text:L==='es'?'Cómo funciona Obras por Impuestos, las obras en Antioquia y novedades al día':'How Works for Taxes works, projects in Antioquia and live updates',url:SITE};
+  if(navigator.share) navigator.share(d).catch(()=>{}); else window.open('https://wa.me/?text='+encodeURIComponent(d.text+' '+SITE),'_blank')}
+/* nav activo */
+const secs=()=>$$('section[id]');
+window.addEventListener('scroll',()=>{let cur='hoy';secs().forEach(s=>{if(s.getBoundingClientRect().top<140)cur=s.id});$$('#nav a').forEach(a=>{const on=a.dataset.sec===cur;if(on&&!a.classList.contains('act'))a.scrollIntoView({inline:'center',block:'nearest'});a.classList.toggle('act',on)})},{passive:true});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadNews()});
+
+/* ======================= ARRANQUE ======================= */
+(async()=>{
+  try{const r=await fetch(RAW+'data/fotos.json?ts='+Date.now(),{cache:'no-store'}); if(r.ok) FOTOS=(await r.json()).q||{}}catch(e){
+    try{const r=await fetch('data/fotos.json'); if(r.ok) FOTOS=(await r.json()).q||{}}catch(x){}}
+  render(); hero(); loadNews();
+  setInterval(loadNews,30*60*1000);
+  if('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(()=>{});
+})();
+</script>
+</body>
+</html>

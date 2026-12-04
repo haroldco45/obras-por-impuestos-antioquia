@@ -1,0 +1,44 @@
+name: Robot de noticias OxI
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/**'
+      - '.github/workflows/**'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: robot-oxi
+  cancel-in-progress: false
+
+jobs:
+  robot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Instalar sharp
+        run: npm i --no-save --no-package-lock sharp@0.33
+      - name: Buscar noticias y fotos
+        run: node scripts/robot.mjs
+      - name: Guardar cambios
+        run: |
+          git config user.name "robot-vibras"
+          git config user.email "robot@vibraspositivashm.local"
+          git add data img og.jpg 2>/dev/null || git add data img
+          if git diff --cached --quiet; then
+            echo "Sin cambios"
+          else
+            git commit -m "Robot: noticias y fotos al día $(TZ=America/Bogota date '+%Y-%m-%d %H:%M') [skip netlify]"
+            git pull --rebase origin main || true
+            git push
+          fi
