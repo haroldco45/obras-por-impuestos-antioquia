@@ -1,19 +1,401 @@
 {
-  "updated": "2026-12-04T08:50:00-05:00",
-  "items": [
-    {"t": "Davivienda y la Federación de Cafeteros invertirán $25.000 millones en vivienda rural con Obras por Impuestos", "u": "https://abceconomia.co/2026/12/03/davivienda-y-fnc-invertiran-25-000-millones-en-vivienda-rural-mediante-obras-por-impuestos/", "s": "ABC Economía", "d": "2026-12-03T12:00:00-05:00", "r": "nacional"},
-    {"t": "Obras por Impuestos ha movilizado cerca de $5 billones, pero enfrenta retos de sostenibilidad, seguridad y cobertura", "u": "https://www.semana.com/economia/macroeconomia/articulo/obras-por-impuestos-ha-movilizado-cerca-de-5-billones-pero-enfrenta-retos-de-sostenibilidad-seguridad-y-cobertura/202646/", "s": "Semana", "d": "2026-12-03T16:51:00-05:00", "r": "nacional"},
-    {"t": "El 70 % de las empresas afirma que Obras por Impuestos permite ejecutar mejores proyectos", "u": "https://www.larepublica.co/economia/el-70-de-las-empresas-afirma-que-obras-por-impuestos-permite-ejecutar-mejores-proyectos-4538439", "s": "La República", "d": "2026-12-01T12:00:00-05:00", "r": "nacional"},
-    {"t": "Obras por Impuestos impulsan mejoramiento de corredor vial en el Bajo Cauca", "u": "https://www.semana.com/economia/capsulas/articulo/obras-por-impuestos-impulsa-mejoramiento-de-corredor-vial-en-el-bajo-cauca/202613/", "s": "Semana", "d": "2026-11-18T17:03:00-05:00", "r": "antioquia"},
-    {"t": "Comisión Tercera aprueba en primer debate proyecto para ampliar Obras por Impuestos", "u": "https://www.camara.gov.co/comision-tercera-debatio-sobre-inversion-en-regiones-transparencia-financiera-y-zonas-francas/", "s": "Cámara de Representantes", "d": "2026-10-27T12:00:00-05:00", "r": "nacional"},
-    {"t": "ProAntioquia busca ampliar Obras por Impuestos a otras regiones y prepara proyectos para 2027", "u": "https://www.valoraanalitik.com/proantioquia-busca-ampliar-obras-por-impuestos-a-otras-regiones-y-prepara-proyectos-para-2027/", "s": "Valora Analitik", "d": "2026-10-21T12:00:00-05:00", "r": "antioquia"},
-    {"t": "Con Obras por Impuestos comienza el mejoramiento de la vía Colorado – Nechí", "u": "https://www.grupoargos.com/noticias/con-obras-por-impuestos-comienza-el-mejoramiento-de-la-via-colorado-nechi-con-la-que-se-beneficiaran-28-000-personas/", "s": "Grupo Argos", "d": "2026-10-20T12:00:00-05:00", "r": "antioquia"},
-    {"t": "Gobierno presenta el manual operativo de Obras por Impuestos para la reconstrucción tras el sismo", "u": "https://actualicese.com/gobierno-presenta-el-manual-operativo-de-obras-por-impuestos-para-la-reconstruccion-tras-el-sismo/", "s": "Actualícese", "d": "2026-10-14T12:00:00-05:00", "r": "nacional"},
-    {"t": "Impuestos que reconstruyen: Antioquia, entre los departamentos beneficiados por la nueva medida", "u": "https://www.perezllorca.com/es-co/actualidad/boletin/obras-por-impuestos-reconstruccion-antioquia/", "s": "Pérez-Llorca", "d": "2026-09-30T12:00:00-05:00", "r": "antioquia"},
-    {"t": "Obras por Impuestos para la reconstrucción: análisis del Decreto Legislativo 1389 de 2026", "u": "https://www.crowe.com/co/news/obras-por-impuestos-para-la-reconstruccion", "s": "Crowe", "d": "2026-09-10T12:00:00-05:00", "r": "nacional"},
-    {"t": "Antioquia toma la delantera y lidera las Obras por Impuestos en el país", "u": "https://www.semana.com/mejor-colombia/articulo/antioquia-toma-la-delantera-y-lidera-las-obras-por-impuestos-en-el-pais/202600/", "s": "Semana", "d": "2026-07-31T12:00:00-05:00", "r": "antioquia"},
-    {"t": "En el Oriente se transforman carreteras, hospitales y colegios gracias a Obras por Impuestos", "u": "https://www.elcolombiano.com/especiales/oriente-antioqueno-futuro-economico-cuna-del-progreso/obras-impuestos-oriente-antioquia-transforman-carreteras-hospitales-colegios-OC39199766", "s": "El Colombiano", "d": "2026-07-24T12:00:00-05:00", "r": "antioquia"},
-    {"t": "Antioquia lleva la delantera del desarrollo en Colombia con el modelo de Obras por Impuestos", "u": "https://www.elespectador.com/colombia/mas-regiones/antioquia-lleva-la-delantera-del-desarrollo-en-colombia-con-el-modelo-de-obras-por-impuestos/", "s": "El Espectador", "d": "2026-06-14T12:58:00-05:00", "r": "antioquia"},
-    {"t": "Antioquia volvió a ser la campeona en proyectos de Obras por Impuestos", "u": "https://www.elcolombiano.com/antioquia/proyectos-obras-por-impuestos-antioquia-2026-GA33665773", "s": "El Colombiano", "d": "2026-02-18T12:00:00-05:00", "r": "antioquia"}
-  ]
+ "updated": "2026-12-04T13:58:59.769Z",
+ "checked": "2026-12-04T13:58:59.769Z",
+ "items": [
+  {
+   "t": "Obras por Impuestos frente al Fenómeno El Niño: de buscar proyectos a gestionar impacto",
+   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSlhhZHZUaXByWGVGV1hKUWVCUVdpaHptNGNoS29mVlhSNFNhQzZNbHBEMXRRWGhkVmgySmY1YmRrd3ZWY3NJVFIyQzdIN0FzdHNiTlAtNThDZ3hvUWhZWi14YjFHS2liSXBXUDNSNDRhTWZwX0d6d0hRWlJPcjhCV1k3TVlkQXBjOXJwT0xVWVgyQnd2MkZYMk5pclZxQy0tTzRpT2Z4TGlRVnVISzkxOFhjVUh4a0tQSVQ5TU5MVXctbDJKdWNGZGZEMGdyZ21rekVkOA?oc=5",
+   "s": "https://stakeholders.com.pe/",
+   "d": "2026-12-03T22:31:00.000Z",
+   "gn": 1,
+   "img": "",
+   "r": "nacional"
+  },
+  {
+   "t": "Obras por Impuestos ha movilizado cerca de $5 billones, pero enfrenta retos de sostenibilidad, seguridad y cobertura",
+   "u": "https://www.semana.com/economia/macroeconomia/articulo/obras-por-impuestos-ha-movilizado-cerca-de-5-billones-pero-enfrenta-retos-de-sostenibilidad-seguridad-y-cobertura/202646/",
+   "s": "Semana",
+   "d": "2026-12-03T16:51:00-05:00",
+   "r": "nacional",
+   "img": "img/n/717df0ebcdc3a5.jpg"
+  },
+  {
+   "t": "Hogares del Sisbén A, B y C en zonas cafeteras recibirán viviendas reconstruidas mediante Obras por Impuestos",
+   "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVk5XaGhrUjhxNHNwWHJfcW9EWG04ZUUzT2sxaHY5Sm9IeVQycGJRM2VRWk5waFdwSUd6V1ZwOHZIUzNqVzNIdno4a2djMnpOWWk5Mkp0TVdEclZZV1h2SzdBSWZxcy1haHlsY2pTR2lSV1VvZ2d1UFhqSzdOZUZNXy1mdHY1RUNqVGpHV3d0QzIxaFJsM1RCNVU3aXpqVXBDbVNoT0ZYaG9IWkRtR3NGMGFDZml3bW8yUjVGYlZBR0hDbDhmamhCTXp0UC1HaW45bkg5LTVOejFKUldyY05rTHNmX2lxbjhR0gHuAUFVX3lxTE9xTUt6MTI0WU1MNmhOZ0Rhel85WGJrNmxMSmpnUElRUk0xSWdhS0d6R1I3bG9oaDl6Z21ENGlmMzI2bjUtU2NyOEVnVlJ3TlVNVUczXzJRZGVvQ0F1bFEzNHRGcjFMVG9LWU1rdXZwQ3YydmhCaGRSX0hOWDNXcFc3b0R1NDVZT0xtN291Q1VZS1cyRl9SQ2dXcV9uMnVyVHhYdEx4d0k3bVgwbTNjaUcyQTV5cFdrWGdTZDdNT19vRDJEckhtM1RueENWVUQxTG5VdzRVWDBmWkFKa201X1MyNXZoMm5IMzY2OVBYeVE?oc=5",
+   "s": "El País",
+   "d": "2026-12-03T21:27:16.000Z",
+   "gn": 1,
+   "img": "",
+   "r": "nacional"
+  },
+  {
+   "t": "Davivienda anunció $25 mil millones para reconstruir 120 hogares cafeteros a través de obras por impuestos",
+   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd2daUmFsa25NN2Q3WlZOUk9QVUJEWEwxYk1fQmRRYVV2Qm1QTEt0Y25GWkpacmVhbGlQNmxiZjFKUzEyR2ExdE1zRXRCcXZiU29IdDB3WDE3MW16UmVEMHJyUS11YUdUMzNtRlY5eGRJMkJXc2J0aUJxUHF5aHloNndxcmpGbUVRZFp0Ym44dFhMNWlpS2NVUG84ekc3MXZ0blVWc2tGeVFCLXVUdUQ1d09xRC0ybHdqQnBtVDdHeS0?oc=5",
+   "s": "La Patria",
+   "d": "2026-12-03T20:20:00.000Z",
+   "gn": 1,
+   "img": "",
+   "r": "nacional"
+  },
+  {
+   "t": "Davivienda y FNC invertirán $25.000 millones en vivienda rural mediante Obras por Impuestos",
+   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLUJIalMxdmtua3J1MUo2RFBLMllsWlM3a1FkcmIyeG1fckFBWkJ0MS1MR0JTOTVaRmo5b1lrcDkxSzk4MG5oNUFTX2RfeENUdTJFTXA4d085RGFIUkR1SDhtYnU1dzlPek1IUmN4allzQlphcEtETzVCQlBnQzdieDNvUEV6QlRCZjNwZHY4MGs4ZG90NTJycElhSENWa0NqWUFtNE5EbVFVYVQxUUtXUFBxWXpVdVhGdmdMSklyeUJGOWs?oc=5",
+   "s": "ABC Economía",
+   "d": "2026-12-03T19:58:52.000Z",
+   "gn": 1,
+   "img": "",
+   "r": "nacional"
+  },
+  {
+   "t": "Davivienda reconstruirá 120 viviendas rurales en zona cafetera por el mecanismo de obras por impuestos",
+   "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeWF2ak5qWTd3TUNrSVdNSEFUUU5UeXVva09GYklxQVdDNF9QQ0h4NjBCcDdEZm1JYVB2b1RCeml2QmdLSmdVX3g1QmFBYlVKTGg1Y3k4dzg1RjBUQ0FLV25ReFBJdF9Ma1FSanI5MjNpTUtrQ2JfVmFvcG9WT0NiNk5fQ1dPM0VKaFJWNldmUkVXUHo3MzlTMmdwRE91U3I5cXpQenlOdmRBRWZtVWVuY1RJdk9tSFpPcTlndUkzcTRILVVpSWtoMVZR0gHPAUFVX3lxTE0xVkl3UDUweU15b2x2YzU0LW9ZT2JLbkZyZ3BJTFBWeXpXTGp2SDZFNk1BT2dXUEdFZzZqaThobHZySkJrWHdxVFQ2YVpGM19tOGxpZjItblQ2em1sSVVTT0c1RlkteG1FNnVlOU5ic1dBeHZ3dm40bmFXT2QwOFZCd1V6YXZNbkxEUDVoekhzVFRGVjVBcm1vMXJTTDRKdGY0VnVaMHNYYXhFV3llU25yRnhRcWdNeDJSdExBWUg0Z3B6WFRNaHkzaWJEYWhlQQ?oc=5",
+   "s": "El País",
+   "d": "2026-12-03T18:21:35.000Z",
+   "gn": 1,
+   "img": "",
+   "r": "nacional"
+  },
+  {
+   "t": "Davivienda destinará $25.000 millones mediante Obras por Impuestos para reconstruir más de 120 viviendas cafeteras",
+   "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNW1UeVpGVlh2a2lqR0VhQWQ4Rlk4SzgwOTAwMzRmZWRFS1lXSXhwVU5TdGsxRVlyaVlSUG1IMTE1WVlpRTdONEN6dGEwZkJWVERpSk5BUTFsaGY0MDVlaGNWelBJTjJIMC1hSzNwRGNrLVNQdlpoV1NzajBydkZrUnVIeUJTUGtXOGMzWmN5YzdpT1hyLWFkSUo2V0d2S21KYzhyYzNQUllEQ2VHVTBQR2lSZmg4aGhEb2lYS2dPMnZtNFBWdXNjbzJTYmNGUnNTTm5rRTEzVkdVZ0xIbUxaSmJ5cXhyLXdiU0E?oc=5",
+   "s": "Forbes Colombia",
+   "d": "2026-12-03T17:21:28.000Z",
+   "gn": 1,
+   "img": "",
+   "r": "nacional"
+  },
+  {
+   "t": "Davivienda y la Federación de Cafeteros invertirán $25.000 millones en vivienda rural con Obras por Impuestos",
+   "u": "https://abceconomia.co/2026/12/03/davivienda-y-fnc-invertiran-25-000-millones-en-vivienda-rural-mediante-obras-por-impuestos/",
+   "s": "ABC Economía",
+   "d": "2026-12-03T12:00:00-05:00",
+   "r": "nacional",
+   "img": "img/n/da995e7da302a0.jpg"
+  },
+  {
+   "t": "10 años de las obras por impuestos en Colombia: resultados, nuevas herramientas y nuevos retos",
+   "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWktQYmZ5UDdXcEJIalhFdGlVRVdsTUVYX0EtRXYyRGJUdUJXbFNsWUM0azNidDBGcHM5cnIyMDl0VjZ6SjJfczdWSWpEWlo1Wi1FTk5wU19KYUpPQ0FFOUI0ZHp2bFJjb2dpUndDNTlZMElSNXBVMVo2SVFFTHhYSlNxQ1NMMnRIaVhNeEFYUmVNYWNhbzNlY3MyajYtRmN4VDVJRU90X1hQeUZMY3hNS2IyalJwLUg1XzZfb2pwMXRYckw0MWlKemRva1Q2eUZ2eFFTa2Q1V0NCUQ?oc=5",
+   "s": "Forbes Colombia",
+   "d": "2026-12-03T16:20:44.000Z",
+   "gn": 1,
+   "img": "",
+   "r": "nacional"
+  },
+  {
+   "t": "Es impreciso que Ayacucho no tenga proyectos de obras por impuestos ni asociaciones público-privadas, como afirmó el gobernador electo Pabel Bellido",
+   "u": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOcjlfcnI5X3RrLThxSlBNSVNvNzhYbEhwVkFvLW82Y183cUxlMTFGa2pJVDVsbjg3cEhtM1o1MVJEQUtENjZIWmNEYXZfVTl1ZmFfSWFtc05kSmFha1F3T3hZcVM0NjFoTlFEMnVrUDVuX1dyRlJKSGxqalNaZE94QWFwRjBaTXd2aFJLOVFrWFB5ZFY0UFRKZTEzclM3RWhlVHVpbmxpVldmR2RQMDI3NnlyN0xkbUYwaTkwUDZnY3BVMGpIZmRhUk9DbFh1ZFRIZWhwOHpYam9UOWtaeXRhdDVQS1VPUmstMmllNUYwTl9JWEZzUmIwWWxndUFQR2FVZVR3cWZCNHdRQ2NsLWhOeXBRTS00Y2VHTlAtdG9PUzFaSF8tTkhpUzZ5RC1aQ3M?oc=5",
+   "s": "perucheck",
+   "d": "2026-12-03T13:00:00.000Z",
+   "gn": 1,
+   "img": "",
+   "r": "nacional"
+  },
+  {
+   "t": "Davivienda y FNC invertir&#225;n $25.000 millones en vivienda rural mediante Obras por Impuestos",
+   "u": "https://abceconomia.co/2026/12/03/davivienda-y-fnc-invertiran-25-000-millones-en-vivienda-rural-mediante-obras-por-impuestos/",
+   "s": "ABC Econom&#237;a",
+   "d": "2026-12-03T03:44:00.000Z",
+   "img": "img/n/da995e7da302a0.jpg",
+   "r": "nacional"
+  },
+  {
+   "t": "Aprueban dictámenes sobre impuesto a la renta, obras por impuestos y responsabilidad fiscal",
+   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWG9KVzVaWUNaSjV2VzFZQTJJYzdQOGtwRXB2RGVtajgwdTlVN19vcFRIRXZVZHhJb0RHTHNTUVlOUTlWbHF1RWlOZ0tUTGM0NWx1Xy01TDRrU2dDUzRDdGdMZ01pRGdJbFM2ZmFyX1NwWFg2eEk2WEplUmlDQW9ZN3BpaDc3OGFFZ0gwUnRDUGUtMDZIakpmWlItSVM3NFVFd0lDQWJsOVBOUlkweDQyQjh2NEV3VzJ6T0FMbEdsNmdGUHQ1NXB0TFBDakNtMDY1MHBwU3pB?oc=5",
+   "s": "Congreso",
+   "d": "2026-12-02T20:43:36.000Z",
+   "gn": 1,
+   "img": "",
+   "r": "nacional"
+  },
+  {
+   "t": "Obras por impuestos: el gobierno Nacional busca vincular al sector empresarial en la reconstrucción del país",
+   "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZXdfQ2ZpY05YbmZxZlZRZTJsX1N6RmJ1bmExVUlIb1lVcXQ1VHdMbk1zVGtGVkoxMHZOUkYtdmlEa0xpUHRhWENLMjFPdTF1OUdsQ05PalNxcGk3cU93b2JEMzRRSlBGVXNuMzFmclNhSF9aU2JaejBlTHFHeENSOEtaNDJQVlF3RVhtSHdWUFNuTXpaeXN4YjY3dHRXRzdlTFAwMm1Jd1gzTk5PUW82c2tTMmxudmlrYm5qcXZNcExhejluV0FwX0k4NlJDOGF5VlE?oc=5",
+   "s": "Boyacá 95.6 fm",
+   "d": "2026-12-02T13:42:42.000Z",
+   "gn": 1,
+   "img": "",
+   "r": "nacional"
+  },
+  {
+   "t": "El 70% de las empresas dice que Obras por Impuestos permite ejecutar mejores proyectos",
+   "u": "https://www.msn.com/es-co/noticias/otras/el-70-de-las-empresas-dice-que-obras-por-impuestos-permite-ejecutar-mejores-proyectos/ar-AA2iEOtw",
+   "s": "La Rep&#250;blica on MSN",
+   "d": "2026-12-02T05:43:25.000Z",
+   "img": "img/n/fb16da2287addc.jpg",
+   "r": "nacional"
+  },
+  {
+   "t": "El mecanismo de Obras por Impuestos potencia la inversión social y fortalece la confianza en los territorios",
+   "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPS09ZejFmQUxOVVpJNFBvV0RYampZOE01Y0U3TmdLVVR3cFB0ZzVsZkUzN0JUMTdxNUtydVc4UlNETVJydktud2h2RUg0NlltNjRxTy1UdjlfSUE0QVY1NkxWd3p3YVhGZF9RV0RIY05vcVFFaUl5UGdLendVTkl6VUZDZVRNSkhURV9PbVVaRWxjTzFhZGt3N0tKT21vWi0wYWNnRU95ZUZ6Q2xQVHN3cFRFNHd6RDFtbTdZal81c3Zaekk4TWtuX2wtdl9MYl9qUGZUNGZMN0V6dw?oc=5",
+   "s": "IFM Noticias",
+   "d": "2026-12-02T03:57:25.000Z",
+   "gn": 1,
+   "img": "",
+   "r": "nacional"
+  },
+  {
+   "t": "El 70 % de las empresas afirma que Obras por Impuestos les permite ejecutar proyectos de mayor alcance a sus propios recursos",
+   "u": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQZWk2UkV0WEZrcDJLLS13VGdJZTY4SGtGMnBBZzRGWlplQ216ck0xb2E0N0l6YWlpYTlOa3pPMm9iRjUyV3lkUUo4N0pHZjJoTUlDMWRpSWxmeGxUejZ1M0p0b0MzTXBZMUF6Tkk0NXl2NjJMU3dVVFVhRkZsNnh6VGdDZU82TUFXalNuTGNYVGFpYmVHZkktM29QdC1aQ0h2azVtZTYwcTdia21rVmN4eHdLNllEMkVzR3ZFRU14cEllQm40WVRBZWFZMUpYd0JkWHJ2Q01pUkFNLUFGUFdGY1pqWDFZOHlObWx4aVZ3T1VwLTRTSU9ad0Z5TFVscTR0cGd2TmVR?oc=5",
+   "s": "Fundación Ideas para la Paz · FIP",
+   "d": "2026-12-02T00:07:36.000Z",
+   "gn": 1,
+   "img": "",
+   "r": "nacional"
+  },
+  {
+   "t": "OxI: récord de adjudicaciones, pero ¿dónde están las obras?",
+   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNektaMWZrSUtDOVJnOWJ0MVJmNTVrZ2Z6YUNVakJCZnRxeXA1Z0w1NnpiUzNjM2ZXeVZFN1E3MVd1SjNZb0pJLWpBUUNsNEE1RGp1VUNoZzMwa3hPMUprQVN0VkVCODRRWnFzMkNfR2xySEIzSHYteDJ5UkZjUVFDV0JOVzFYazdGNFhXby1tUlg?oc=5",
+   "s": "America Sistemas",
+   "d": "2026-12-01T23:11:30.000Z",
+   "gn": 1,
+   "img": "",
+   "r": "nacional"
+  },
+  {
+   "t": "“Obras por Impuestos debe evolucionar de una lógica de ejecución de proyectos hacia una estrategia de desarrollo territorial”",
+   "u": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOSVdwdWNGTzc5ZWZmazQtM0ttV19NRlBSdUVybGZzTk5FMVpBeUczTDdSZVRJRS1uWEo1Wi1iWWFMQldiM1VWb1JSNVktTlZsX2liSlV4MTctaFVtWU90dEUxRmFXZ3Nia3V4anduQUc0S0dqdUx5NmZMTWpseE53RElCY01POWJCMUVZWHV3Tk0yWXhuLVNSS01XdTFhbUs4UkVuLTlGZGo1YTJNdXJuRC1qRHpka291UEczNFJYeUkzVVQxM0VHQmRBNVotZm9ueXNHMmJPdDBhbjQ4bW44NVJrWWVBbjR2R1I2WkFVb1hWYlBGSGIyb2VFZU9wZ1k3MFFjMW5B?oc=5",
+   "s": "https://stakeholders.com.pe/",
+   "d": "2026-12-01T21:56:46.000Z",
+   "gn": 1,
+   "img": "",
+   "r": "nacional"
+  },
+  {
+   "t": "Obras por Impuestos alcanza récord de S/ 12,000 millones en inversiones durante 2026",
+   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSXN5VE11X0ktZHNabDFlVUNqd25nX3p2Q3JKMUVSQzlMZEotOXZOSl81ckpuaTZRbF9Td2tIN2RGeWhfWm5DSTQ1N1EtbXZPX01neTFYX2lKQURtS3l2SmNMVWI2QTN2Y0MwZFA5NlNNOS1JUnFEM3pucWhuYk5vREJITGY?oc=5",
+   "s": "Revista ProActivo",
+   "d": "2026-12-01T21:56:41.000Z",
+   "gn": 1,
+   "img": "",
+   "r": "nacional"
+  },
+  {
+   "t": "Invierte en salud con Obras por Impuestos - Campañas - Ministerio de Salud - Plataforma del Estado Peruano",
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZEVtRVN4NkwzSE9RZUt4YUdIR2JlR3AyT2RCLWd1bGtVNVJ1N1R3MUJ4LXNJWmxqLUd5SWhfdEpXODhXdHhwNG4xU2JjcXF6c3hhdEZ6S1JrUWxTZk9iaWE5UW1LNERjUHF2ajNNd0w5b29rVjlzd0xRckFNcFYtNG11UUhoY3ZSVmY3RWd0aVZqeW1BN1NvUEF0V3FZZUst?oc=5",
+   "s": "Plataforma del Estado Peruano — gob.pe",
+   "d": "2026-12-01T21:24:45.000Z",
+   "gn": 1,
+   "img": "",
+   "r": "nacional"
+  },
+  {
+   "t": "Casas terminadas para damnificados y obras por impuestos para empresas: las cartas del Gobierno para la reconstrucción tras el terremoto",
+   "u": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNU09GU3hTU285WGgtUXVmblFrVDB1Ykxhc3Z4Z3FUaGFqMjlHb3VrVlJYbTg2SFF2aVFCdjhTNnN2ZmpmSC1hRzA2QW41cWVlM3JRV3ZOdzl2a3NEYXl0dTBTaFNpMU42T0pKU3haTXhwUEpHM01kWTljbFFEdncxRHB5Y1ppWXRNblRaTlRmMmlFOVRCTE5tOUhRMnF5ZzZoOVdqMWQ1aVh4LTE4YUoxWTY4bC1fcDFMNVN1eHBNcFdfS0Vtd19rM2RhbzJ6REJMbWNuVG1nR09uZFByS3J3dmY4Q1FSM29qQkg2cW55MW9QOFA5QjhVZkNfU04yeTMtcVFkN0VUcU7SAY4CQVVfeXFMTTZoRHEwVjJ6ajJQNXpxd2o2VFlFd1NGMXRVOGE0VTdwQjQyb2hNbFAzZl9FNWVtMUxxWThGU2pydnVKZEZCdWE3dHlRZGxEREVvVzJZZUowcXJteHFSTHpHdkdaV2h5Q29OeEthUjZXNlNOZlN4UWdJNWphWWY5MFRxWE92WHFCRGlZMHRqWFRPXzh5S1NJTzFqMk1FMjVKMXpNeFBJVWdoaXFJM1FLeGZ4U0VyTGhYU2pXdHk3NFdZZkJXUkFONVp2TERfUVZQVk1Jb3dDVVFrYTQ1ZE5xdHVXeUwyRGVNMjVNRFFIQUY1eGtLYXVEQnJ1SHRaV0paY05odzhHVmZ6dUxBSXlR?oc=5",
+   "s": "El Tiempo",
+   "d": "2026-12-01T17:50:00.000Z",
+   "gn": 1,
+   "img": "",
+   "r": "nacional"
+  },
+  {
+   "t": "Obras por Impuestos registra inversión récord de S/ 12.000 millones en el Perú durante 2026",
+   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaHdlQUNCOW5ZbjlPZEhnWDF1enctcm1BcFJaa3RmV2dhZHNBLUxMOHU4MXVuRU93UzViRGpIak91QXFjS0ZYU2pNaVNzYXlDR25KeGVYb1JOYjJZS0UzNkh6U1lTMmZkc09rQVNGTlNwTHhIOW5PMkp2eXFCRzgwd3FScUpJMDlaRlM0clN2UG1mRTAxNG52Z1FFelRjRkdTVlFUR3dfdXJfYTRDTVJNOFpmenFCc0dVbXhfaW00SnNGdUU?oc=5",
+   "s": "CanalB.pe",
+   "d": "2026-12-01T17:00:37.000Z",
+   "gn": 1,
+   "img": "",
+   "r": "nacional"
+  },
+  {
+   "t": "El 70 % de las empresas afirma que Obras por Impuestos permite ejecutar mejores proyectos",
+   "u": "https://www.larepublica.co/economia/el-70-de-las-empresas-afirma-que-obras-por-impuestos-permite-ejecutar-mejores-proyectos-4538439",
+   "s": "La República",
+   "d": "2026-12-01T12:00:00-05:00",
+   "r": "nacional",
+   "img": ""
+  },
+  {
+   "t": "Obras por Impuestos suma S/ 12,000 millones en adjudicaciones en 2026",
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdDFUeF9yUWpENlVUVFhPd2hLaGNvRHpaU2p1T2xaSHZ0SG5yY1ZkcXdKeXR6R0FjMGJ3THFjSFdlT2t4QVdwVF9uYk9lOTJFWjBiZWNiSy1aVE9nd3Y1Z05kY1ZMQmk2UFlDaVV4eWJQN0JfSGVnR2tqaWltM2VaTE92cGFpTkFPWG5zM0hPakNtejdzUm1MMGtKSS1rcDZp?oc=5",
+   "s": "Serperuano",
+   "d": "2026-12-01T16:50:25.000Z",
+   "gn": 1,
+   "img": "",
+   "r": "nacional"
+  },
+  {
+   "t": "Obras por Impuestos alcanza meta histórica de S/ 12 000 millones en adjudicaciones durante 2026",
+   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS3A2UklvQUw2dHRUeUxoM1IxcEJuZFdVeFpJcy1oU1lGVWFOWjduazJrWEVRRFlXYjhfYURCX01kQnhJa0k2cnltbHVCLUVrTW9KWDRxUXBzNU04M2ZnYmdZazRWNFhyblV1TjFubWZxR0NyOUllUmZtalYyTktiWllXNEtlbEE2ZnMxLWJWbm8zOFpIbjB1RW9HNmNLenJzcVNBUzN2dFFjcTQ?oc=5",
+   "s": "Rumbo Minero",
+   "d": "2026-12-01T15:00:14.000Z",
+   "gn": 1,
+   "img": "",
+   "r": "nacional"
+  },
+  {
+   "t": "Obras por Impuestos alcanza récord de S/ 12 mil millones en 2026",
+   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNnBtRE1oaDk1WU9nSTJEUi1FMVJUcUxRX3VsRUxDeGtoX3pKTEtvdVA2TnNacE9NTGFJTXZaUzlHdWtNWkdyWXJRWk9ZWURITU4taWNZZnVpdl92MURyVlRmTVMzY0ZFN1o5aVA0T3BGRmtMd0RBdlFHank0VGR1ckdUQmd2R2s4dFJIVG1DWXRXRjdnVmc?oc=5",
+   "s": "Diario EP",
+   "d": "2026-12-01T03:21:14.000Z",
+   "gn": 1,
+   "img": "",
+   "r": "nacional"
+  },
+  {
+   "t": "El programa de infraestructuras peruano de Obras por Impuestos (OxI) alcanza el récord de 3.159 millones",
+   "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYlZ5cGg1R29kZklPQUNOakpZdlROWW41XzBlMkdua01uU1JtSjk4bTExQ0RlcFl0LTNEUndDdTlFOEh0dDkwTEd2bm5hM1k3ejNxX1NvWUlrYmFuUjdDc2RGNGQ1X2pHZXZMUU1LUWJZRE1wd09yWDE4bndFbU9kM05sb1JVMlNPak56RncyYzBGUTd0Ni1HSlpOT2s3VE5UQkd0ajFpZS12bXZQSUxfSlctdTRBU25VY0FQRHNJdDJLZ215VjkyMFUtaXF2cG1YZGd2aGY0Uy1hUU5KY2ctSzFnMThDZw?oc=5",
+   "s": "Notimérica",
+   "d": "2026-11-30T20:19:45.000Z",
+   "gn": 1,
+   "img": "",
+   "r": "nacional"
+  },
+  {
+   "t": "El programa peruano de Obras por Impuestos bate récord con 3.159 millones adjudicados",
+   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNW14c3k3T1VWcUFBTjdBWUctWVZnVzl6WnZwNkxIajZqSm9NZHVzWEQwYkt4aHRkRTlEdXl5OElORUlFbnBTSnNOVGZISzdYTEFCMDA5Q296dV9ZUnY3SlhLaG51YldwRjZtSnI4NE10aTR6U1ROUFBOdzZhX08wdE5ueWVIM3dJWTdWbDkxcjYxbGdLY25Wa2RtOW5KNnlFRXRGYTdhdU85cWZnanNOWmtXXzlKMVJjVDlMWtIBwgFBVV95cUxPZmxkYTNiWGM3VHRDcTNIaW1ORFlMLXFXUUhqQ0dWV0Q5RHVXV3lTeTMydV9ERU8wMXV1V1dBYzBJT0lSLS1DdWxaWHpWeHo3elFYcGs4SWVjdHZ0MWpHaXhKTzN6ZHBzaVJ1Z3hyN3NiMzFKUWZpcmpCbjBURHBaVlFYSHNkVWZ5OVFmV3VJSTE4N0RYVU5WMklQemVLYWhVaDZpa0JVRXZFbXZWNlY5d093R3BkN1JZMkExblNOOTQ2Zw?oc=5",
+   "s": "Demócrata",
+   "d": "2026-11-30T20:16:31.000Z",
+   "gn": 1,
+   "img": "",
+   "r": "nacional"
+  },
+  {
+   "t": "Obras por Impuestos alcanza meta histórica de S/ 12,000 millones en adjudicaciones en 2026",
+   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQlJ4dTRhc212cEpRWml6LXZqc1pNSE95ZXZrX3pYVDFieUJPTG5MYjRmUmhZTF8yVzA1ZGplaXRhOG91aV9XNkI0a0dybXBJUWdUQ3k1RFNlZnc4bUYwdjlxN0NvYWRJdE05c0w0Y3ZWaEhXTzE5OGZKTzhpVzdWbTBrUHR0dEMyVVlod1h4d0htRGhrZnJMYVB6b2h5U2VJTmRjUnU2UlR4dmhUY1lucmhiNlZ2Z1VYLTVWdV9oMXpjOGtHU1c2RUVuUTR5UUoyNUNlSjgxbTNXUlE?oc=5",
+   "s": "notiperú",
+   "d": "2026-11-30T16:48:07.000Z",
+   "gn": 1,
+   "img": "",
+   "r": "nacional"
+  },
+  {
+   "t": "Meta histórica: Obras por Impuestos alcanza S/ 12,000 millones en adjudicaciones en lo que va del 2026",
+   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQjMxNU5CamdTTjkyRDVsLV9udElyNWJnNzJ6ZGF0amNXb1RmMlhia2JwaXEyUXFXU1VEd1dfdDVyNnFIbXZnU0dqV2YwWlpONFFxV2RRUWxtNThZZlpjdTVqX0Z6Qmx2VDNIVFJfWkZYSlpjaF9CR3lnbUFNVnQzMk14RXNFSEo3ejNfUkdwUFoyUXN1dDFOWUxn?oc=5",
+   "s": "Peru Construye",
+   "d": "2026-11-30T16:45:49.000Z",
+   "gn": 1,
+   "img": "",
+   "r": "nacional"
+  },
+  {
+   "t": "Obras por impuestos rumbo a un año récord, advierten oleajes anómalos en todo el litoral y alimentos básicos encarecen su precio",
+   "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPNDJZMTdqcXZKeHlLS09yR3NIT3hZLWtnWjNaWkFNbUVjODZJRWV3Uk1nX0xrY1pHMGtNZHRBVUhwSDdtUHBuNUJ1QzJhN055OUhReVpmXzdvMmdBQ24yMUVDT0ZPQVVGMzgxSUx2Z3cxVHhLT3Y0VXg1Y0xjWGdsSU1EMXJhd1JGNnJRS1lOVm5HOVhiV1E2YVQ3MnBKZTVGNFlad1htemE0UGpBMGQtS0hHdmFyaHZURE1kQWFIWVE1Vk5tT3hVLVJSTnRXdkJMTFctaDFKUDB1RDVESFJWQ19IOV9Dd1N1QkNFOWo4eFRjbzhTYWRQN1lkSGNSVXRGZlphb09qaUZJQdIBngJBVV95cUxOa3JkUmw1ZmdGb0pLdHBVcUdTTHpVMVVSazNkelZvVXVna281VXZOTUxsMFRCeGxJa2xwM01rQ1pPTUFNXzdNWjR2dDZSZnZwNi1TeGlmOXd4R0F6UlF2S3ZPalRRSVFtYVhiLTJEdlpPa3NjcDZxdjdGOVFuZ25VWEZ6TUY0cG5pdVNreDJDYkgyeWVWTzhQZFljdUhDblpGeVZUbGpTVXdWZk8yT19RQkkyZTFoZ0JOUWd0THQ3dVVZMVVxQnM1anVBanVIeWxKaUxHMHFSNHZIZnd5NmxXZnlldGllT3ZTR2xWSTJnbGRzZXVkRkJ3Xy1La1pqYldNRWxXcXhacWJCWm1QQVFFeTZMRjY2eGlJXzFpMU5n?oc=5",
+   "s": "El Comercio Perú",
+   "d": "2026-11-30T12:12:13.000Z",
+   "gn": 1,
+   "img": "",
+   "r": "nacional"
+  },
+  {
+   "t": "Obras por Impuestos financiará proyectos de reconstrucción habitacional en Colombia",
+   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQmhqX2VybEptZUVMeGNqd0plNERzeEpOZ2ZEeVJ4TlBwdkJDZ3NyejBDMWY2Q2xqSGI5akQwWnhUTGJId1A1T1JLam5kMEhTSkpCRzZEbzh5ZHhBeGVoWXI3Wnh0TFhqQ0xMdEE4Vjdic0JPXzB1dWNsZTNCeEtzbVIyR1E4QTZmVVpnbjRmMUlPb0VmWEJDajRQME9tcEJrclBBazlVNmFYM2JuLS0ybE9KYVRlRnFmRXc?oc=5",
+   "s": "Mi Punto de Vista",
+   "d": "2026-11-30T04:29:23.000Z",
+   "gn": 1,
+   "img": "",
+   "r": "nacional"
+  },
+  {
+   "t": "El Niño: obras por impuestos en Piura costarían más tras las lluvias",
+   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOFkybllCSTVKS3BXel93VW1jdmgtSlNJVVE5aDFOak9CLWxHcjVUUFp3TXNOWHhoOF9QcVc3c1AtSU9tUVdaRGxMNElFOEpNSDN3V3h0Qnl2Y2Q0bmJRQzVpTURSLWxaZmRwN1ZiZVhnR0luek4wNENVakIwM1BGUDNiYWNmRVpfeG5Bd3dVQUF3YlQ5TC1seVZWZGdsMk5vbkdrd2Rrdw?oc=5",
+   "s": "Gestión",
+   "d": "2026-11-30T01:45:00.000Z",
+   "gn": 1,
+   "img": "",
+   "r": "nacional"
+  },
+  {
+   "t": "Dagua lidera el inicio de la reconstrucción de vivienda rural a través del mecanismo de Obras por Impuestos",
+   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbnBKbV94TTFYSTRmVGFFRnlQNjdfRzlNRGlpUnlUeDhQWVg2d29nZVBaR3AtV0pSTTdyeUlZRXZWQkh2cXVydEVYT0sxR0wtRjBZYmVVaklFWEc1b3RUSUNxampwODc3a0lGR2xhcmo5V0plNE8xbVRNd0tDUHdfakw4RXIyLVcyN1NTYWdZNUZlQ0hFSHJlRnlLaE5KTHNuQVBfZWk1UlpzUlN3dGtrUEl3QzJZSTd5NHdIc2hfWGEyeEZyNEt4SmhmeGpTelRqdzA5RTczdVJSb00?oc=5",
+   "s": "IFM Noticias",
+   "d": "2026-11-29T20:00:00.000Z",
+   "gn": 1,
+   "img": "",
+   "r": "nacional"
+  },
+  {
+   "t": "Smart Fit destinó $6.000 millones a proyecto de saneamiento en Urabá mediante Obras por Impuestos",
+   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdXRNR0dubzY1RFlaNDA2MU82VFhUQVo0aUFCVGZabTdlb29jVEZoU2RCbG5sOWp5eE1NSHhWanhtRjZyRmhzVUlnUGVIOEhWUktSSExCemxHb2xydEw0WTRZa1B5ejJaYTVsX1ZMTFZSM3BFQzdIdEs2aTNhTmUxNV9KRFdjUUlMTkZYa3BEYXZ5RkNKNW9Oc0hNb2tiVEZ0TnVzM0N6OGVaWlFiMW5HbXFTQnpRengwYUNMTFdUQmR0a3FyTW1MV1N5c2RPbjNCcFJua3RSeHNJdHlnUG51MdIB5gFBVV95cUxOTDRVdnF6OXVqdklBNzVjSUQ0WHdPcVNzUEx2elVhWUFBVEtXZ0dKdklodG50Z2JmTE1jSGdDdjhTT2JaYXNXVlJrMzBKWEY2T1ZUc1c4aW1tLWdvZGdKNC1uaWdUV2RGcmh1dkNRdjZSVEVHUm9HWHdKZEYwVHhYc1hJOWxvZlN4UVNQVjRsNGNVSTUwanV3Qm9pM3QyUGQwRE1jWllEZGVycUk4eTBhSFZRMDJTMkRGRW9WM1BCeUxKZVd2SW1KUVFPZVN2ZmNrLW50MzhjX3N4dFBrTUh0YU1xby10QQ?oc=5",
+   "s": "Portafolio.co",
+   "d": "2026-11-29T18:11:25.000Z",
+   "gn": 1,
+   "img": "",
+   "r": "antioquia"
+  },
+  {
+   "t": "Smart Fit destin&#243; $6.000 millones a proyecto de saneamiento en Urab&#225; mediante obras por impuestos",
+   "u": "https://www.msn.com/es-co/noticias/other/smart-fit-destin%C3%B3-6-000-millones-a-proyecto-de-saneamiento-en-urab%C3%A1-mediante-obras-por-impuestos/ar-AA2iu1HY",
+   "s": "Portafolio on MSN",
+   "d": "2026-11-29T10:11:25.000Z",
+   "img": "",
+   "r": "antioquia"
+  },
+  {
+   "t": "San Carlos fortalece su transformaci&#243;n digital con la entrega de 919 computadores mediante obras por impuestos",
+   "u": "https://ifmnoticias.com/antioquia/san-carlos-fortalece-su-transformacion-digital-con-la-entrega-de-919-computadores-mediante-obras-por-impuestos/",
+   "s": "ifmnoticias",
+   "d": "2026-11-29T05:31:00.000Z",
+   "img": "",
+   "r": "antioquia"
+  },
+  {
+   "t": "Minvivienda invita a empresarios de Risaralda a invertir en la reconstrucci&#243;n a trav&#233;s de Obras por Impuestos",
+   "u": "https://www.minvivienda.gov.co/sala-de-prensa/minvivienda-invita-empresarios-de-risaralda-invertir-en-la-reconstruccion-traves-de-obras-por-impuestos",
+   "s": "Minvivienda",
+   "d": "2026-11-28T02:51:00.000Z",
+   "img": "",
+   "r": "nacional"
+  },
+  {
+   "t": "Comenzó la construcción de 55 viviendas para afectados del terremoto en Valle del Cauca con Obras por Impuestos",
+   "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPaTlKYnF5am9SUU9DTUlLS1pyMzZoYVFmWUUtdU1OeVFGZzJhU05rUFlHM0pYSHlFLXJOWk43YU0yd0Qyd2N6M1pHSUdMX21GSklSbGtxQVJ5Q0VkLUNSanl5UGNOeWpCS1RDNDZWTVRXckw4eE5ZN2hOOGFNQ1U2aUk4QVlHWkVTekh6bWhjZzc5eFIzbmpKdkdqaUdISnpkRnVXcTVSVWk0RGdjRkFkeks1VTZiaWFOd2JQT3F6X2V4RXBmeTViMGNSOGlvVzVlM0lXcXV5aHNnZ2hSRnc5cjlpNGNDODI3eGRvWVJCcHJpY3NpdkZnWFZ30gH_AUFVX3lxTE16MjN1MzhXWnBJQW43QzRNclYxT3BjZTkwWjRxajJhbVd3Wk5vSlNmZkNlSFZ5eVNrVFFuT0RYa2NIYVRJV0xtWDJXdmRObE5odFhCNU93clVsODZ6ZjRHTzV2dW9rUktJbmp5Wm1jUmszOUs1SjR3RGtuYUROeEE3VGV6VFFieXlxbm1WMm53MmlETVZ3NUoxSzlQcFFXaS1YMlR1cWd0MHJRTTVLTU9iN0xYemdOTFRvdnJDN0RMazROS1hyMDh5YTRmRmNpcmFCRGwtTzlURlRrdXo1UTR4VDZNa0h4TWVhczN1UjR3VURjNGFyV1BZbmRGZ3VTMA?oc=5",
+   "s": "Portafolio.co",
+   "d": "2026-11-27T20:39:11.000Z",
+   "gn": 1,
+   "img": "",
+   "r": "nacional"
+  },
+  {
+   "t": "Inicia construcción del primer proyecto de vivienda para la reconstrucción mediante Obras por Impuestos",
+   "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTXZVT1dvaWZnd2pqeGxTNl8yaHZZUkZUSjhOdjMtdk1WaGlDbzNEaDRXQUNwcW5wNVR2UDhtVUJKUG1qZmgzbTFfeXMzb1ZHNmxoMWdNUlRlQjJzQmloNG1tWUdVbE5IS1Q2SXpyY3ZfVjVQZkFDYUFYOUFzRmhQeV9hS1d3ZFM1R21wTHJELTdKTW9JZDdjMmE1OWZDRWNkanl5VHRTSlM4S1RIT0RoLUxuSmxzSGdqdGF1eDVJRHpXekZZNExTOTlHaGgydWlCZG54UmhIT01vWnNlVnRKRG9Jdw?oc=5",
+   "s": "Minvivienda",
+   "d": "2026-11-27T18:35:57.000Z",
+   "gn": 1,
+   "img": "",
+   "r": "nacional"
+  },
+  {
+   "t": "Obras por Impuestos: invertir en el territorio es construir futuro",
+   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTVVIa0FEQnB0TDBwanY1NnEzTTdpMm1VUWpxZTNCNWMwektPV0xPWVFXSmtsbzI5eVpRSDVzVDJFUWFCekNrbnltdUgteEEwTVllS3U1SFZ2dVJ5Z29ETHdzblpPNThWWjA0dmk1SEZyVTF3czJ5SnZ6aUJYWjU3SURYSlFnbzRUYXFMY1JtZF93dTR6dkNjWmtlTldVNXZ1YTFJMEpaRjJDbms?oc=5",
+   "s": "La Prensa Oriente",
+   "d": "2026-11-27T14:22:30.000Z",
+   "gn": 1,
+   "img": "",
+   "r": "nacional"
+  },
+  {
+   "t": "En el Valle se realiza el primer proyecto de vivienda para damnificados del terremoto mediante obras por impuestos",
+   "u": "https://www.elpais.com.co/valle/en-el-valle-se-realiza-el-primer-proyecto-de-vivienda-para-damnificados-del-terremoto-mediante-obras-por-impuestos-2721.html",
+   "s": "Diario El Pa&#237;s",
+   "d": "2026-11-27T13:18:00.000Z",
+   "img": "",
+   "r": "nacional"
+  },
+  {
+   "t": "Proindesa propone ampliar medida de Obras por Impuestos a todo el territorio nacional",
+   "u": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOQzdnQ1pOU1E0eEhIbndORWYxUnExdWFvWXNHeXVULWZqTlNRS0lCeDFKSzNpbGFWNDVDdVh4WnY3UGRNRVZreDdpS0NheGducHNMQUE0OVZSVlg1ZDBZT1VUWnp0VnhFem13RHMxYU03YnRUUzFIQUdNXzU3Vjk0eTVTbF9qaHRHWl9KRGxNTDAtUEJham9DSkJwMHl5aEhOcF8xNU5WemRZNEIwRlRTZ1F1THkzQy00WDc3X0xoVEFFaVFhc2JEWFQxOFJnTGpqLW9yQXZqWEFFSmlyYUVYU3I4OTY2TFZ6amFPSUpUWGVGX09oUnZ2UVZ3Wm5kbHFfZk5ya09GUXVUT0taMUhONmNB0gGSAkFVX3lxTE1QenByVzBIbDdkYXpIbGI3aDRELS1EYmp6anM3alZ0bHhtV2ZFLXNkZVIwMkFxbEgzTnRNeTFBd2kyRmpTeFdQSU9WRHBBb0NIX0IwZEd6ZG1qRzQ0Zi10cTJ4LTJYN2Y1aWYzRWtKcU45ZWV2b3RTd2t5NGlZajlHYXNvdWNDV0lsLS1hdmFiTU1EWnNvWmJRTlAwLTFiQ2xCUEY1dzYwSVlRZ2NtRmprMk5QRGd3TU4xTk44Wlc3cGJuZkx6d2RjaGRzdUJfSF9qZkhXTjNob3NZT3lxWG9ZcEVLMnZ5a1hkNEY4Tm4yRnB5NXlzbmJMRmVnMklleTc5WGNzb2gtNUpydzlwTnhoVmc?oc=5",
+   "s": "LaRepublica.co",
+   "d": "2026-11-27T05:02:26.000Z",
+   "gn": 1,
+   "img": "",
+   "r": "nacional"
+  },
+  {
+   "t": "Inicia construcci&#243;n del primer proyecto de vivienda para la reconstrucci&#243;n mediante Obras por Impuestos",
+   "u": "https://www.minvivienda.gov.co/sala-de-prensa/inicia-construccion-del-primer-proyecto-de-vivienda-para-la-reconstruccion-mediante-obras-por-impuestos",
+   "s": "Minvivienda",
+   "d": "2026-11-27T04:09:00.000Z",
+   "img": "",
+   "r": "nacional"
+  },
+  {
+   "t": "Cuatro regiones de la sierra central tienen un potencial de S/ 7,065 millones para ejecutar Obras por Impuestos",
+   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaTBORmJHQ1hEYXZfT21CWHZhMG5xMjZnQnBkaGRrazh0TXdGY0FoaU9oNG1XRDNGVTNyOEVHb3BldHBLS2h6ZG9JejVXY29WSE9xR291TXN4QTl5Qk5LRG5kQnRSNmNscl8zVzJkbTY3Q3RWWE9rM0NOc2x4LTY0bExSV0pxMmhxTFgzMnZ5SWhWdDU5ak5nbjBtdXVCUFVJOEVaTy1uVjlSSVFy?oc=5",
+   "s": "Rumbo Minero",
+   "d": "2026-11-26T13:01:21.000Z",
+   "gn": 1,
+   "img": "",
+   "r": "nacional"
+  }
+ ]
 }

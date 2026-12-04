@@ -1,1 +1,393 @@
-{"updated": null, "q": {}}
+{
+ "updated": "2026-12-04T13:58:59.769Z",
+ "q": {
+  "Caucasia Antioquia": [
+   {
+    "src": "img/f/a40a02223d8cfc.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:El_r%C3%ADo_Cauca.jpg",
+    "a": "corazon de melon",
+    "lic": "CC BY-SA 2.0"
+   },
+   {
+    "src": "img/f/ae869a70d594fd.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Aeropuerto_de_Caucasia.jpg",
+    "a": "Caucapaisa",
+    "lic": "CC BY 3.0"
+   },
+   {
+    "src": "img/f/50395f351a73d1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hospital_C%C3%A9sar_Uribe_Piedrahita,_Caucasia.jpg",
+    "a": "E.S.E Hospital César Uribe Piedrahita",
+    "lic": "CC BY-SA 4.0"
+   }
+  ],
+  "Río Cauca Antioquia": [
+   {
+    "src": "img/f/e703ac676c2801.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:R%C3%ADo_Cauca,_Colombia_02.jpg",
+    "a": "Bernard Gagnon",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "src": "img/f/97b5ce39f426c8.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:R%C3%ADo_Cauca_1.JPG",
+    "a": "Mónica Londoño Monsalve",
+    "lic": "CC BY-SA 3.0"
+   },
+   {
+    "src": "img/f/d1e197a3842216.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:R%C3%ADo_Cauca_(La_Pintada_Antioquia_-_Colombia).jpg",
+    "a": "Jaime Henao Támesis",
+    "lic": "CC BY-SA 4.0"
+   }
+  ],
+  "Nechí Antioquia": [
+   {
+    "src": "img/f/3806f5a6245ecc.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:R%C3%ADo_Nech%C3%AD_a_su_paso_por_Yarumal.jpg",
+    "a": "FotosNorteAntioquia",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "src": "img/f/83bc8e552fa61e.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Nechi_station.JPG",
+    "a": "toshinori baba",
+    "lic": "Public domain"
+   },
+   {
+    "src": "img/f/57ab3f1d4c10e6.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Nechi_station_.JPG",
+    "a": "toshinori baba",
+    "lic": "Public domain"
+   }
+  ],
+  "Turbo Antioquia": [
+   {
+    "src": "img/f/efff2710d6a755.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Turbo,_Antioquia,_Colombia_-_panoramio_(18).jpg",
+    "a": "andres felipe 9104",
+    "lic": "CC BY 3.0"
+   },
+   {
+    "src": "img/f/fe616e3f5cb986.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Turbouraba1.jpg",
+    "a": "mauricio agudelo",
+    "lic": "CC BY 3.0"
+   },
+   {
+    "src": "img/f/f4e05dd4fed48e.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Currulao,_Turbo,_Antioquia,_Colombia_-_panoramio.jpg",
+    "a": "JOSE DAVID ROMAN RAM…",
+    "lic": "CC BY 3.0"
+   }
+  ],
+  "Embalse de Guatapé": [
+   {
+    "src": "img/f/6b3aaf15424cbf.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Embalse_de_Guatape.jpg",
+    "a": "Juan Almonacid",
+    "lic": "CC BY-SA 2.0"
+   },
+   {
+    "src": "img/f/2f0162c491b681.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Vista_al_embalse_de_Pe%C3%B1ol-Guatap%C3%A9_(Antioquia).jpg",
+    "a": "Nathaly 1106",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "src": "img/f/1e357556444fe8.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Embalse_de_Guatap%C3%A9_5_30062011.jpg",
+    "a": "Dtarazona",
+    "lic": "CC BY-SA 3.0"
+   }
+  ],
+  "Antioquia montañas carretera": [
+   {
+    "src": "img/f/67e25bf12feae3.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:SAN_JOSE_DE_LA_MONTA%C3%91A_05658_ANTIOQUIA_-_PAISAJES_08.jpg",
+    "a": "JUANGO777",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "src": "img/f/155df30bf497d6.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:SAN_JOSE_DE_LA_MONTA%C3%91A_05658_ANTIOQUIA_-_PAISAJES_09.jpg",
+    "a": "JUANGO777",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "src": "img/f/6423ca057a7560.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:SAN_JOSE_DE_LA_MONTA%C3%91A_05658_ANTIOQUIA_-_PAISAJES_05.jpg",
+    "a": "JUANGO777",
+    "lic": "CC BY-SA 4.0"
+   }
+  ],
+  "Caucasia Antioquia río Cauca": [
+   {
+    "src": "img/f/a40a02223d8cfc.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:El_r%C3%ADo_Cauca.jpg",
+    "a": "corazon de melon",
+    "lic": "CC BY-SA 2.0"
+   }
+  ],
+  "Medellín Antioquia panorama": [
+   {
+    "src": "img/f/b3b71332ac4df9.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mural_en_homenaje_a_Jaime_Garz%C3%B3n_%E2%80%93_Universidad_de_Antioquia,_Medell%C3%ADn_01.jpg",
+    "a": "Laollietopia",
+    "lic": "CC0"
+   },
+   {
+    "src": "img/f/a479099638ffbc.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mural_en_homenaje_a_Jes%C3%BAs_%E2%80%9CChucho%E2%80%9D_Pe%C3%B1a_-_Universidad_de_Antioquia,_Medell%C3%ADn_2.jpg",
+    "a": "Laollietopia",
+    "lic": "CC0"
+   },
+   {
+    "src": "img/f/c0fcf80240cc8f.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mural_en_homenaje_a_Jes%C3%BAs_%E2%80%9CChucho%E2%80%9D_Pe%C3%B1a_-Universidad_de_Antioquia,_Medell%C3%ADn_1.jpg",
+    "a": "Laollietopia",
+    "lic": "CC0"
+   }
+  ],
+  "Río Atrato": [
+   {
+    "src": "img/f/bc48777f283256.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:R%C3%ADo_Atrato.jpg",
+    "a": "Almajior",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "src": "img/f/8bf044bf20b478.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:RioAtrato_al_atardecer.jpg",
+    "a": "Alex guillermo duarte rojas",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "src": "img/f/2febdb2f96479b.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rio_Atrato.JPG",
+    "a": "Nelammog",
+    "lic": "Public domain"
+   }
+  ],
+  "Río Magdalena Barrancabermeja": [
+   {
+    "src": "img/f/7d852bd15dec9a.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Atardecer_a_orillas_del_rio_Magdalena_en_Barrancabermeja,_Santander.jpg",
+    "a": "AdoringStarling",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "src": "img/f/1a8c23187bffa9.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rio_Magdalena._Barrancabermeja.jpg",
+    "a": "Johanita25",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "src": "img/f/e698a6e7217ca6.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rio_Magdalena,_Colombia_01.jpg",
+    "a": "Bernard Gagnon",
+    "lic": "CC BY-SA 4.0"
+   }
+  ],
+  "Río Nechí": [
+   {
+    "src": "img/f/3806f5a6245ecc.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:R%C3%ADo_Nech%C3%AD_a_su_paso_por_Yarumal.jpg",
+    "a": "FotosNorteAntioquia",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "src": "img/f/1437ad682f7b45.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:El_Bagre-Antioquia.jpg",
+    "a": "JacLds",
+    "lic": "CC BY 3.0"
+   },
+   {
+    "src": "img/f/ee21196a2f19af.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Zaragoza_wikipedia.jpg",
+    "a": "Wilmar Babilonia",
+    "lic": "CC BY-SA 4.0"
+   }
+  ],
+  "El Bagre Antioquia": [
+   {
+    "src": "img/f/1437ad682f7b45.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:El_Bagre-Antioquia.jpg",
+    "a": "JacLds",
+    "lic": "CC BY 3.0"
+   },
+   {
+    "src": "img/f/e624221e9a33aa.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Puerto_Claver-El_Bagre-Antioquia.jpg",
+    "a": "Puerto Claver",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "src": "img/f/d2faed46c55af5.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Seal_of_El_Bagre.jpg",
+    "a": "Luisito0310",
+    "lic": "CC BY-SA 3.0"
+   }
+  ],
+  "Amalfi Antioquia": [
+   {
+    "src": "img/f/1f902a4800d7c6.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Iglesia_amalfi_antioquia.jpg",
+    "a": "No machine-readable author provided. Albeiror24 assumed (bas",
+    "lic": "Public domain"
+   },
+   {
+    "src": "img/f/9ece4863a5f072.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Amalfi_antioquia.jpg",
+    "a": "No machine-readable author provided. Albeiror24 assumed (bas",
+    "lic": "Public domain"
+   },
+   {
+    "src": "img/f/10fc1140bed2e0.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Calles_de_Amalfi,_Antioquia.jpg",
+    "a": "Melisa Hincapie",
+    "lic": "CC BY-SA 4.0"
+   }
+  ],
+  "Anorí Antioquia": [
+   {
+    "src": "img/f/c06d07a4346c9c.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Anor%C3%AD_desde_el_aire.jpg",
+    "a": "Sergio Fajardo Valderrama",
+    "lic": "CC BY 2.0"
+   },
+   {
+    "src": "img/f/3b3fc37395fe8e.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Anor%C3%AD_restauraci%C3%B3n_iglesia.jpg",
+    "a": "XalD",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "src": "img/f/5686da50250c81.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pseudohaetera_hypaesia,_Anor%C3%AD,_Antioquia,_Kolumbien_imported_from_iNaturalist_photo_245517757.jpg",
+    "a": "(c) Christoph Moning, some rights reserved (CC BY)",
+    "lic": "CC BY 4.0"
+   }
+  ],
+  "Chigorodó": [
+   {
+    "src": "img/f/c57ef3eba3e5d8.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chigorod%C3%B3,_Antioquia,_Colombia_-_panoramio_(7).jpg",
+    "a": "JOSE DAVID ROMAN RAM…",
+    "lic": "CC BY 3.0"
+   },
+   {
+    "src": "img/f/af3cd912ff0c38.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chigorod%C3%B3,_Antioquia,_Colombia_-_panoramio.jpg",
+    "a": "JOSE DAVID ROMAN RAM…",
+    "lic": "CC BY 3.0"
+   },
+   {
+    "src": "img/f/06bfb7573d2b33.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chigorod%C3%B3,_Antioquia,_Colombia_-_panoramio_(3).jpg",
+    "a": "JOSE DAVID ROMAN RAM…",
+    "lic": "CC BY 3.0"
+   }
+  ],
+  "Dabeiba Antioquia": [
+   {
+    "src": "img/f/7e33a03581c966.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lallorona.JPG",
+    "a": "Mauricioagudelo",
+    "lic": "CC BY-SA 3.0"
+   },
+   {
+    "src": "img/f/41fdc30b23440c.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dabeiba.jpg",
+    "a": "Moterocolombia",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "src": "img/f/981bca949e8f1a.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Parce.jpg",
+    "a": "Thomas Wiese",
+    "lic": "CC BY-SA 4.0"
+   }
+  ],
+  "San Rafael Antioquia": [
+   {
+    "src": "img/f/5056221649017f.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sanrafaelant.jpg",
+    "a": "Jacques Di Saint",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "src": "img/f/5ef5e051ab51db.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Alcald%C3%ADa_San_Rafael_-_Antioquia.jpg",
+    "a": "Alejandro Rojas (SajoR)",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "src": "img/f/c04ba18db72ced.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Puente_El_Jard%C3%ADn_-_San_Rafael_2.jpg",
+    "a": "Alejandro Rojas (SajoR)",
+    "lic": "CC BY-SA 4.0"
+   }
+  ],
+  "Santo Domingo Antioquia": [
+   {
+    "src": "img/f/f64a7b4c2d220d.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Santo_Domingo,_Santo_Domingo.JPG",
+    "a": "Aliman5040",
+    "lic": "CC BY-SA 3.0"
+   },
+   {
+    "src": "img/f/2c6850e53c3ca6.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:SantoDomingo-Ant.jpg",
+    "a": "Luca Cascianini",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "src": "img/f/96e7bcc9fdea0b.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mirador_en_la_v%C3%ADa_a_Santo_Domingo_(Antioquia).jpg",
+    "a": "XalD",
+    "lic": "CC BY-SA 4.0"
+   }
+  ],
+  "Medellín Antioquia": [
+   {
+    "src": "img/f/e695f7717ca96d.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Medell%C3%ADn,_Museo_de_Antioquia,_2023-07_CN-01.jpg",
+    "a": "Steffen Schmitz (more photos)",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "src": "img/f/ca83a088d5320d.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MEDELL%C3%8DN_-_ANTIOQUIA_2007.jpg",
+    "a": "Iván Erre Jota*",
+    "lic": "CC BY-SA 2.0"
+   },
+   {
+    "src": "img/f/9e7dc2da91275c.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Paintings_-_Museo_de_Antioquia_-_Medell%C3%ADn_-_Colombia_2024.jpg",
+    "a": "José Luiz",
+    "lic": "CC BY-SA 4.0"
+   }
+  ],
+  "Carretera Colombia": [
+   {
+    "src": "img/f/34732f9e406234.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Carretera_en_el_departamento_de_C%C3%B3rdoba_(Colombia).jpg",
+    "a": "Futbolero",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "src": "img/f/9c3f367aa9e92e.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Carretera_cortada_Caucasia.jpg",
+    "a": "Xemenendura",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "src": "img/f/65719cd5a10141.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%81rboles_carretera_tormenta.jpg",
+    "a": "Xemenendura",
+    "lic": "CC BY-SA 4.0"
+   }
+  ]
+ }
+}
