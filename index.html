@@ -235,6 +235,19 @@ section.dark{background:var(--navy);color:#fff}
 .yr .c{min-width:0}
 .opp{background:linear-gradient(120deg,#0f3b2e,#12775a);color:#fff;border-radius:20px;padding:26px;margin-top:22px;display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center}
 .opp b.big{font-family:Archivo;font-weight:900;font-size:clamp(40px,6vw,64px);color:#4ee3a0;line-height:1}
+.ptab{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;box-shadow:var(--shadow);font-size:14.5px;margin-bottom:10px}
+.ptab th{background:#0f3b2e;color:#fff;text-align:left;padding:10px 12px;font-size:13.5px}
+.ptab td{padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.ptab tr:nth-child(even) td{background:#f1f8f4}
+.ptab td.v{font-weight:800;white-space:nowrap}
+.ptab .m{font-size:12.5px;color:var(--muted);display:block;margin-top:2px}
+.ptab .mod{display:inline-block;font-size:11px;font-weight:800;text-transform:uppercase;padding:2px 7px;border-radius:5px;margin-top:4px;background:#e2f4ec;color:#12775a}
+.ptab .mod.c{background:#e3ebf7;color:#13315c}
+.pill2{display:inline-block;font-size:12px;font-weight:800;padding:4px 9px;border-radius:999px;background:#fff1d6;color:#9a5b00}
+.pill2.g{background:#dff5ea;color:#0f7a52}.pill2.b{background:#e3ebf7;color:#13315c}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:14px}
+.tw .ptab{min-width:640px}
+h3.sub2{margin-top:34px;font-size:24px}
 @media (max-width:900px){.gk{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr}.opp{grid-template-columns:1fr}}
 @media (max-width:560px){.hbars .r{grid-template-columns:105px minmax(0,1fr) 88px;gap:6px}.hbars .r span{font-size:12.5px}.hbars .r em{font-size:12px}.yr{gap:3px}.yr .c em{font-size:8.5px;writing-mode:vertical-rl;transform:rotate(180deg);margin-bottom:4px}.yr .c .np{display:none}.yr .c small{font-size:10px}}
 /* antioquia */
@@ -543,6 +556,18 @@ footer a{color:#fff}
     </div>
     <div class="gk" id="bc26" style="margin-top:22px"></div>
     <div class="opp reveal"><b class="big">$500.000 M</b><div><strong style="font-family:Archivo;font-size:22px" data-t="opH"></strong><p style="margin:.4em 0 .8em" data-t="opP"></p><a class="btn o" href="#presentar" data-t="opB"></a></div></div>
+    <h3 class="sub2" data-t="p26H"></h3>
+    <p class="note" data-t="p26N"></p>
+    <div class="tw"><table class="ptab" id="p26"></table></div>
+    <h3 class="sub2" data-t="segH"></h3>
+    <div class="tw"><table class="ptab" id="seg"></table></div>
+    <h3 class="sub2" data-t="p27H"></h3>
+    <div class="gk" id="p27K"></div>
+    <div class="hbars" id="p27S"></div>
+    <p class="note" data-t="p27N"></p>
+    <h3 class="sub2" data-t="ebcH"></h3>
+    <p class="note" data-t="ebcN"></p>
+    <div class="tw"><table class="ptab" id="ebc"></table></div>
     <p class="src" data-t="bcSrc"></p>
   </div>
 </section>
@@ -702,6 +727,11 @@ es:{
  anSH:'Antioquia 2018–2026 por sector',anSN:'111 proyectos aprobados por $1.377.894 millones entre 2018 y 2026.',
  opH:'Meta 2027 para Antioquia',opP:'La Gobernación proyecta viabilizar cerca de $500.000 millones en 2027, sujeto al cupo CONFIS. El banco de proyectos abre en febrero: los proyectos del Bajo Cauca tienen que estar formulados en enero.',opB:'Cómo presentar un proyecto',
  bcSrc:'Fuente: Gobernación de Antioquia, presentación en la Mesa OXI Bajo Cauca, 4 de diciembre de 2026.',
+ p26H:'Los 8 proyectos aprobados en 2026 para el Bajo Cauca',p26N:'Valor total del proyecto y lo que se estima que le toca al Bajo Cauca, en millones de pesos.',
+ segH:'Seguimiento a proyectos 2023–2025 en el Bajo Cauca',
+ p27H:'Portafolio 2027: lo que viene para el Bajo Cauca',p27N:'Iniciativas con cobertura regional · montos aproximados y prorrateados, en millones de pesos.',
+ ebcH:'El Bagre y Caucasia: iniciativas para 2027',ebcN:'6 iniciativas con cobertura en estos municipios, incluidas las compartidas. Estimado para el Bajo Cauca en millones de pesos.',
+ thMun:'Municipios',thProy:'Proyecto',thTot:'Valor total',thBC:'Estimado BC',thEst:'Estado',thGes:'Gestión / estado',
  obEy:'Obras',obH:'Lo que se está construyendo en Antioquia',obP:'Vías, agua, colegios, primera infancia y bomberos. Fotos reales de cada municipio.',
  oAll:'Todas',
  ciEy:'Cifras',ciH:'Los números del mecanismo',ciP:'Datos de la ART (corte preliminar 2026) y de la Gobernación de Antioquia.',
@@ -760,6 +790,11 @@ en:{
  anSH:'Antioquia 2018–2026 by sector',anSN:'111 approved projects worth COP 1.38 trillion between 2018 and 2026.',
  opH:'2027 target for Antioquia',opP:'The Governor’s Office aims for about COP 500 billion in 2027, subject to the CONFIS cap. The bank opens in February: Bajo Cauca projects must be ready in January.',opB:'How to submit a project',
  bcSrc:'Source: Antioquia Governor’s Office, OXI Bajo Cauca roundtable presentation, December 4, 2026.',
+ p26H:'The 8 projects approved in 2026 for Bajo Cauca',p26N:'Total project value and the estimated share for Bajo Cauca, in COP millions.',
+ segH:'Tracking 2023–2025 projects in Bajo Cauca',
+ p27H:'2027 portfolio: what is coming for Bajo Cauca',p27N:'Initiatives with regional coverage · approximate, pro-rated amounts in COP millions.',
+ ebcH:'El Bagre and Caucasia: 2027 initiatives',ebcN:'6 initiatives covering these towns, including shared ones. Bajo Cauca estimate in COP millions.',
+ thMun:'Towns',thProy:'Project',thTot:'Total value',thBC:'Bajo Cauca est.',thEst:'Status',thGes:'Lead / status',
  obEy:'Projects',obH:'What is being built in Antioquia',obP:'Roads, water, schools, early childhood and fire trucks. Real photos of each town.',
  oAll:'All',
  ciEy:'Numbers',ciH:'The scheme in figures',ciP:'ART data (preliminary 2026 cut) and Antioquia Governor’s Office.',
@@ -872,6 +907,41 @@ const BCY=[[2024,15,207569,6,31250],[2025,24,404097,6,104363],[2026,29,349987,8,
 const BCS=[['Infraestructura vial','Roads',77651,3],['Educación pública','Public education',59239,9],['Agua y saneamiento','Water & sanitation',33399,3],['Salud','Health',3497,1],['Cultura','Culture',2831,1],['Gestión del riesgo','Risk management',2008,1],['Educación – ICBF','Education – ICBF',1915,2]];
 const ANY=[[2018,6,87309],[2019,4,5845],[2020,5,29934],[2021,7,56110],[2022,10,101425],[2023,11,135615],[2024,15,207569],[2025,24,404097],[2026,29,349986],[2027,null,500000]];
 const ANS=[['Educación pública','Public education',46,42],['Infraestructura de transporte','Transport',20,18],['Educación – ICBF','Education – ICBF',20,18],['Gestión del riesgo','Risk management',11,10],['Agua y saneamiento','Water & sanitation',9,8],['Energía','Energy',2,2],['Infraestructura cultural','Culture',1,1],['Salud','Health',1,1],['Pago por servicios ambientales','Environmental services',1,1]];
+const P26=[
+ {p:{es:'Mobiliario y menaje para sedes educativas PDET/ZOMAC',en:'School furniture and kitchenware for PDET/ZOMAC schools'},m:'6 de 46 · Cáceres, Caucasia, El Bagre, Nechí, Tarazá y Zaragoza',mod:'F',t:4719,bc:616,e:'a'},
+ {p:{es:'Material pedagógico flexible – Bajo Cauca, Urabá y Suroeste (ESLOP / Hidroituango)',en:'Flexible teaching materials – Bajo Cauca, Urabá and Southwest (ESLOP / Hidroituango)'},m:'5 de 15 · Cáceres, Caucasia, Nechí, Tarazá y Zaragoza',mod:'F',t:9517,bc:3172,e:'a'},
+ {p:{es:'Material pedagógico flexible – El Bagre y otros municipios (EPM / Mineros)',en:'Flexible teaching materials – El Bagre and others (EPM / Mineros)'},m:'1 de 4 · El Bagre',mod:'F',t:1982,bc:496,e:'a'},
+ {p:{es:'Acueducto del corregimiento Cargueros',en:'Cargueros village water system'},m:'1 de 1 · Nechí',mod:'F',t:18631,bc:18631,e:'a'},
+ {p:{es:'Acueducto del corregimiento Bijagual',en:'Bijagual village water system'},m:'1 de 1 · Nechí',mod:'F',t:13675,bc:13675,e:'a'},
+ {p:{es:'Equipos y suministros para emergencias y desastres – fuerza pública (Hidroituango)',en:'Emergency and disaster equipment – security forces (Hidroituango)'},m:'6 de 55 · Cáceres, Caucasia, El Bagre, Nechí, Tarazá y Zaragoza',mod:'C',t:18405,bc:2008,e:'f'},
+ {p:{es:'Dotación de equipos biomédicos para la red pública de salud PDET',en:'Medical equipment for the PDET public health network'},m:'5 de 21 · Cáceres, Caucasia, El Bagre, Nechí y Tarazá',mod:'F',t:14686,bc:3497,e:'a'},
+ {p:{es:'Fortalecimiento técnico y musical de escuelas de música (Incolmotos Yamaha)',en:'Music schools upgrade (Incolmotos Yamaha)'},m:'3 de 17 · Cáceres, El Bagre y Nechí',mod:'C',t:16041,bc:2831,e:'f'}
+];
+const SEG=[
+ ['2023','Paneles solares rurales (ISA)','5 municipios','g',{es:'En ejecución · ≈130 soluciones',en:'Under way · ≈130 systems'}],
+ ['2024','Colecciones bibliográficas (Mineros)','6 municipios','g',{es:'En ejecución',en:'Under way'}],
+ ['2024','Puente peatonal Puerto Bélgica','Cáceres','o',{es:'En ejecución',en:'Under way'}],
+ ['2025','Vía Partidas – Zaragoza – El Bagre II','Zaragoza','o',{es:'En ejecución',en:'Under way'}],
+ ['2025','Vía Campo Alegre – Nechí II','Nechí','o',{es:'En ejecución',en:'Under way'}],
+ ['2025','Menaje y mobiliario escolar','6 municipios','g',{es:'En ejecución',en:'Under way'}],
+ ['2025','Construcción I.E. El Bagre','El Bagre','g',{es:'En ejecución',en:'Under way'}],
+ ['2025','Dotación tecnológica (Oleoducto de Colombia)','Caucasia y Zaragoza','b',{es:'Cierre protocolario 2 dic 2026',en:'Formal closing Dec 2, 2026'}]
+];
+const P27K=[
+ {b:'22',s:{es:'Iniciativas',en:'Initiatives'},p:{es:'19 exclusivas · 3 multirregionales',en:'19 exclusive · 3 multi-regional'}},
+ {b:'$387.927 M',s:{es:'Estimado',en:'Estimated'},p:{es:'valor atribuible al Bajo Cauca',en:'attributable to Bajo Cauca'}},
+ {b:'18 / 4',s:{es:'Fiducia / Convenio',en:'Trust / Agreement'},p:{es:'modalidad prevista',en:'planned option'}},
+ {b:'12',s:{es:'Vías',en:'Roads'},p:{es:'iniciativas viales por $303.439 M',en:'road initiatives, COP 303,439 M'}}
+];
+const P27S=[['Infraestructura vial','Roads',303439,12],['Agua y saneamiento','Water & sanitation',41600,2],['Educación pública','Public education',20558,3],['Energía','Energy',11342,1],['Gestión del riesgo','Risk management',10989,4]];
+const EBC=[
+ ['El Bagre',{es:'Pavimento rígido vía Puerto Claver (8 km)',en:'Concrete paving, Puerto Claver road (8 km)'},48415,{es:'Mineros · prefactibilidad presentada',en:'Mineros · pre-feasibility filed'}],
+ ['El Bagre',{es:'Dotación integral I.E. El Bagre',en:'Full equipment, I.E. El Bagre school'},9300,{es:'Mineros · subsanación ENC',en:'Mineros · fixing ENC remarks'}],
+ ['El Bagre',{es:'Maquinaria amarilla para emergencias',en:'Heavy machinery for emergencies'},3126,{es:'Convenio · subsanación ART',en:'Agreement · fixing ART remarks'}],
+ ['El Bagre (1 de 13)',{es:'Dotación tecnológica educativa',en:'School technology equipment'},758,{es:'Fiducia · subsanación MEN',en:'Trust · fixing Education Ministry remarks'}],
+ ['Caucasia',{es:'Comunidad energética Cuturú',en:'Cuturú energy community'},11342,{es:'FODC · subsanación Ministerio de Minas',en:'FODC · fixing Mines Ministry remarks'}],
+ ['Caucasia (1 de 5)',{es:'Camiones de bomberos',en:'Fire trucks'},1800,{es:'Ocensa · fichas técnicas en trámite',en:'Ocensa · technical sheets in progress'}]
+];
 const SUBS=[
  {n:13,h:{es:'Bajo Cauca y Nordeste',en:'Bajo Cauca & Nordeste'},p:{es:'Amalfi, Anorí, Briceño, Cáceres, Caucasia, El Bagre, Ituango, Nechí, Remedios, Segovia, Tarazá, Valdivia y Zaragoza. La FIP la ubica entre las subregiones más beneficiadas.',en:'Amalfi, Anorí, Briceño, Cáceres, Caucasia, El Bagre, Ituango, Nechí, Remedios, Segovia, Tarazá, Valdivia and Zaragoza. FIP ranks it among the top beneficiaries.'},q:'Caucasia Antioquia'},
  {n:8,h:{es:'Urabá Antioqueño',en:'Urabá'},p:{es:'Apartadó, Carepa, Chigorodó, Dabeiba, Mutatá, Necoclí, San Pedro de Urabá y Turbo. Aquí está el alcantarillado de Nueva Colonia.',en:'Apartadó, Carepa, Chigorodó, Dabeiba, Mutatá, Necoclí, San Pedro de Urabá and Turbo. Home of the Nueva Colonia sewer project.'},q:'Turbo Antioquia'},
@@ -884,7 +954,7 @@ const OBRAS=[
  {sr:'Bajo Cauca',st:'x',h:{es:'Vía Colorado – Nechí (etapa 2)',en:'Colorado – Nechí road (phase 2)'},v:'$43.964 M',p:{es:'5,4 km entre Campo Alegre (Ruta 25, Caucasia) y Nechí. 28.000 personas beneficiadas. Siete empresas: Contegral, Alimentos Finca, Mineros Aluvial, EPM, Inversiones Pinamar, Grupo Argos y Logitrans. Primera piedra: 19 de octubre de 2026.',en:'5.4 km between Campo Alegre (Route 25, Caucasia) and Nechí. 28,000 people benefit. Seven companies. Groundbreaking: October 19, 2026.'},q:'Nechí Antioquia',u:'https://www.grupoargos.com/noticias/con-obras-por-impuestos-comienza-el-mejoramiento-de-la-via-colorado-nechi-con-la-que-se-beneficiaran-28-000-personas/'},
  {sr:'Bajo Cauca',st:'e',h:{es:'Dotación de 36 CDI',en:'Equipment for 36 childcare centers'},v:'ICBF',p:{es:'Centros de Desarrollo Infantil de Amalfi, Briceño, Cáceres, Caucasia, El Bagre, Nechí, Remedios, Segovia, Tarazá y Zaragoza. Entrega en el CDI Los Camellitos de Caucasia.',en:'Childcare centers in 10 towns of Bajo Cauca and Nordeste. Handed over at CDI Los Camellitos, Caucasia.'},q:'Caucasia Antioquia',u:'https://www.icbf.gov.co/node/158801'},
  {sr:'Bajo Cauca',st:'e',h:{es:'Tecnologías digitales para aprender',en:'Digital learning technology'},v:'226 docentes',p:{es:'Proyecto cerrado en Caucasia el 12 de febrero de 2026 con la Fundación Oleoducto de Colombia, MinEducación y la ART: equipos de cómputo, mobiliario y herramientas digitales para colegios del Bajo Cauca y Nordeste.',en:'Closed in Caucasia on Feb 12, 2026: computers, furniture and digital tools for schools; 226 teachers trained.'},q:'Caucasia Antioquia',u:'https://www.renovacionterritorio.gov.co/noticias/gobierno-nacional-impulsa-la-educacion-digital-en-el-bajo-cauca-traves-del-mecanismo-de'},
- {sr:'Bajo Cauca',st:'x',h:{es:'Dos acueductos en Nechí',en:'Two water systems in Nechí'},v:'2026',p:{es:'Parte del paquete de proyectos que lidera Antioquia, junto con material pedagógico para colegios de 21 municipios del Bajo Cauca, Urabá y Suroeste.',en:'Part of Antioquia’s package, with teaching materials for schools in 21 towns.'},q:'Río Nechí',u:'https://www.elespectador.com/colombia/mas-regiones/antioquia-lleva-la-delantera-del-desarrollo-en-colombia-con-el-modelo-de-obras-por-impuestos/'},
+ {sr:'Bajo Cauca',st:'x',h:{es:'Acueductos de Cargueros y Bijagual, Nechí',en:'Cargueros and Bijagual water systems, Nechí'},v:'$32.306 M',p:{es:'Acueducto de Cargueros ($18.631 M) y de Bijagual ($13.675 M), opción fiducia. Aprobados en 2026; a diciembre están en etapa precontractual.',en:'Cargueros (COP 18,631 M) and Bijagual (COP 13,675 M), trust option. Approved in 2026; pre-contract stage as of December.'},q:'Río Nechí',u:'https://www.elespectador.com/colombia/mas-regiones/antioquia-lleva-la-delantera-del-desarrollo-en-colombia-con-el-modelo-de-obras-por-impuestos/'},
  {sr:'Bajo Cauca',st:'x',h:{es:'Colegio en El Bagre',en:'School in El Bagre'},v:'$38.700 M',p:{es:'Construcción de un colegio, entre los proyectos viabilizados en 2025.',en:'New school among the projects approved in 2025.'},q:'El Bagre Antioquia',u:'https://www.elcolombiano.com/antioquia/obras-por-impuestos-antioquia-DE27010416'},
  {sr:'Nordeste',st:'x',h:{es:'Vía Amalfi – Chorritos',en:'Amalfi – Chorritos road'},v:'+$36.000 M',p:{es:'Inicio de obras de mejoramiento en el Nordeste antioqueño.',en:'Upgrade works started in the Nordeste.'},q:'Amalfi Antioquia',u:'https://www.semana.com/economia/capsulas/articulo/obras-por-impuestos-impulsa-mejoramiento-de-corredor-vial-en-el-bajo-cauca/202613/'},
  {sr:'Nordeste',st:'x',h:{es:'Placa huella en Anorí',en:'Rural concrete track in Anorí'},v:'2,4 km',p:{es:'Vereda La Casita. Aprobado en el primer corte de 2026.',en:'La Casita village. Approved in the first 2026 round.'},q:'Anorí Antioquia',u:'https://www.elcolombiano.com/antioquia/proyectos-obras-por-impuestos-antioquia-2026-GA33665773'},
@@ -1111,6 +1181,13 @@ function render(){
   $('#bcS').innerHTML=BCS.map(x=>`<div class="r"><span>${L==='es'?x[0]:x[1]}</span><div><i data-w="${x[2]/bmx*100}"></i></div><em>${f(x[2])} · ${x[3]}</em></div>`).join('');
   const amx=Math.max(...ANY.map(x=>x[2]));
   $('#anY').innerHTML=ANY.map(x=>`<div class="c ${x[0]>=2024&&x[0]<=2026?'g':''} ${x[1]===null?'p':''}"><em>${f(x[2])}</em><span class="np">${x[1]===null?(L==='es'?'meta':'target'):x[1]+' p.'}</span><i data-h="${x[2]/amx*100}"></i><small>${x[0]}</small></div>`).join('');
+  const E={a:{es:'Aprobado · etapa precontractual',en:'Approved · pre-contract stage'},f:{es:'En proceso de firma de convenio',en:'Agreement being signed'}};
+  $('#p26').innerHTML=`<tr><th>${T[L].thProy}</th><th>${T[L].thMun}</th><th>${T[L].thTot}</th><th>${T[L].thBC}</th><th>${T[L].thEst}</th></tr>`+P26.map(r=>`<tr><td><b>${tx(r.p)}</b><br><span class="mod ${r.mod==='C'?'c':''}">${r.mod==='C'?(L==='es'?'Convenio':'Agreement'):(L==='es'?'Fiducia':'Trust')}</span></td><td>${r.m}</td><td class="v">${f(r.t)}</td><td class="v" style="color:#12775a">${f(r.bc)}</td><td><span class="pill2">${tx(E[r.e])}</span></td></tr>`).join('')+`<tr><td><b>Total</b></td><td>8 ${L==='es'?'proyectos':'projects'}</td><td class="v">${f(P26.reduce((a,r)=>a+r.t,0))}</td><td class="v" style="color:#12775a">$44.925</td><td></td></tr>`;
+  $('#seg').innerHTML=`<tr><th>${L==='es'?'Año':'Year'}</th><th>${T[L].thProy}</th><th>${T[L].thMun}</th><th>${T[L].thEst}</th></tr>`+SEG.map(r=>`<tr><td><b>${r[0]}</b></td><td><b>${r[1]}</b></td><td>${r[2]}</td><td><span class="pill2 ${r[3]==='o'?'':r[3]}">${tx(r[4])}</span></td></tr>`).join('');
+  $('#p27K').innerHTML=ck(P27K);
+  const pmx=Math.max(...P27S.map(x=>x[2]));
+  $('#p27S').innerHTML=P27S.map(x=>`<div class="r"><span>${L==='es'?x[0]:x[1]}</span><div><i data-w="${x[2]/pmx*100}"></i></div><em>${f(x[2])} · ${x[3]}</em></div>`).join('');
+  $('#ebc').innerHTML=`<tr><th>${L==='es'?'Municipio':'Town'}</th><th>${L==='es'?'Iniciativa':'Initiative'}</th><th>${T[L].thBC}</th><th>${T[L].thGes}</th></tr>`+EBC.map(r=>`<tr><td><b>${r[0]}</b></td><td><b>${tx(r[1])}</b></td><td class="v" style="color:#12775a">${f(r[2])}</td><td>${tx(r[3])}</td></tr>`).join('');
   $('#anS').innerHTML=ANS.map(x=>`<div class="r"><span>${L==='es'?x[0]:x[1]}</span><div><i data-w="${x[3]/42*100}"></i></div><em>${x[2]} · ${x[3]} %</em></div>`).join('');
   $('#srcs').innerHTML=(L==='es'?'Fuentes: ':'Sources: ')+SRCS.map(s=>`<a href="${s[1]}" target="_blank" rel="noopener">${s[0]}</a>`).join(' · ');
   $$('[data-photo]').forEach((el,i)=>paint(el,el.dataset.photo,0));
@@ -1176,7 +1253,7 @@ function observe(){
     e.target.querySelectorAll&&e.target.querySelectorAll('[data-h]').forEach(b=>b.style.height=b.dataset.h+'%');
     e.target.querySelectorAll&&e.target.querySelectorAll('[data-w]').forEach(b=>b.style.width=b.dataset.w+'%');
     io.unobserve(e.target)}}),{threshold:.12});
-  $$('.reveal:not(.in), #bars, #secT, #bcS, #anY, #anS').forEach(e=>io.observe(e));
+  $$('.reveal:not(.in), #bars, #secT, #bcS, #anY, #anS, #p27S').forEach(e=>io.observe(e));
 }
 function counters(){
   $$('[data-count]').forEach(el=>{const to=+el.dataset.count,dec=+(el.dataset.dec||0),pre=el.dataset.pre||'',suf=L==='en'&&el.dataset.suf===' bill.'?' tn':(el.dataset.suf||'');let t0=null;
@@ -1209,7 +1286,12 @@ function lookup(){
   if(!m){r.innerHTML=`<b>${T[L].noM}.</b> ${L==='es'?'Puede ser ZOMAC aunque no salga aquí: revísalo en el Decreto 1650 de 2017 o pregúntale a la ART. Si fue afectado por el sismo del 10 de agosto, puede entrar por OXI-R.':'It may still be ZOMAC: check Decree 1650 of 2017 or ask ART. If hit by the August 10 quake, it may qualify under OXI-R.'}`;return}
   const pd=PDET.includes(m);
   const obras=OBRAS.filter(o=>(tx(o.p)+tx(o.h)).includes(m));
-  r.innerHTML=`<b style="font-size:20px">${m}: ${T[L].yes}</b> · ${pd?'PDET':'ZOMAC'}<p>${pd?(L==='es'?'Es municipio PDET: puede recibir proyectos por fiducia y convenio.':'PDET town: eligible for trust and agreement projects.'):(L==='es'?'Tiene obras de Obras por Impuestos reportadas.':'Has reported Works for Taxes projects.')}</p>${obras.length?`<p><b>${L==='es'?'Obras en esta app':'Projects in this app'}:</b> ${obras.map(o=>tx(o.h)).join(' · ')}</p>`:''}<a class="btn o" href="#peticion" onclick="document.getElementById('pMun').value='${m}';petText()">${L==='es'?'Pedir información de mi municipio':'Ask about my town'}</a>`;
+  const nm=norm(m);
+  const p26=P26.filter(x=>norm(x.m).includes(nm)).map(x=>tx(x.p)+' (2026)');
+  const sg=SEG.filter(x=>norm(x[2]+' '+x[1]).includes(nm)).map(x=>x[1]+' ('+x[0]+')');
+  const p27=EBC.filter(x=>norm(x[0]).includes(nm)).map(x=>tx(x[1])+' (2027)');
+  const bc=[...sg,...p26,...p27];
+  r.innerHTML=`<b style="font-size:20px">${m}: ${T[L].yes}</b> · ${pd?'PDET':'ZOMAC'}<p>${pd?(L==='es'?'Es municipio PDET: puede recibir proyectos por fiducia y convenio.':'PDET town: eligible for trust and agreement projects.'):(L==='es'?'Tiene obras de Obras por Impuestos reportadas.':'Has reported Works for Taxes projects.')}</p>${obras.length?`<p><b>${L==='es'?'Obras en esta app':'Projects in this app'}:</b> ${obras.map(o=>tx(o.h)).join(' · ')}</p>`:''}${bc.length?`<p><b>${L==='es'?'Proyectos según la Gobernación (Mesa OXI)':'Projects per the Governor’s Office'}:</b></p><ul>${bc.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}<a class="btn o" href="#peticion" onclick="document.getElementById('pMun').value='${m}';petText()">${L==='es'?'Pedir información de mi municipio':'Ask about my town'}</a>`;
 }
 
 /* ======================= PETICIÓN ======================= */
