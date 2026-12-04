@@ -23,7 +23,8 @@ const QUERIES = [
   '"Agencia de Renovación del Territorio" "obras por impuestos"'
 ];
 const RELEV = /obras? por impuestos|oxi\b|oxi-r|reconstrucci[oó]n por impuestos|renovaci[oó]n del territorio/i;
-const NOT_CO = /per[uú]\b|lima\b|proinversi[oó]n|sunat|soles|arequipa|apur[ií]mac|el ni[nñ]o costero|mef\b/i;
+const NOT_CO = /per[uú]\b|peruan|lima\b|proinversi[oó]n|sunat|soles\b|S\/\s?\d|arequipa|apur[ií]mac|ayacucho|piura|cusco|sierra central|fen[oó]meno el ni[nñ]o|mef\b|gobierno regional|dict[aá]men|chile|ecuador|bolivia|paraguay/i;
+const NOT_CO_SRC = /\.pe\b|per[uú]|perucheck|proactivo|rumbo minero|gesti[oó]n|el comercio per|canalb|serperuano|notiper|peru construye|plataforma del estado|stakeholders|am[eé]rica sistemas|notim[eé]rica|dem[oó]crata|diario ep|el peruano|andina/i;
 const ANT = /antioquia|caucasia|nech[ií]|bajo cauca|urab[aá]|turbo|apartad[oó]|el bagre|zaragoza|segovia|remedios|anor[ií]|amalfi|ituango|hidroituango|taraz[aá]|c[aá]ceres|medell[ií]n|epm\b|argos|mineros|san rafael|san carlos|proantioquia|oriente antioque|dabeiba|carepa|chigorod[oó]|necocl[ií]|mutat[aá]/i;
 
 // Fotos de Commons que usa la app (mismas búsquedas que index.html)
@@ -43,7 +44,7 @@ async function get(url, opt = {}, ms = 15000) {
     return await fetch(url, { ...opt, signal: ctl.signal, headers: { 'User-Agent': UA, 'Accept-Language': 'es-CO,es;q=0.9', ...(opt.headers || {}) }, redirect: 'follow' });
   } finally { clearTimeout(t); }
 }
-const dec = s => (s || '').replace(/<!\[CDATA\[|\]\]>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/<[^>]+>/g, '').trim();
+const dec = s => (s || '').replace(/<!\[CDATA\[|\]\]>/g, '').replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n)).replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16))).replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/<[^>]+>/g, '').trim();
 const tag = (x, t) => { const m = x.match(new RegExp(`<${t}[^>]*>([\\s\\S]*?)</${t}>`, 'i')); return m ? dec(m[1]) : ''; };
 const norm = s => (s || '').toLowerCase().normalize('NFD').replace(/[^\w ]/g, '').replace(/\s+/g, ' ').trim().slice(0, 70);
 const hash = s => crypto.createHash('sha1').update(s).digest('hex').slice(0, 14);
@@ -127,9 +128,10 @@ async function main() {
   const byKey = new Map();
   for (const it of [...prev.items, ...found]) {
     if (!it.t || !it.u) continue;
+    it.t = dec(it.t); it.s = dec(it.s);
     const text = it.t + ' ' + (it.desc || '');
     if (!RELEV.test(text)) continue;
-    if (NOT_CO.test(text) && !/colombia/i.test(text)) continue;
+    if ((NOT_CO.test(text) || NOT_CO_SRC.test((it.s || '') + ' ' + (it.gn ? '' : it.u))) && !/colombia|colombian|antioquia|bogot[aá]/i.test(text)) continue;
     const k = norm(it.t);
     const old = byKey.get(k);
     // preferir enlace directo (Bing / semilla) sobre Google News
@@ -143,9 +145,10 @@ async function main() {
   // fotos reales de cada noticia (og:image del medio)
   let n = 0;
   for (const it of items) {
-    if (it.img || n >= 18) continue;
+    if (it.img || n >= 20) continue;
+    let src = it.bimg ? it.bimg.replace(/&amp;/g, '&') + (it.bimg.includes('?') ? '&' : '?') + 'w=1000&h=560&c=7' : '';
+    if (!src && it.gn) continue;
     n++;
-    let src = it.bimg || '';
     if (!it.gn) src = (await ogImage(it.u)) || src;
     if (src) {
       const local = await download(src, IMG_N, hash(it.u));
