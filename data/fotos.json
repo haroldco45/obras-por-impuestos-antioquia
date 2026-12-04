@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:15:41.047Z",
+ "updated": "2026-12-04T18:46:13.574Z",
  "q": {
   "Caucasia Antioquia": [
    {
@@ -447,6 +447,26 @@
     "page": "https://commons.wikimedia.org/wiki/File:Hospital_San_Rafael_de_Venecia_02.jpg",
     "a": "XalD",
     "lic": "CC BY-SA 4.0"
+   }
+  ],
+  "Bomberos Medellín": [
+   {
+    "src": "img/f/7f721939356f27.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cuerpo_de_Bomberos_de_Medell%C3%ADn,_1920_-_01.jpg",
+    "a": "Gonzalo Escovar Gaviria",
+    "lic": "Public domain"
+   },
+   {
+    "src": "img/f/32eab642c50f9e.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cuerpo_de_Bomberos_de_Medell%C3%ADn,_1920_-_03.jpg",
+    "a": "Gonzalo Escovar Gaviria",
+    "lic": "Public domain"
+   },
+   {
+    "src": "img/f/f0af3eec850e89.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cuerpo_de_Bomberos_de_Medell%C3%ADn,_1920_-_02.jpg",
+    "a": "Gonzalo Escovar Gaviria",
+    "lic": "Public domain"
    }
   ]
  }
