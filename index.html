@@ -171,6 +171,38 @@ section.dark{background:var(--navy);color:#fff}
 .calc .out b{font-family:Archivo;font-size:34px;color:var(--orange);display:block}
 .ok{color:#7be0a5;font-weight:700}.no{color:#ffb3b3;font-weight:700}
 
+/* presentar */
+.pq{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:30px}
+.pq .card{border-top:5px solid var(--teal)}
+.pq b{font-family:Archivo;font-size:18px;display:block;margin-bottom:6px}
+.gstep{display:grid;grid-template-columns:110px 1fr;gap:0;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-bottom:16px;box-shadow:var(--shadow)}
+.gstep .num{background:var(--navy);color:#fff;font-family:Archivo;font-weight:900;font-size:54px;display:flex;align-items:center;justify-content:center;flex-direction:column;background-size:cover;background-position:center;position:relative}
+.gstep .num:before{content:"";position:absolute;inset:0;background:rgba(11,37,69,.72)}
+.gstep .num span{position:relative}
+.gstep .b{padding:18px 20px}
+.gstep h3{font-size:21px;margin-bottom:6px}
+.gstep ul{margin:8px 0 0;padding-left:20px}
+.gstep li{margin:4px 0}
+.tip{background:#fff7e6;border-left:5px solid var(--orange);padding:10px 14px;border-radius:8px;margin-top:10px;font-size:14.5px}
+.chk{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--shadow)}
+.chk label{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px dashed var(--line);cursor:pointer;font-size:15px}
+.chk label:last-of-type{border-bottom:0}
+.chk input{width:20px;height:20px;margin-top:2px;accent-color:var(--teal);flex:0 0 auto}
+.chk label.done span{text-decoration:line-through;color:var(--muted)}
+.prog{height:12px;border-radius:8px;background:#e9e3d8;overflow:hidden;margin:10px 0 4px}
+.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--teal),var(--orange));transition:width .5s}
+.rtab{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;box-shadow:var(--shadow);font-size:15px}
+.rtab th{background:var(--navy);color:#fff;text-align:left;padding:11px 12px}
+.rtab td{padding:11px 12px;border-bottom:1px solid var(--line)}
+.rtab td.p{font-weight:800;color:var(--orange);white-space:nowrap}
+.errs{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.errs .card{border-top:5px solid var(--red)}
+.errs b{font-family:Archivo;font-size:17px;display:block;margin-bottom:4px}
+.dl{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px}
+.cdl{background:var(--navy);color:#fff;border-radius:16px;padding:18px;display:flex;flex-direction:column;justify-content:space-between}
+.cdl b{font-family:Archivo;font-size:30px;color:var(--orange)}
+@media (max-width:900px){.pq,.errs{grid-template-columns:1fr 1fr}.dl{grid-template-columns:1fr}}
+@media (max-width:560px){.pq,.errs{grid-template-columns:1fr}.gstep{grid-template-columns:70px 1fr}.gstep .num{font-size:36px}}
 /* antioquia */
 .subs{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .sub{position:relative;border-radius:var(--r);overflow:hidden;min-height:300px;color:#fff;display:flex;align-items:flex-end;background:#345 center/cover;box-shadow:var(--shadow)}
@@ -390,6 +422,46 @@ footer a{color:#fff}
   </div>
 </section>
 
+<!-- PRESENTAR PROYECTO -->
+<section id="presentar" class="alt">
+  <div class="wrap">
+    <div class="sh"><div><div class="eyebrow" data-t="prEy"></div><h2 data-t="prH"></h2><p data-t="prP"></p></div></div>
+    <h3 data-t="prQ"></h3>
+    <div class="pq" id="prQ"></div>
+    <div class="split" style="align-items:start;gap:22px">
+      <div id="prSteps"></div>
+      <div style="position:sticky;top:110px">
+        <div class="chk">
+          <div class="eyebrow" data-t="ckEy"></div>
+          <h3 data-t="ckH"></h3>
+          <div class="prog"><i id="ckBar"></i></div>
+          <p class="note" id="ckTxt"></p>
+          <div id="ckList"></div>
+          <div class="cta"><button class="btn n" id="ckReset" data-t="ckReset"></button></div>
+        </div>
+      </div>
+    </div>
+    <h3 style="margin-top:34px" data-t="rvH"></h3>
+    <table class="rtab" id="rvT"></table>
+    <p class="note" data-t="rvNote"></p>
+    <div class="dl" id="dl"></div>
+    <h3 style="margin-top:34px" data-t="erH"></h3>
+    <div class="errs" id="errs"></div>
+    <div class="split" style="margin-top:34px;align-items:start">
+      <div class="reveal">
+        <div class="eyebrow" data-t="ciuEy"></div>
+        <h3 style="font-size:26px" data-t="ciuH"></h3>
+        <ul id="ciuL"></ul>
+        <label class="note" style="display:block;margin-top:10px" data-t="ciuNeed"></label>
+        <textarea id="ciuNeed" style="width:100%;min-height:90px;border:1px solid var(--line);border-radius:12px;padding:11px;margin-top:6px" data-tp="ciuPh"></textarea>
+        <div class="cta"><button class="btn o" id="ciuGo" data-t="ciuGo"></button></div>
+        <p class="src" data-t="prSrc"></p>
+      </div>
+      <div class="photo reveal" data-photo="Carretera Colombia"></div>
+    </div>
+  </div>
+</section>
+
 <!-- ANTIOQUIA -->
 <section id="antioquia" class="alt">
   <div class="wrap">
@@ -523,7 +595,7 @@ const tx=o=>typeof o==='string'?o:(o[L]||o.es);
 /* ======================= TEXTOS ======================= */
 const T={
 es:{
- nav:[['hoy','Hoy'],['quees','Qué es'],['como','Cómo funciona'],['antioquia','Antioquia'],['obras','Obras'],['cifras','Cifras'],['oxir','Reconstrucción'],['novedades','Novedades'],['preguntas','Preguntas'],['peticion','Petición']],
+ nav:[['hoy','Hoy'],['quees','Qué es'],['como','Cómo funciona'],['presentar','Presentar proyecto'],['antioquia','Antioquia'],['obras','Obras'],['cifras','Cifras'],['oxir','Reconstrucción'],['novedades','Novedades'],['preguntas','Preguntas'],['peticion','Petición']],
  kicker:'Guía ciudadana · actualizada a diciembre de 2026',
  h1:'Obras por Impuestos <span>Antioquia</span>',
  lead:'Cómo una empresa paga parte de su impuesto de renta haciendo una vía, un acueducto o un colegio. Qué obras van en Caucasia, Nechí, Urabá y el Oriente. Qué se dijo hoy en la Mesa del Bajo Cauca y Nordeste y qué viene para 2027.',
@@ -545,6 +617,13 @@ es:{
  calcEy:'Calculadora',calcH:'¿Tu empresa puede entrar? ¿Con cuánto?',
  calcI:'Ingresos brutos del año (pesos)',calcR:'Impuesto de renta a cargo (pesos)',calcPat:'Patrimonio contable (pesos, solo para convenio)',
  calcNote:'Umbral 2026: 33.610 UVT = $1.760.290.140 (UVT 2026: $52.374). Es una guía; la decisión final la toma la ART con tu contador.',
+ prEy:'Guía práctica',prH:'Cómo presentar un proyecto de Obras por Impuestos',prP:'Explicado como si lo fuera a hacer una alcaldía, por ejemplo la de Caucasia, que quiere pavimentar una vía veredal. Marque la lista de chequeo a medida que avanza: se guarda en su celular.',
+ prQ:'Antes de empezar: tres preguntas',
+ ckEy:'Lista de chequeo',ckH:'La carpeta del proyecto',ckReset:'Empezar de nuevo',ckOf:'listos de',
+ rvH:'La revisión: unos 28 días si todo está completo',rvNote:'Si se lo devuelven para ajustes, corrija rápido: el proyecto tiene hasta 6 meses para seguir en el banco. Fuente: ART, Mesa OxI Bajo Cauca y Nordeste, 4 de diciembre de 2026.',
+ erH:'Los cinco errores más comunes',
+ ciuEy:'Si usted es ciudadano',ciuH:'Usted no carga nada en la MGA, pero puede mover el proceso',ciuNeed:'Escriba la necesidad de su vereda o barrio (ej. la vía de la vereda X tiene 3 km destapados y en invierno se corta)',ciuPh:'¿Qué obra necesita su comunidad?',ciuGo:'Armar la petición a la alcaldía',
+ prSrc:'Fuentes: Decreto 1625 de 2016 (arts. 1.6.5.3.2.2 y 1.6.6.2.2), guía OxI de la UPME, requisitos de MinVivienda y presentación de la ART (4 dic 2026).',
  anEy:'Antioquia',anH:'El departamento que más usa el mecanismo',anP:'Antioquia tiene 24 municipios PDET en cuatro subregiones, además de municipios ZOMAC en el Oriente, Norte, Nordeste, Occidente y Suroeste.',
  munPh:'Escribe tu municipio (ej. Caucasia)',munB:'¿Entra mi municipio?',
  munNote:'En negrita: municipios PDET. Los demás tienen obras de Obras por Impuestos reportadas (ZOMAC). La lista oficial completa de ZOMAC está en el Decreto 1650 de 2017; confírmala en la ART.',
@@ -568,7 +647,7 @@ es:{
  yes:'Sí entra',noM:'No aparece en la lista',
 },
 en:{
- nav:[['hoy','Today'],['quees','What it is'],['como','How it works'],['antioquia','Antioquia'],['obras','Projects'],['cifras','Numbers'],['oxir','Rebuilding'],['novedades','Updates'],['preguntas','FAQ'],['peticion','Petition']],
+ nav:[['hoy','Today'],['quees','What it is'],['como','How it works'],['presentar','Submit a project'],['antioquia','Antioquia'],['obras','Projects'],['cifras','Numbers'],['oxir','Rebuilding'],['novedades','Updates'],['preguntas','FAQ'],['peticion','Petition']],
  kicker:'Citizen guide · updated December 2026',
  h1:'Works for Taxes <span>Antioquia</span>',
  lead:'How a company pays part of its income tax by building a road, a water system or a school. Which projects are under way in Caucasia, Nechí, Urabá and the East. What was said today at the Bajo Cauca and Nordeste roundtable, and what is coming in 2027.',
@@ -590,6 +669,13 @@ en:{
  calcEy:'Calculator',calcH:'Can your company take part? With how much?',
  calcI:'Gross income for the year (COP)',calcR:'Income tax due (COP)',calcPat:'Book equity (COP, agreement option only)',
  calcNote:'2026 threshold: 33,610 UVT = COP 1,760,290,140 (UVT 2026: COP 52,374). This is a guide; ART and your accountant have the final word.',
+ prEy:'Practical guide',prH:'How to submit a Works for Taxes project',prP:'Explained as if a town hall, say Caucasia, wanted to pave a rural road. Tick the checklist as you go: it is saved on your phone.',
+ prQ:'Before you start: three questions',
+ ckEy:'Checklist',ckH:'The project folder',ckReset:'Start over',ckOf:'done of',
+ rvH:'The review: about 28 days if everything is complete',rvNote:'If it is returned for changes, fix it fast: a project can stay in the bank for up to 6 months. Source: ART, Bajo Cauca and Nordeste roundtable, Dec 4, 2026.',
+ erH:'The five most common mistakes',
+ ciuEy:'If you are a resident',ciuH:'You do not upload anything to MGA, but you can push the process',ciuNeed:'Describe what your village or neighborhood needs (e.g. 3 km of unpaved road that floods every rainy season)',ciuPh:'What does your community need?',ciuGo:'Build the petition to the town hall',
+ prSrc:'Sources: Decree 1625 of 2016 (arts. 1.6.5.3.2.2 and 1.6.6.2.2), UPME OxI guide, Housing Ministry requirements and ART presentation (Dec 4, 2026).',
  anEy:'Antioquia',anH:'The department that uses the scheme the most',anP:'Antioquia has 24 PDET towns in four subregions, plus ZOMAC towns in the East, North, Northeast, West and Southwest.',
  munPh:'Type your town (e.g. Caucasia)',munB:'Is my town eligible?',
  munNote:'Bold: PDET towns. The rest have reported Works for Taxes projects (ZOMAC). The full official ZOMAC list is in Decree 1650 of 2017; confirm with ART.',
@@ -663,6 +749,31 @@ const MODES={
    {h:{es:'Buscar empresas',en:'Find companies'},p:{es:'Con el proyecto en el banco, alcaldías y gremios buscan contribuyentes que lo financien.',en:'Once in the bank, towns and business groups look for funders.'},w:{es:'Feb – ago',en:'Feb – Aug'}}
   ]}
 };
+const PRQ=[
+ {h:{es:'¿El municipio entra?',en:'Is the town eligible?'},p:{es:'Debe ser PDET o ZOMAC (Caucasia es PDET), o estar en la emergencia del sismo (OXI-R). Revíselo en la sección Antioquia.',en:'It must be PDET or ZOMAC (Caucasia is PDET), or under the quake emergency (OXI-R).'}},
+ {h:{es:'¿El sector se puede?',en:'Is the sector allowed?'},p:{es:'Vías, agua y alcantarillado, colegios, salud, energía, internet, deporte, cultura, gestión del riesgo, entre otros.',en:'Roads, water and sewerage, schools, health, energy, internet, sport, culture, risk management, among others.'}},
+ {h:{es:'¿Nadie más la está pagando?',en:'Is nobody else funding it?'},p:{es:'Si la obra ya tiene plata pública asignada o comprometida, no puede ir por Obras por Impuestos.',en:'If public money is already assigned or committed, it cannot go through the scheme.'}}
+];
+const PRSTEPS=[
+ {q:'Carretera Colombia',h:{es:'Escoja el problema y quién formula',en:'Pick the problem and the proponent'},p:{es:'Defina una necesidad concreta: "la vía de la vereda X tiene 3 km destapados y en invierno se corta". Puede formular la alcaldía, la Gobernación o una empresa. Si lo hace una empresa, lo registra en la MGA Web del DNP y lo presenta a la ART con todos los soportes.',en:'Define a concrete need. The town hall, the Governor’s Office or a company can submit it; a company registers it in DNP’s MGA Web and files it with ART with all supporting documents.'}},
+ {q:'Caucasia Antioquia',h:{es:'Reúna la carpeta',en:'Gather the folder'},p:{es:'Carta de presentación firmada (y avalada por el alcalde), existencia y representación legal, fichas EBI y MGA, resumen del proyecto, certificación de la entidad territorial, estudios y diseños, presupuesto, predios, permisos ambientales, concepto de riesgo y plan de operación y mantenimiento.',en:'Signed cover letter (endorsed by the mayor), legal documents, EBI and MGA sheets, project summary, local certification, studies and designs, budget, land, environmental permits, risk opinion and an operation and maintenance plan.'},tip:{es:'Antes de llenar nada, descargue los requisitos del ministerio de su sector (MinTransporte, MinVivienda, MinEducación…). Cada uno tiene su propia lista.',en:'Before filling anything in, download your sector ministry’s requirements. Each has its own list.'}},
+ {q:'Anorí Antioquia',h:{es:'Cárguelo en la MGA Web',en:'Upload it to MGA Web'},p:{es:'Es la única vía para presentarlo y está abierta todo el año. Llene en orden:',en:'It is the only way to submit, open all year. Fill in, in order:'},li:{es:['Problema: qué pasa y a cuántos afecta','Causas y efectos (árbol de problemas)','Población beneficiada, con datos DANE o Sisbén','Alternativas: por qué esta solución','Actividades y costos año por año','Indicadores: ej. "3 km de vía mejorada"'],en:['Problem: what happens and to how many','Causes and effects (problem tree)','Beneficiaries, with DANE or Sisbén data','Alternatives: why this solution','Activities and yearly costs','Indicators: e.g. "3 km of upgraded road"']}},
+ {q:'El Bagre Antioquia',h:{es:'Pase la revisión',en:'Pass the review'},p:{es:'ART verifica requisitos, el ministerio del sector da la viabilidad y el DNP la viabilidad definitiva. Luego DNP y ART lo registran y lo publican en el banco de proyectos. Ver la tabla de plazos.',en:'ART checks requirements, the sector ministry approves feasibility and DNP gives final approval. Then it is registered and published. See the deadlines table.'}},
+ {q:'Nechí Antioquia',h:{es:'Consiga la empresa que lo pague',en:'Find a company to fund it'},p:{es:'Con el proyecto en el banco, salga a buscar contribuyentes: gremios, la Mesa OxI, ProAntioquia y las empresas que operan en la zona (en el Bajo Cauca: Mineros, EPM, Grupo Argos y otras). Varias empresas pueden unirse en un mismo proyecto.',en:'Once in the bank, look for taxpayers: business groups, the OxI roundtable, ProAntioquia and companies operating locally. Several can join one project.'},tip:{es:'Para entrar en 2027 el proyecto debe quedar listo en enero: fiducia cierra el 15 de febrero; convenio, el 1 de marzo y el 1 de agosto.',en:'To make it in 2027, finish by January: trust closes Feb 15; agreements Mar 1 and Aug 1.'}}
+];
+const CHK={es:['Necesidad concreta definida, con fotos y datos','Municipio PDET, ZOMAC o en emergencia OXI-R','Certificado de que no tiene otra financiación pública','Carta de presentación firmada y avalada por el alcalde','Existencia y representación legal del formulador','Estudios y diseños (planos, especificaciones)','Presupuesto con cotizaciones y precios de la zona','Cronograma de obra','Predios: lote o vía pública, o permisos','Permisos ambientales o certificado de que no se requieren','Concepto de gestión del riesgo','Plan de operación y mantenimiento firmado por quien recibe','Requisitos del ministerio del sector revisados','Proyecto cargado en la MGA Web (fichas EBI y MGA)','Enviado a la ART antes del cierre del banco'],
+en:['Concrete need defined, with photos and data','Town is PDET, ZOMAC or under OXI-R emergency','Certificate of no other public funding','Cover letter signed and endorsed by the mayor','Proponent’s legal documents','Studies and designs (plans, specs)','Budget with local quotes','Works schedule','Land: public lot or road, or permits','Environmental permits or certificate not required','Risk management opinion','Operation and maintenance plan signed by the receiver','Sector ministry requirements checked','Project uploaded to MGA Web (EBI and MGA sheets)','Sent to ART before the bank deadline']};
+const RVT=[['ART',{es:'Verifica requisitos y lo transfiere al PIIP',en:'Checks requirements and moves it to PIIP'},{es:'3 días',en:'3 days'}],[{es:'Ministerio del sector (ENC)',en:'Sector ministry (ENC)'},{es:'Viabilidad técnica',en:'Technical feasibility'},{es:'15 días',en:'15 days'}],['DNP',{es:'Viabilidad definitiva',en:'Final feasibility'},{es:'10 días',en:'10 days'}],['DNP + ART',{es:'Registro y publicación en el banco',en:'Registration and publication'},{es:'Máx. 15 de febrero',en:'By Feb 15'}]];
+const DL=[{b:'15 feb',p:{es:'Cierre del banco para la opción fiducia (Decreto 2621 de 2022)',en:'Trust option bank deadline (Decree 2621 of 2022)'}},{b:'1 mar · 1 ago',p:{es:'Cortes del banco para la opción convenio (Decreto 1208 de 2022)',en:'Agreement option deadlines (Decree 1208 of 2022)'}}];
+const ERRS=[
+ {h:{es:'Presupuesto inflado',en:'Inflated budget'},p:{es:'Sin cotizaciones reales, el ministerio lo devuelve.',en:'Without real quotes, the ministry returns it.'}},
+ {h:{es:'Lote sin papeles',en:'Land without papers'},p:{es:'El proyecto se cae en la viabilidad.',en:'It fails feasibility.'}},
+ {h:{es:'Nadie la mantiene',en:'No one maintains it'},p:{es:'Sin plan de mantenimiento, las empresas no se vinculan.',en:'Without a maintenance plan, companies stay away.'}},
+ {h:{es:'Dejarlo para el final',en:'Leaving it to the end'},p:{es:'Si lo devuelven, pierde el corte.',en:'If returned, you miss the round.'}},
+ {h:{es:'Proyectos sueltos',en:'Tiny scattered projects'},p:{es:'Mejor agrupar, ej. varias placas huella en un solo proyecto.',en:'Better bundle them, e.g. several rural tracks in one project.'}}
+];
+const CIU={es:['Lleve la necesidad a la alcaldía por escrito con un derecho de petición, pidiendo que la formulen por Obras por Impuestos.','Pregunte en la Secretaría de Planeación si ya está en la MGA o en el banco de proyectos.','Organice a la Junta de Acción Comunal para que firme y aporte fotos y datos.','Haga veeduría cuando la obra arranque.'],
+en:['Send the need to the town hall in writing (right of petition), asking them to submit it under the scheme.','Ask the Planning Office if it is already in MGA or in the project bank.','Get your community board to sign and add photos and data.','Monitor the works once they start.']};
 const SUBS=[
  {n:13,h:{es:'Bajo Cauca y Nordeste',en:'Bajo Cauca & Nordeste'},p:{es:'Amalfi, Anorí, Briceño, Cáceres, Caucasia, El Bagre, Ituango, Nechí, Remedios, Segovia, Tarazá, Valdivia y Zaragoza. La FIP la ubica entre las subregiones más beneficiadas.',en:'Amalfi, Anorí, Briceño, Cáceres, Caucasia, El Bagre, Ituango, Nechí, Remedios, Segovia, Tarazá, Valdivia and Zaragoza. FIP ranks it among the top beneficiaries.'},q:'Caucasia Antioquia'},
  {n:8,h:{es:'Urabá Antioqueño',en:'Urabá'},p:{es:'Apartadó, Carepa, Chigorodó, Dabeiba, Mutatá, Necoclí, San Pedro de Urabá y Turbo. Aquí está el alcantarillado de Nueva Colonia.',en:'Apartadó, Carepa, Chigorodó, Dabeiba, Mutatá, Necoclí, San Pedro de Urabá and Turbo. Home of the Nueva Colonia sewer project.'},q:'Turbo Antioquia'},
@@ -884,9 +995,59 @@ function render(){
   $('#fip').innerHTML=FIP[L];
   $('#faq').innerHTML=FAQ.map((f,i)=>`<details ${i===0?'open':''}><summary>${tx(f.q)}</summary><p>${tx(f.a)}</p></details>`).join('');
   $('#pTo').innerHTML=PET_TO.map(p=>`<label><input type="checkbox" data-to="${p.k}" ${p.on?'checked':''}> <span><b>${p.n}</b><br><span class="note">${p.e}</span></span></label>`).join('')+`<label><input type="checkbox" data-to="alc" checked> <span><b>${L==='es'?'Alcaldía de tu municipio':'Your town hall'}</b><br><span class="note">${L==='es'?'el correo que escribas arriba':'the email you type above'}</span></span></label>`;
+  $('#prQ').innerHTML=PRQ.map(q=>`<div class="card reveal"><div class="b"><b>${tx(q.h)}</b>${tx(q.p)}</div></div>`).join('');
+  $('#prSteps').innerHTML=PRSTEPS.map((g,i)=>`<div class="gstep reveal"><div class="num" data-photo="${g.q}"><span>${i+1}</span></div><div class="b"><h3>${tx(g.h)}</h3><div>${tx(g.p)}</div>${g.li?`<ul>${g.li[L].map(x=>`<li>${x}</li>`).join('')}</ul>`:''}${g.tip?`<div class="tip">${tx(g.tip)}</div>`:''}</div></div>`).join('');
+  $('#rvT').innerHTML=`<tr><th>${L==='es'?'Quién':'Who'}</th><th>${L==='es'?'Qué hace':'What'}</th><th>${L==='es'?'Plazo':'Time'}</th></tr>`+RVT.map(r=>`<tr><td><b>${tx(r[0])}</b></td><td>${tx(r[1])}</td><td class="p">${tx(r[2])}</td></tr>`).join('');
+  $('#dl').innerHTML=DL.map(d=>`<div class="cdl reveal"><b>${d.b}</b><span>${tx(d.p)}</span></div>`).join('');
+  $('#errs').innerHTML=ERRS.map(e=>`<div class="card reveal"><div class="b"><b>${tx(e.h)}</b>${tx(e.p)}</div></div>`).join('');
+  $('#ciuL').innerHTML=CIU[L].map(x=>`<li style="margin:6px 0">${x}</li>`).join('');
+  drawChk();
   $('#srcs').innerHTML=(L==='es'?'Fuentes: ':'Sources: ')+SRCS.map(s=>`<a href="${s[1]}" target="_blank" rel="noopener">${s[0]}</a>`).join(' · ');
   $$('[data-photo]').forEach((el,i)=>paint(el,el.dataset.photo,0));
   counters(); clock(); calc(); petText(); renderNews(); ticker(); observe();
+}
+let CK=(()=>{try{return JSON.parse(localStorage.getItem('oxi-chk')||'[]')}catch(e){return[]}})();
+function drawChk(){
+  $('#ckList').innerHTML=CHK[L].map((c,i)=>`<label class="${CK.includes(i)?'done':''}"><input type="checkbox" data-ck="${i}" ${CK.includes(i)?'checked':''}><span>${c}</span></label>`).join('');
+  const n=CK.length,t=CHK.es.length; $('#ckBar').style.width=(n/t*100)+'%'; $('#ckTxt').textContent=`${n} ${T[L].ckOf} ${t}`;
+}
+document.addEventListener('change',e=>{const c=e.target.closest('[data-ck]');if(!c)return;const i=+c.dataset.ck;CK=c.checked?[...new Set([...CK,i])]:CK.filter(x=>x!==i);try{localStorage.setItem('oxi-chk',JSON.stringify(CK))}catch(x){}drawChk()});
+function ciuPet(){
+  const need=$('#ciuNeed').value.trim()||'[DESCRIBA LA NECESIDAD: obra, vereda o barrio, cuántas personas se benefician]';
+  const g=id=>($('#'+id)||{}).value||'';
+  const nom=g('pNom')||'[NOMBRE COMPLETO]',ced=g('pCed')||'[CÉDULA]',mail=g('pMail')||'[CORREO]',tel=g('pTel')||'[TELÉFONO]',mun=g('pMun')||'[MUNICIPIO]';
+  const hoy=new Date().toLocaleDateString('es-CO',{timeZone:'America/Bogota',day:'numeric',month:'long',year:'numeric'});
+  $('#pTxt').value=
+`${mun}, Antioquia, ${hoy}
+
+Señores
+ALCALDÍA MUNICIPAL DE ${mun.toUpperCase()} – Secretaría de Planeación
+Con copia: AGENCIA DE RENOVACIÓN DEL TERRITORIO (ART) y GOBERNACIÓN DE ANTIOQUIA – Secretaría de Planeación
+
+Asunto: Derecho de petición – Solicitud de formulación de proyecto por el mecanismo de Obras por Impuestos
+
+Yo, ${nom}, identificado(a) con cédula de ciudadanía n.º ${ced}, en ejercicio del derecho de petición (artículo 23 de la Constitución Política y Ley 1755 de 2015), respetuosamente expongo la siguiente necesidad de nuestra comunidad:
+
+${need}
+
+Por lo anterior, solicito:
+
+1. Que la Alcaldía estudie la formulación de este proyecto en la MGA Web del DNP para presentarlo ante la Agencia de Renovación del Territorio a través del mecanismo de Obras por Impuestos (opción fiducia o convenio), con miras al banco de proyectos de la vigencia 2027 (cierre fiducia: 15 de febrero; convenio: 1 de marzo y 1 de agosto).
+2. Que se me informe si esta necesidad ya está identificada en el plan de desarrollo municipal, en el PDET o en algún proyecto formulado, y en qué estado se encuentra.
+3. Que se me indiquen los estudios, diseños, permisos y documentos que faltarían, y la dependencia y funcionario responsable.
+4. Que se informe qué proyectos del municipio están hoy en la MGA Web o registrados en el banco de proyectos de Obras por Impuestos.
+
+La comunidad está dispuesta a aportar información, fotos y acompañamiento. Solicito respuesta dentro de los términos legales (quince días hábiles).
+
+Recibo respuesta en:
+Correo electrónico: ${mail}
+Teléfono: ${tel}
+
+Atentamente,
+
+${nom}
+C.C. ${ced}`;
+  location.hash='#peticion'; toast(L==='es'?'Petición a la alcaldía lista: revise y envíe':'Town hall petition ready');
 }
 function drawObras(f){
   $$('#ofil .chip').forEach(c=>c.classList.toggle('on',c.dataset.of===f));
@@ -988,6 +1149,8 @@ document.addEventListener('click',e=>{
   if(t.dataset.of){drawObras(t.dataset.of)}
   if(t.id==='munB') lookup();
   if(t.id==='refresh') refresh();
+  if(t.id==='ckReset'){CK=[];try{localStorage.removeItem('oxi-chk')}catch(x){}drawChk()}
+  if(t.id==='ciuGo') ciuPet();
   if(t.id==='share') share();
   if(t.id==='pSend'){const to=recipients().join(',');location.href=`mailto:${to}?subject=${encodeURIComponent('Derecho de petición – Obras por Impuestos en '+($('#pMun').value||'Antioquia'))}&body=${encodeURIComponent($('#pTxt').value)}`}
   if(t.id==='pCopy'){navigator.clipboard.writeText($('#pTxt').value).then(()=>toast(T[L].copied))}
