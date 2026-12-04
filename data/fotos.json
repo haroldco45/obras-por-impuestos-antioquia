@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:03:02.951Z",
+ "updated": "2026-12-04T15:15:41.047Z",
  "q": {
   "Caucasia Antioquia": [
    {
@@ -427,6 +427,26 @@
     "page": "https://commons.wikimedia.org/wiki/File:Apartad%C3%B3,_Antioquia,_Colombia_-_panoramio_(2).jpg",
     "a": "andres felipe 9104",
     "lic": "CC BY 3.0"
+   }
+  ],
+  "Hospital Antioquia": [
+   {
+    "src": "img/f/50395f351a73d1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hospital_C%C3%A9sar_Uribe_Piedrahita,_Caucasia.jpg",
+    "a": "E.S.E Hospital César Uribe Piedrahita",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "src": "img/f/e3f23da3dc19f3.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hospital_San_Rafael_de_Andes_1.jpg",
+    "a": "Alejolopezortiz",
+    "lic": "CC BY-SA 4.0"
+   },
+   {
+    "src": "img/f/f27fb4b9602011.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hospital_San_Rafael_de_Venecia_02.jpg",
+    "a": "XalD",
+    "lic": "CC BY-SA 4.0"
    }
   ]
  }
