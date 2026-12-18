@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T21:52:57.405Z",
- "checked": "2026-12-18T10:44:10.246Z",
+ "updated": "2026-12-18T16:37:57.518Z",
+ "checked": "2026-12-18T16:37:57.518Z",
  "items": [
   {
    "t": "Argos activa el mayor proyecto de Obras por Impuestos del país: alcantarillado para más de 12.000 personas en Turbo",
@@ -183,6 +183,14 @@
    "d": "2026-12-04T18:44:00.000Z",
    "gn": 1,
    "img": "",
+   "r": "nacional"
+  },
+  {
+   "t": "Davivienda invertirá $25.000 millones en la reconstrucción de viviendas cafeteras afectadas por el terremoto",
+   "u": "https://www.semana.com/economia/capsulas/articulo/davivienda-invertira-25000-millones-en-la-reconstruccion-de-viviendas-cafeteras-afectadas-por-el-terremoto/202644/",
+   "s": "Semana",
+   "d": "2026-12-04T09:14:00.000Z",
+   "img": "img/n/c59eb1745c6dce.jpg",
    "r": "nacional"
   },
   {
@@ -385,14 +393,6 @@
    "d": "2026-11-29T10:11:25.000Z",
    "gn": 1,
    "img": "img/n/cffb10c970b821.jpg",
-   "r": "antioquia"
-  },
-  {
-   "t": "San Carlos fortalece su transformación digital con la entrega de 919 computadores mediante obras por impuestos",
-   "u": "https://ifmnoticias.com/antioquia/san-carlos-fortalece-su-transformacion-digital-con-la-entrega-de-919-computadores-mediante-obras-por-impuestos/",
-   "s": "ifmnoticias",
-   "d": "2026-11-29T05:31:00.000Z",
-   "img": "img/n/5725162ecb9570.jpg",
    "r": "antioquia"
   }
  ]

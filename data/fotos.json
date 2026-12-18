@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:38:57.294Z",
+ "updated": "2026-12-18T16:37:57.518Z",
  "q": {
   "Caucasia Antioquia": [
    {
@@ -331,16 +331,16 @@
   ],
   "Santo Domingo Antioquia": [
    {
-    "src": "img/f/f64a7b4c2d220d.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Santo_Domingo,_Santo_Domingo.JPG",
-    "a": "Aliman5040",
-    "lic": "CC BY-SA 3.0"
-   },
-   {
     "src": "img/f/2c6850e53c3ca6.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:SantoDomingo-Ant.jpg",
     "a": "Luca Cascianini",
     "lic": "CC BY-SA 4.0"
+   },
+   {
+    "src": "img/f/f64a7b4c2d220d.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Santo_Domingo,_Santo_Domingo.JPG",
+    "a": "Aliman5040",
+    "lic": "CC BY-SA 3.0"
    },
    {
     "src": "img/f/96e7bcc9fdea0b.jpg",
@@ -423,8 +423,8 @@
     "lic": "CC BY 3.0"
    },
    {
-    "src": "img/f/8775f284b60b64.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Apartad%C3%B3,_Antioquia,_Colombia_-_panoramio_(2).jpg",
+    "src": "img/f/84fa0808433c7f.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Apartad%C3%B3,_Antioquia,_Colombia_-_panoramio_(1).jpg",
     "a": "andres felipe 9104",
     "lic": "CC BY 3.0"
    }
