@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T11:35:43.775Z",
- "checked": "2026-12-19T11:35:43.775Z",
+ "updated": "2026-12-19T16:37:38.552Z",
+ "checked": "2026-12-19T16:37:38.552Z",
  "items": [
   {
    "t": "Fiduciaria Central: recursos empresariales que se convierten en obras para transformar territorios",
@@ -86,6 +86,14 @@
    "gn": 1,
    "img": "",
    "r": "antioquia"
+  },
+  {
+   "t": "VideoSonsón moderniza sus vehículos recolectores de residuos con inversión de $2.139 millones",
+   "u": "https://www.minuto30.com/sonson-moderniza-vehiculos-recolectores-residuos-obras-por-impuestos/463945/",
+   "s": "Minuto30",
+   "d": "2026-12-13T03:34:00.000Z",
+   "img": "img/n/e6111447ae96f3.jpg",
+   "r": "nacional"
   },
   {
    "t": "Obras por Impuestos impulsa la renovación del servicio de aseo en el municipio de Sonsón",
@@ -386,15 +394,6 @@
    "gn": 1,
    "img": "img/n/cffb10c970b821.jpg",
    "r": "antioquia"
-  },
-  {
-   "t": "Minvivienda invita a empresarios de Risaralda a invertir en la reconstrucción a través de Obras por Impuestos",
-   "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOemRXY1FHYVRVeTQ2U1hVOTBPbmFIdE9fSTFzY1RkZjNNc1c3ZkVYeVE4Vm9QUVNJZ3g2dFgxRHdjVDVvSlp5SjBTZnFWS3BqOTk1VEVTelAxXzIyMHYtdjBFWm82clNGMHlyM3YyMnJtR0NwMGhvTk5IV2QyNTExVzI5SDVKenlSOGZkR2NIbTZOdzdEZUp5Q0E4TURvQXU5dVVxZTNnUXlhTzNWTHVhNHVYMkc3b0hoQ1JPS0dwLUtnVmtJbGxnckRXRWhxY3ZvUHQtb0Q4OGRtQ19QaHc?oc=5",
-   "s": "Minvivienda",
-   "d": "2026-11-28T08:00:00.000Z",
-   "gn": 1,
-   "img": "",
-   "r": "nacional"
   }
  ]
 }
