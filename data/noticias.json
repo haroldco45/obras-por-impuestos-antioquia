@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T07:40:37.255Z",
- "checked": "2026-12-23T07:40:37.255Z",
+ "updated": "2026-12-23T15:34:13.665Z",
+ "checked": "2026-12-23T15:34:13.665Z",
  "items": [
   {
    "t": "El Gobierno Nacional y Grupo Argos viabilizaron el primer proyecto de vivienda de Reconstrucción por Impuestos en Colombia con el que 55 familias de Dagua tendrán un nuevo hogar",
@@ -39,6 +39,14 @@
    "r": "nacional"
   },
   {
+   "t": "El Gobierno Nacional anunció 499 viviendas y más de 11.700 mejoramientos para Risaralda",
+   "u": "https://caracol.com.co/2026/12/22/el-gobierno-nacional-anuncio-499-viviendas-y-mas-de-11700-mejoramientos-para-risaralda/",
+   "s": "Caracol Radio",
+   "d": "2026-12-21T22:53:00.000Z",
+   "img": "img/n/efef152b5431bd.jpg",
+   "r": "nacional"
+  },
+  {
    "t": "Antioquia lideró en el país Obras por Impuestos, con 29 proyectos y más de $349.900 millones, y después del sismo impulsamos el mecanismo de Reconstrucción por Impuestos.",
    "u": "https://www.elcolombiano.com/opinion/columnistas/juliana-velasquez-rodriguez-2026-JI45099356",
    "s": "El Colombiano",
@@ -54,14 +62,6 @@
    "gn": 1,
    "img": "img/n/f37112f4339808.jpg",
    "r": "antioquia"
-  },
-  {
-   "t": "Fiduciaria Central: recursos empresariales que se convierten en obras para transformar territorios",
-   "u": "https://www.semana.com/semanaplay/mujeres-alto-impacto/articulo/fiduciaria-central-recursos-empresariales-que-se-convierten-en-obras-para-transformar-territorios/202630/",
-   "s": "Semana",
-   "d": "2026-12-18T15:59:00.000Z",
-   "img": "img/n/5a231237653a2e.jpg",
-   "r": "nacional"
   },
   {
    "t": "Argos activa el mayor proyecto de Obras por Impuestos del país: alcantarillado para más de 12.000 personas en Turbo",
@@ -121,14 +121,6 @@
    "s": "Caracol Radio",
    "d": "2026-12-14T04:29:00.000Z",
    "img": "img/n/4d722999806a04.jpg",
-   "r": "antioquia"
-  },
-  {
-   "t": "Inversión de $8.070 millones lleva instrumentos musicales a 308 sedes educativas de Antioquia",
-   "u": "https://orientese.co/inversion-de-8-070-millones-lleva-instrumentos-musicales-a-308-sedes-educativas-de-antioquia/",
-   "s": "Orientese.co",
-   "d": "2026-12-13T11:55:00.000Z",
-   "img": "img/n/0cf160627ee195.jpg",
    "r": "antioquia"
   },
   {
@@ -394,6 +386,15 @@
    "gn": 1,
    "img": "",
    "r": "nacional"
+  },
+  {
+   "t": "Smart Fit destinó $6.000 millones a proyecto de saneamiento en Urabá mediante Obras por Impuestos",
+   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdXRNR0dubzY1RFlaNDA2MU82VFhUQVo0aUFCVGZabTdlb29jVEZoU2RCbG5sOWp5eE1NSHhWanhtRjZyRmhzVUlnUGVIOEhWUktSSExCemxHb2xydEw0WTRZa1B5ejJaYTVsX1ZMTFZSM3BFQzdIdEs2aTNhTmUxNV9KRFdjUUlMTkZYa3BEYXZ5RkNKNW9Oc0hNb2tiVEZ0TnVzM0N6OGVaWlFiMW5HbXFTQnpRengwYUNMTFdUQmR0a3FyTW1MV1N5c2RPbjNCcFJua3RSeHNJdHlnUG51MdIB5gFBVV95cUxOTDRVdnF6OXVqdklBNzVjSUQ0WHdPcVNzUEx2elVhWUFBVEtXZ0dKdklodG50Z2JmTE1jSGdDdjhTT2JaYXNXVlJrMzBKWEY2T1ZUc1c4aW1tLWdvZGdKNC1uaWdUV2RGcmh1dkNRdjZSVEVHUm9HWHdKZEYwVHhYc1hJOWxvZlN4UVNQVjRsNGNVSTUwanV3Qm9pM3QyUGQwRE1jWllEZGVycUk4eTBhSFZRMDJTMkRGRW9WM1BCeUxKZVd2SW1KUVFPZVN2ZmNrLW50MzhjX3N4dFBrTUh0YU1xby10QQ?oc=5",
+   "s": "Portafolio.co",
+   "d": "2026-11-29T08:00:00.000Z",
+   "gn": 1,
+   "img": "",
+   "r": "antioquia"
   }
  ]
 }
